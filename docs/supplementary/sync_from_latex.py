@@ -17,6 +17,10 @@ LATEX = ROOT / "docs/supplementary/latex"
 DEST = ROOT / "docs/source/supplementary"
 
 
+def strip_comments(text):
+    return re.sub(r"(?<!\\)%[^\n]*", "", text)
+
+
 def argument(text, start):
     while start < len(text) and text[start].isspace():
         start += 1
@@ -94,6 +98,7 @@ class Converter:
         raise ValueError("Cyclic conversion placeholder")
 
     def inline(self, text):
+        text = text.replace(r"\ ", " ").replace(r"$^{\dagger}$", "†")
         # Protect mathematics before interpreting braces and textual commands.
         def math(match):
             value = " ".join(match[1].strip().splitlines())
@@ -105,6 +110,7 @@ class Converter:
         text = re.sub(r"\{\\(L|l)\}", lambda m: "Ł" if m[1] == "L" else "ł", text)
         text = re.sub(r"\\(L|l)\b(?:\{\})?", lambda m: "Ł" if m[1] == "L" else "ł", text)
         text = re.sub(r"\{\\'([A-Za-z])\}", lambda m: unicodedata.normalize("NFC", m[1] + "\u0301"), text)
+        text = re.sub(r"\{\\v\{([A-Za-z])\}\}", lambda m: unicodedata.normalize("NFC", m[1] + "\u030c"), text)
         text = re.sub(r"``(.*?)''", r"“\1”", text, flags=re.S)
         # Font-switch groups are used for literal API names in the source.
         pattern = re.compile(r"\{\\ttfamily\b")
@@ -115,7 +121,11 @@ class Converter:
             text = text[:match.start()] + replacement + text[end:]
         for command in ["texttt", "nolinkurl"]:
             text = substitute_command(text, command, lambda value: self.protect("``" + unescape(value) + "``"))
-        text = substitute_command(text, "textbf", lambda value: "**" + self.inline(value).strip() + "**")
+        # RST cannot nest literal markup inside strong emphasis.
+        def strong(value):
+            value = self.inline(value).strip()
+            return value if "``" in value else "**" + value + "**"
+        text = substitute_command(text, "textbf", strong)
         text = substitute_command(text, "emph", lambda value: "*" + self.inline(value).strip() + "*")
         text = substitute_command(text, "cite", lambda value: " ".join("[" + key.strip() + "]_" for key in value.split(",")))
         text = re.sub(r"\\hyperref\[([^]]+)\]\{([^}]+)\}", lambda m: ":ref:`"+m[2]+" <"+m[1]+">`", text)
@@ -130,6 +140,8 @@ class Converter:
         return self.restore(text)
 
     def table(self, body):
+        body = re.sub(r"\\shortstack(?:\[[^]]*\])?\{([^{}]*)\}",
+                      lambda m: m[1].replace(r"-\\", "").replace(r"\\", " "), body)
         title, labels = [], []
         body = substitute_command(body, "caption", lambda value: title.append(self.inline(value)) or "")
         body = substitute_command(body, "label", lambda value: labels.append(value) or "")
@@ -200,7 +212,7 @@ class Converter:
             block = "\n\n.. code-block:: text\n\n" + "\n".join("   "+line for line in content.splitlines()) + "\n\n"
             return self.protect(block)
         text = re.sub(r"\\begin\{Verbatim\}(?:\[[^]]*\])?\s*\n(.*?)\\end\{Verbatim\}", code, text, flags=re.S)
-        text = re.sub(r"(?<!\\)%[^\n]*", "", text)
+        text = strip_comments(text)
         def figure(match):
             body = match[1]
             graphic = re.search(r"\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}", body)
@@ -234,17 +246,25 @@ class Converter:
                 ending = r"\end{" + environment + "}"
                 end = text.index(ending, start)
                 body = text[start:end]
+                notes = ""
                 if environment == "table":
                     tabular = re.search(r"\\begin\{tabularx\}", body)
                     if not tabular:
                         raise ValueError("Table wrapper has no tabularx")
                     _, after_width = argument(body, tabular.end())
                     _, after_spec = argument(body, after_width)
-                    body = body[:tabular.start()] + body[after_spec:]
-                    body = body.replace(r"\end{tabularx}", "")
+                    rows, tail = body[after_spec:].split(r"\end{tabularx}", 1)
+                    if tail.strip():
+                        note = re.fullmatch(r"\s*\\par\\medskip\s*\\begin\{minipage\}\{\\linewidth\}"
+                                            r"\\footnotesize(.*?)\\end\{minipage\}\s*", tail, re.S)
+                        if not note:
+                            raise ValueError("Unsupported content after tabularx")
+                        notes = "\n\n" + self.inline(note[1].strip()) + "\n\n"
+                    body = body[:tabular.start()] + rows
+                    body = re.sub(r"\\renewcommand\{\\arraystretch\}\{[^}]*\}", "", body)
                 body = re.sub(r"\\(?:centering|small|footnotesize)\b\s*", " ", body)
                 body = re.sub(r"\\setlength\{[^}]*\}\{[^}]*\}", "", body)
-                token = self.protect(self.table(body))
+                token = self.protect(self.table(body) + notes)
                 text = text[:match.start()] + token + text[end+len(ending):]
         def items(match):
             chunks = re.split(r"\\item\b\s*", match[1])
@@ -280,17 +300,18 @@ class Converter:
         text = re.sub(r"\\(?:begin|end)\{(?:center|samepage)\}", "", text)
         text = text.replace(r"\noindent\begin{minipage}{\linewidth}", "").replace(r"\end{minipage}", "")
         text = self.inline(text)
-        return re.sub(r"\n{3,}", "\n\n", self.restore(text)).strip()+"\n"
+        text = re.sub(r"[ \t]+$", "", self.restore(text), flags=re.M)
+        return re.sub(r"\n{3,}", "\n\n", text).strip()+"\n"
 
 
 def sync(check=False):
-    main = (LATEX / "main.tex").read_text(encoding="utf-8")
+    main = strip_comments((LATEX / "main.tex").read_text(encoding="utf-8"))
     inputs = re.findall(r"\\input\{([^}]+)\}", main)
     abstract = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", main, re.S)
     bibliography_name = re.search(r"\\renewcommand\{\\refname\}\{([^}]+)\}", main)
     bibliography_title = bibliography_name[1] if bibliography_name else "References"
     all_sources = "\n".join(path.read_text(encoding="utf-8") for path in LATEX.rglob("*.tex"))
-    cited_keys = {key.strip() for group in re.findall(r"\\cite\{([^}]+)\}", all_sources) for key in group.split(",")}
+    cited_keys = {key.strip() for group in re.findall(r"\\cite\{([^}]+)\}", strip_comments(all_sources)) for key in group.split(",")}
     pages, reports, empty_sections = {}, [], set()
     for path in sorted((LATEX / "sections").glob("*.tex")):
         converter = Converter(cited_keys)
@@ -308,7 +329,9 @@ def sync(check=False):
         raise ValueError("The main LaTeX document has no title")
     source_title, _ = argument(main, title_command.end())
     title_lines = re.split(r"\\\\", source_title)
-    title = Converter().inline(title_lines[1] if len(title_lines) > 1 else title_lines[0]).strip()
+    subtitle = re.sub(r"^\s*\[[^]]*\]\s*", "", title_lines[-1]).strip()
+    subtitle = re.sub(r"^\{\\Large\s+(.*)\}$", r"\1", subtitle)
+    title = Converter().inline(subtitle).strip()
     master = title+"\n"+"="*len(title)+"\n\n"
     if abstract:
         master += Converter().convert(abstract[1])+"\n"

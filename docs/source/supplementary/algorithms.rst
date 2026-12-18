@@ -27,7 +27,7 @@ Consequently an ER conjunction may contain more conditions than either parent.
 
 The pseudocodes below describe the methods. They expose the search and acceptance
 criteria, rather than serving as line-by-line replacements for the Python
-implementation. 
+implementation.
 Here ``Cov(A)`` denotes premise coverage in the full training set, ``U`` is the
 working uncovered set, and an empty premise initially covers all observations.
 
@@ -105,7 +105,7 @@ uses the normalised score
 
 where :math:`N_A=\{i\in C_A:y_i\ne X\}` and :math:`U_X` is the reference
 search's set of uncovered positives outside the CR. A ratio with an empty
-denominator contributes zero. 
+denominator contributes zero.
 
 **Algorithm 3. Classification reference and exception search.**
 

@@ -5,202 +5,195 @@ Dataset size and induction time
 
 .. _runtime-by-size:
 
-The dataset-level analysis combines fitting times with the dimensions of the
-49 classification, 48 regression, and 25 survival benchmark datasets.
+The dataset-level analysis combines fitting CPU times with the dimensions
+of the 49 classification, 48 regression, and 25 survival benchmark datasets.
+For each dataset and method, the median CPU time across the retained matched
+cross-validation folds serves as its representative fitting time.
 
-M is the full dataset's number of rows (observations), while N denotes the
-number of descriptive columns before encoding.
-The total number of columns, including outcomes, is denoted by
-:math:`N_{\mathrm{all}}`.
-For classification and regression, N excludes class. For survival, N excludes
-survival_time, survival_status, and the optional group column, in accordance
-with the induction pipeline. The timing scripts use training partitions from
-a 70/30 split, so fitted row counts are M minus :math:`\lceil 0.3M \rceil`.
-M and :math:`N_{\mathrm{all}}` describe the input datasets before encoding.
+:math:`M` is the number of rows (observations) in the full dataset, while :math:`N`
+is the number of descriptive columns before encoding. For classification
+and regression, :math:`N` excludes the target column. For survival analysis,
+:math:`N` excludes survival_time, survival_status, and the optional group column,
+in accordance with the induction pipeline. The comparison uses training
+partitions containing approximately 90% of the full dataset per fold,
+rather than the full dataset. Tree denotes the task-specific decision tree,
+Rules the learner without exception search, and Exceptions the
+exception-enabled learner. Results are sorted by :math:`M`, then :math:`N`.
 
-Tree denotes
-the task-specific decision tree, Rules the learner without exception search,
-and Exceptions the exception-enabled learner. Results are sorted by M, then N.
-
- 
-
-.. csv-table:: Spearman rank correlations between fitting time and dataset dimensions.
+.. csv-table:: Spearman rank correlations between dataset-level median fitting CPU time and dataset dimensions.
    :header: Task,Method,Datasets,":math:`\rho(t,M)`",":math:`\rho(t,N)`"
    :widths: 1, 1, 1, 1, 1
 
-   Classification,Tree,49,0.530,0.869
-   Classification,RuleKit,49,0.708,0.584
-   Classification,Rules,49,0.683,0.451
-   Classification,Exceptions,49,0.530,0.389
-   Regression,Tree,48,0.346,0.787
-   Regression,RuleKit,48,0.923,0.319
-   Regression,Rules,48,0.874,0.325
-   Regression,Exceptions,48,0.859,0.336
-   Survival analysis,Tree,25,0.207,0.538
-   Survival analysis,RuleKit,25,0.625,0.037
-   Survival analysis,Rules,25,0.291,0.174
-   Survival analysis,Exceptions,25,0.351,0.248
+   Classification,Tree,49,0.557,0.843
+   Classification,RuleKit,49,0.674,0.519
+   Classification,Rules,49,0.658,0.461
+   Classification,Exceptions,49,0.571,0.367
+   Regression,Tree,48,0.362,0.825
+   Regression,RuleKit,48,0.897,0.390
+   Regression,Rules,48,0.864,0.302
+   Regression,Exceptions,48,0.849,0.326
+   Survival analysis,Tree,25,0.290,0.540
+   Survival analysis,RuleKit,25,0.293,0.385
+   Survival analysis,Rules,25,0.333,0.222
+   Survival analysis,Exceptions,25,0.317,0.198
 
 Spearman correlations use average ranks for ties and quantify separate
-associations with M and N within each task and method. They do not adjust for
-the other dimension, attribute cardinality, rule-search complexity, or censoring.
-These are descriptive comparisons across different datasets, not a controlled
-scaling experiment or an estimate of algorithmic complexity. The per-dataset
-tables below retain the individual observations behind these summaries.
+associations with :math:`M` and :math:`N` within each task and method. They do not adjust
+for the other dimension, attribute cardinality, rule-search complexity, or
+censoring. These are descriptive comparisons across different datasets,
+rather than a controlled scaling experiment or an estimate of algorithmic
+complexity.
 
-For the exception-enabled learner, the association with row count is strongest
-in regression (rho = 0.859), followed by classification (0.530) and survival
-(0.351). The respective associations with attributes count are 0.336, 0.389,
-and 0.248. 
+For the exception-enabled learner, the association with row count is
+strongest in regression (:math:`\rho=0.849`), followed by classification
+(:math:`\rho=0.571`) and survival analysis (:math:`\rho=0.317`). The associations
+with the number of descriptive attributes are weaker in the corresponding
+tasks (0.326, 0.367, and 0.198, respectively). The following tables present
+the dataset-level median CPU times used in the correlation calculations
+and the number of retained folds for each dataset.
 
 Classification datasets
 ~~~~~~~~~~~~~~~~~~~~~~~
 
- 
+.. csv-table:: Classification: dataset dimensions, number of retained matched folds, and median fitting CPU times in seconds.
+   :header: Dataset,:math:`M`,:math:`N`,Folds,Tree,RuleKit,Rules,Exceptions
+   :widths: 1, 1, 1, 1, 1, 1, 1, 1
 
-.. csv-table:: Classification: dataset dimensions and saved fitting times (seconds).
-   :header: Dataset,M,N,Tree,RuleKit,Rules,Exceptions
-   :widths: 1, 1, 1, 1, 1, 1, 1
-
-   ``contact-lenses``,24,4,0.006,0.013,0.010,0.010
-   ``labor``,57,16,0.011,0.194,0.027,0.322
-   ``zoo``,101,16,0.013,0.056,0.051,0.051
-   ``echocardiogram``,131,11,0.008,0.056,0.095,0.748
-   ``hayes-roth``,132,4,0.006,0.038,0.028,0.063
-   ``lymph``,148,18,0.014,0.071,0.122,0.340
-   ``iris``,150,4,0.005,0.046,0.064,0.827
-   ``hepatitis``,155,19,0.014,0.228,0.164,1.283
-   ``wine``,178,13,0.007,0.060,0.311,3.264
-   ``flag``,194,28,0.017,0.318,0.417,2.359
-   ``autos``,205,25,0.017,0.380,1.434,12.123
-   ``sonar``,208,60,0.020,0.172,5.358,50.191
-   ``glass``,214,9,0.007,0.213,0.941,6.913
-   ``audiology``,226,69,0.039,0.519,0.510,1.211
-   ``prnn-synth``,250,2,0.005,0.061,0.153,1.214
-   ``heart-statlog``,270,13,0.007,0.233,0.698,4.662
-   ``breast-cancer``,286,9,0.013,0.094,0.187,0.345
-   ``hungarian-heart-disease``,294,13,0.009,0.246,0.435,2.576
-   ``cleveland``,303,13,0.010,0.286,1.198,5.822
-   ``heart-c``,303,13,0.013,0.242,0.749,3.936
-   ``ecoli``,336,7,0.006,0.223,0.708,13.795
-   ``primary-tumor``,339,17,0.015,0.149,0.525,0.944
-   ``bupa-liver-disorders``,345,6,0.006,0.294,1.236,8.508
-   ``ionosphere``,351,34,0.015,0.134,2.589,15.161
-   ``horse-colic``,368,22,0.018,0.459,0.863,3.822
-   ``auto-mpg``,398,7,0.007,0.443,1.164,11.092
-   ``vote``,435,16,0.015,0.078,0.055,0.239
-   ``cylinder-bands``,540,35,0.026,0.435,4.908,29.324
-   ``kdd-synthetic-control``,600,60,0.030,0.865,40.641,394.847
-   ``balance-scale``,625,4,0.006,0.444,0.349,1.061
-   ``soybean``,683,35,0.036,0.453,0.692,2.888
-   ``credit-a``,690,15,0.017,0.388,2.338,16.734
-   ``breast-w``,699,9,0.007,0.382,0.267,3.424
-   ``diabetes``,768,8,0.008,0.476,7.397,32.072
-   ``vehicle``,846,18,0.012,0.390,15.178,116.268
-   ``anneal``,898,38,0.040,2.035,0.842,2.347
-   ``tic-tac-toe``,958,9,0.014,0.127,0.518,2.091
-   ``mammographic-masses``,961,5,0.008,0.101,0.766,6.005
-   ``credit-g``,1000,20,0.025,0.570,7.129,37.547
-   ``yeast``,1484,8,0.009,0.291,16.793,93.715
-   ``car``,1728,6,0.016,0.326,0.862,1.201
-   ``titanic``,2201,3,0.012,0.074,0.165,0.317
-   ``segment``,2310,19,0.021,0.758,78.187,1009.613
-   ``seismic-bumps``,2584,18,0.025,0.959,50.086,89.303
-   ``splice``,3190,60,0.170,2.602,7.116,42.044
-   ``kr-vs-kp``,3196,36,0.096,1.020,2.051,4.535
-   ``hypothyroid``,3772,29,0.081,1.222,5.486,36.884
-   ``sick-euthyroid``,3772,29,0.082,0.936,13.754,47.012
-   ``mushroom``,8124,22,0.139,1.266,1.782,2.505
+   ``contact-lenses``,24,4,10,0.006,0.021,0.005,0.006
+   ``labor``,57,16,10,0.012,0.085,0.033,0.094
+   ``zoo``,101,16,10,0.013,0.100,0.034,0.037
+   ``echocardiogram``,131,11,10,0.008,0.105,0.179,1.263
+   ``hayes-roth``,132,4,10,0.006,0.397,0.019,0.042
+   ``lymph``,148,18,10,0.015,0.134,0.107,0.250
+   ``iris``,150,4,10,0.005,0.070,0.041,0.304
+   ``hepatitis``,155,19,10,0.015,0.294,0.268,1.096
+   ``wine``,178,13,10,0.007,0.097,0.354,2.605
+   ``flag``,194,28,10,0.018,0.303,0.564,1.729
+   ``autos``,205,25,10,0.016,0.352,1.975,13.112
+   ``sonar``,208,60,10,0.021,0.310,7.687,46.535
+   ``glass``,214,9,9,0.007,0.266,1.375,7.319
+   ``audiology``,226,69,10,0.041,0.635,0.514,1.457
+   ``prnn-synth``,250,2,10,0.005,0.105,0.197,1.368
+   ``heart-statlog``,270,13,10,0.008,0.492,0.886,3.220
+   ``breast-cancer``,286,9,10,0.014,0.159,0.182,0.395
+   ``hungarian-heart-disease``,294,13,10,0.010,0.322,0.571,3.822
+   ``cleveland``,303,13,10,0.010,0.338,1.721,6.234
+   ``heart-c``,303,13,10,0.013,0.818,1.113,5.299
+   ``ecoli``,336,7,10,0.006,0.217,0.925,8.645
+   ``primary-tumor``,339,17,10,0.016,0.249,0.431,0.918
+   ``bupa-liver-disorders``,345,6,10,0.006,0.310,1.685,7.025
+   ``ionosphere``,351,34,10,0.015,0.319,3.188,20.769
+   ``horse-colic``,368,22,10,0.020,0.657,1.046,4.200
+   ``auto-mpg``,398,7,10,0.008,0.449,1.605,11.637
+   ``vote``,435,16,10,0.016,0.134,0.061,0.244
+   ``cylinder-bands``,540,35,10,0.030,0.836,6.131,29.442
+   ``kdd-synthetic-control``,600,60,10,0.034,3.054,52.129,348.796
+   ``balance-scale``,625,4,10,0.006,0.312,0.386,3.185
+   ``soybean``,683,35,10,0.041,0.357,0.642,3.126
+   ``credit-a``,690,15,10,0.019,0.628,3.412,22.325
+   ``breast-w``,699,9,10,0.007,0.298,0.363,2.289
+   ``diabetes``,768,8,10,0.008,0.942,12.233,47.967
+   ``vehicle``,846,18,10,0.012,0.785,20.038,122.145
+   ``anneal``,898,38,10,0.047,1.650,1.178,2.892
+   ``tic-tac-toe``,958,9,10,0.016,0.219,0.629,2.809
+   ``mammographic-masses``,961,5,10,0.009,0.206,0.922,7.668
+   ``credit-g``,1000,20,10,0.029,1.289,10.375,53.133
+   ``yeast``,1484,8,10,0.009,1.067,21.904,88.366
+   ``car``,1728,6,10,0.019,0.412,0.725,1.175
+   ``titanic``,2201,3,10,0.014,0.124,0.126,0.297
+   ``segment``,2310,19,10,0.022,3.220,106.671,1481.175
+   ``seismic-bumps``,2584,18,10,0.030,2.978,77.595,116.268
+   ``splice``,3190,60,10,0.214,0.597,9.281,53.545
+   ``kr-vs-kp``,3196,36,10,0.124,1.372,2.808,5.811
+   ``hypothyroid``,3772,29,10,0.101,1.388,8.016,42.634
+   ``sick-euthyroid``,3772,29,10,0.105,1.772,16.982,57.576
+   ``mushroom``,8124,22,10,0.179,1.555,1.714,2.385
 
 Regression datasets
 ~~~~~~~~~~~~~~~~~~~
 
- 
+.. csv-table:: Regression: dataset dimensions, number of retained matched folds, and median fitting CPU times in seconds.
+   :header: Dataset,:math:`M`,:math:`N`,Folds,Tree,RuleKit,Rules,Exceptions
+   :widths: 1, 1, 1, 1, 1, 1, 1, 1
 
-.. csv-table:: Regression: dataset dimensions and saved fitting times (seconds).
-   :header: Dataset,M,N,Tree,RuleKit,Rules,Exceptions
-   :widths: 1, 1, 1, 1, 1, 1, 1
-
-   ``longley``,16,6,0.006,0.010,0.028,0.080
-   ``gascons``,27,4,0.004,0.014,0.063,0.223
-   ``bolts``,40,7,0.005,0.023,0.081,0.289
-   ``diabetes``,43,2,0.004,0.012,0.058,0.199
-   ``elusage``,55,2,0.006,0.015,0.061,0.223
-   ``pollution``,60,15,0.007,0.056,0.728,3.155
-   ``mbagrade``,61,2,0.005,0.016,0.041,0.151
-   ``pyrim``,74,27,0.010,0.062,0.149,0.513
-   ``kidney``,76,5,0.006,0.057,0.157,0.683
-   ``auto93``,93,22,0.015,0.153,0.942,4.302
-   ``concrete``,103,9,0.008,0.060,1.035,2.875
-   ``cloud``,108,6,0.009,0.032,0.425,1.990
-   ``fruitfly``,125,4,0.005,0.066,0.240,1.016
-   ``echomonths``,130,9,0.008,0.077,0.937,4.296
-   ``veteran``,137,7,0.008,0.062,0.270,1.072
-   ``fishcatch``,158,7,0.006,0.069,1.261,6.816
-   ``auto-price``,159,15,0.009,0.140,1.292,5.425
-   ``servo``,167,4,0.008,0.040,0.072,0.182
-   ``triazines``,186,60,0.017,0.191,0.795,3.370
-   ``lowbwt``,189,9,0.008,0.065,0.392,1.436
-   ``pharynx``,195,11,0.012,0.174,0.607,2.534
-   ``pwlinear``,200,10,0.006,0.141,0.288,0.854
-   ``machine``,209,6,0.005,0.066,0.644,2.317
-   ``cpu``,209,7,0.011,0.066,0.575,2.468
-   ``bodyfat``,252,14,0.008,0.684,7.393,40.962
-   ``breasttumor``,286,9,0.013,0.343,0.723,3.062
-   ``cholesterol``,303,13,0.011,0.246,2.203,10.733
-   ``ozone``,330,8,0.006,0.665,3.629,15.894
-   ``baseball``,337,16,0.009,0.653,8.992,39.121
-   ``dee``,365,6,0.007,0.551,9.139,44.332
-   ``auto-mpg``,398,7,0.008,1.815,2.463,11.656
-   ``pbc``,418,18,0.012,0.922,14.635,84.217
-   ``ele-1``,495,2,0.005,0.124,1.596,7.330
-   ``housing``,506,13,0.010,1.638,16.849,92.095
-   ``forestFires``,517,12,0.008,1.166,7.325,32.995
-   ``meta``,528,21,0.014,0.676,2.074,7.990
-   ``sensory``,576,11,0.012,2.624,0.991,2.961
-   ``strike``,625,6,0.007,1.289,4.221,19.598
-   ``stock``,950,9,0.010,2.578,32.920,159.877
-   ``laser``,993,4,0.006,1.340,15.474,72.737
-   ``compressive``,1030,8,0.008,1.325,38.464,117.185
-   ``mortgage``,1049,15,0.013,1.353,125.302,782.804
-   ``treasury``,1049,15,0.015,2.951,166.118,975.515
-   ``ele-2``,1056,4,0.005,1.002,1.851,7.481
-   ``friedman``,1200,5,0.008,2.776,160.875,621.778
-   ``wizmir``,1461,9,0.010,1.437,41.206,190.654
-   ``wankara``,1609,9,0.010,2.164,51.580,238.800
-   ``plastic``,1650,2,0.007,1.415,12.726,72.409
+   ``longley``,16,6,10,0.005,0.023,0.038,0.078
+   ``gascons``,27,4,10,0.004,0.027,0.082,0.192
+   ``bolts``,40,7,10,0.005,0.051,0.100,0.250
+   ``diabetes``,43,2,10,0.004,0.032,0.109,0.285
+   ``elusage``,55,2,10,0.005,0.021,0.062,0.142
+   ``pollution``,60,15,10,0.009,0.116,1.043,2.888
+   ``mbagrade``,61,2,10,0.006,0.029,0.058,0.140
+   ``pyrim``,74,27,10,0.011,0.125,0.194,0.458
+   ``kidney``,76,5,10,0.006,0.092,0.234,0.631
+   ``auto93``,93,22,10,0.013,0.535,1.251,3.423
+   ``concrete``,103,9,10,0.006,0.124,1.534,2.278
+   ``cloud``,108,6,10,0.008,0.107,0.793,2.248
+   ``fruitfly``,125,4,10,0.006,0.121,0.275,0.719
+   ``echomonths``,130,9,10,0.008,0.149,1.308,3.929
+   ``veteran``,137,7,10,0.007,0.129,0.376,1.009
+   ``fishcatch``,158,7,10,0.007,0.131,1.396,4.164
+   ``auto-price``,159,15,10,0.009,0.315,1.679,4.214
+   ``servo``,167,4,10,0.008,0.071,0.086,0.181
+   ``triazines``,186,60,10,0.017,0.427,0.905,2.340
+   ``lowbwt``,189,9,10,0.009,0.136,0.453,1.084
+   ``pharynx``,195,11,10,0.010,0.411,0.835,1.957
+   ``pwlinear``,200,10,10,0.007,0.163,0.319,0.696
+   ``machine``,209,6,10,0.005,0.119,0.590,1.475
+   ``cpu``,209,7,10,0.009,0.170,0.911,2.219
+   ``bodyfat``,252,14,10,0.009,0.604,10.237,30.774
+   ``breasttumor``,286,9,10,0.012,0.758,0.900,2.275
+   ``cholesterol``,303,13,10,0.010,0.836,2.869,7.382
+   ``ozone``,330,8,10,0.007,0.731,3.977,10.530
+   ``baseball``,337,16,10,0.009,0.960,11.906,29.952
+   ``dee``,365,6,10,0.007,0.396,13.259,38.048
+   ``auto-mpg``,398,7,10,0.008,1.859,3.940,10.540
+   ``pbc``,418,18,10,0.013,1.695,21.100,62.006
+   ``ele-1``,495,2,10,0.006,0.240,3.253,8.068
+   ``housing``,506,13,10,0.010,1.599,24.289,76.137
+   ``forestFires``,517,12,10,0.008,1.006,8.661,20.968
+   ``meta``,528,21,10,0.015,0.643,1.939,4.736
+   ``sensory``,576,11,10,0.012,0.769,1.180,2.688
+   ``strike``,625,6,10,0.007,1.170,6.707,17.125
+   ``stock``,950,9,10,0.009,3.096,41.378,91.006
+   ``laser``,993,4,10,0.007,2.363,25.122,61.090
+   ``compressive``,1030,8,10,0.008,4.008,54.825,60.177
+   ``mortgage``,1049,15,10,0.014,18.912,241.801,681.207
+   ``treasury``,1049,15,10,0.014,19.969,266.977,709.363
+   ``ele-2``,1056,4,10,0.006,0.243,1.890,4.099
+   ``friedman``,1200,5,10,0.008,17.954,273.031,254.302
+   ``wizmir``,1461,9,10,0.009,4.529,61.728,143.621
+   ``wankara``,1609,9,10,0.010,6.976,89.597,203.113
+   ``plastic``,1650,2,10,0.006,1.985,17.022,41.060
 
 Survival analysis datasets
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
- 
+.. csv-table:: Survival analysis: dataset dimensions, number of retained matched folds, and median fitting CPU times in seconds.
+   :header: Dataset,:math:`M`,:math:`N`,Folds,Tree,RuleKit,Rules,Exceptions
+   :widths: 1, 1, 1, 1, 1, 1, 1, 1
 
-.. csv-table:: Survival analysis: dataset dimensions and saved fitting times (seconds).
-   :header: Dataset,M,N,Tree,RuleKit,Rules,Exceptions
-   :widths: 1, 1, 1, 1, 1, 1, 1
-
-   ``BHS``,75,12,0.007,0.354,4.480,17.944
-   ``lac_selected``,86,113,0.038,0.793,247.041,598.523
-   ``bmt-ch``,187,35,0.022,0.254,27.275,122.337
-   ``przeszczepy``,187,37,0.023,0.417,27.498,123.616
-   ``Melanoma``,205,7,0.012,0.181,11.760,52.019
-   ``cancer``,228,7,0.008,0.267,12.175,57.252
-   ``mgus``,241,9,0.013,0.297,21.031,35.971
-   ``csb-ch07-halibut``,294,5,0.009,0.445,7.073,22.098
-   ``unemployed``,300,6,0.013,0.362,13.215,41.983
-   ``pbc``,418,17,0.022,0.461,89.978,177.589
-   ``zinc``,431,55,0.171,0.715,26.366,131.657
-   ``Rossi``,432,60,0.048,0.709,9.066,42.313
-   ``whas1``,481,7,0.010,0.359,23.501,86.742
-   ``whas500``,500,13,0.015,0.406,53.005,193.187
-   ``follic``,541,4,0.013,0.398,38.965,78.592
-   ``uis``,575,13,0.012,0.238,28.388,130.942
-   ``GBSG2``,686,8,0.022,0.945,218.451,654.843
-   ``hd``,865,6,0.015,0.358,15.035,76.288
-   ``std``,877,21,0.019,0.616,19.805,97.846
-   ``lung``,1032,7,0.013,1.901,2.517,6.097
-   ``csb-ch15-lung``,1032,7,0.012,0.475,2.631,4.240
-   ``actg320``,1151,11,0.016,1.370,145.388,1180.621
-   ``csb-ch12-nursing``,1601,5,0.014,0.798,39.658,201.104
-   ``TRACE``,1878,6,0.046,2.029,399.441,1933.616
-   ``wcgs``,3154,10,0.041,2.020,260.117,788.943
+   ``BHS``,75,12,10,0.008,1.624,5.269,25.496
+   ``lac_selected``,86,113,10,0.045,4.658,280.926,424.924
+   ``bmt-ch``,187,35,10,0.025,0.523,23.590,114.490
+   ``przeszczepy``,187,37,10,0.026,0.612,23.676,114.931
+   ``Melanoma``,205,7,10,0.012,0.275,13.760,64.761
+   ``cancer``,228,7,10,0.008,0.312,20.988,109.159
+   ``mgus``,241,9,10,0.012,0.443,33.323,91.739
+   ``csb-ch07-halibut``,294,5,10,0.009,0.247,9.513,24.865
+   ``unemployed``,300,6,10,0.012,0.524,15.022,74.268
+   ``pbc``,418,17,10,0.029,0.953,141.452,541.958
+   ``zinc``,431,55,10,0.031,1.166,35.646,228.608
+   ``Rossi``,432,60,10,0.054,1.316,14.326,28.683
+   ``whas1``,481,7,10,0.012,0.299,33.891,115.321
+   ``whas500``,500,13,6,0.019,0.603,69.397,211.131
+   ``follic``,541,4,8,0.014,1.109,30.788,129.835
+   ``uis``,575,13,10,0.015,1.563,26.571,89.725
+   ``GBSG2``,686,8,10,0.025,1.102,92.894,255.032
+   ``hd``,865,6,10,0.017,0.332,14.833,71.521
+   ``std``,877,21,10,0.020,1.315,44.363,130.096
+   ``csb-ch15-lung``,1032,7,10,0.014,0.369,3.101,7.693
+   ``lung``,1032,7,10,0.014,0.343,3.107,8.666
+   ``actg320``,1151,11,10,0.019,2.996,153.105,637.107
+   ``csb-ch12-nursing``,1601,5,10,0.017,1.543,52.732,230.671
+   ``TRACE``,1878,6,10,0.067,3.852,466.552,2151.481
+   ``wcgs``,3154,10,10,0.052,13.478,452.988,680.596

@@ -8,8 +8,9 @@ import argparse
 from html.parser import HTMLParser
 from pathlib import Path
 import re
-import sys
 import zipfile
+
+from sync_from_latex import strip_comments, sync
 
 ROOT = Path(__file__).resolve().parents[2]
 PROJECT = ROOT / "docs/supplementary/latex"
@@ -32,7 +33,7 @@ def validate_latex():
         if path in included:
             return
         included.add(path)
-        text = path.read_text(encoding="utf-8")
+        text = strip_comments(path.read_text(encoding="utf-8"))
         texts.append(text)
         for name in re.findall(r"\\input\{([^}]+)\}", text):
             read(PROJECT / (name if name.endswith(".tex") else name + ".tex"), (*stack, path))
@@ -117,8 +118,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     OUTPUT.mkdir(exist_ok=True)
     if not args.latex_only:
-        sys.path.insert(0, str(Path(__file__).resolve().parent))
-        from sync_from_latex import sync
         sync()
     files = validate_latex()
     if not args.latex_only:

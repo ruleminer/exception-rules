@@ -43,7 +43,7 @@ C2 is used for classification and regression rule quality
 [Wrobel2016]_; survival induction uses log-rank separation. The growth
 limit is five conditions per parent rule to constrain premise length.
 These settings define the experimental protocol rather than a predictive
-hyperparameter optimisation. 
+hyperparameter optimisation.
 
 Classification
 --------------
@@ -61,16 +61,12 @@ current target class, whereas ``mincov=5`` means an absolute count of new
 positive observations. The precision threshold applies to the three components
 of the exception structure.
 
- 
-
 .. csv-table:: Datasets with at least one exception, out of 49.
    :header: mincov,theta = 0.6,theta = 0.7,theta = 0.8,theta = 0.9
    :widths: 1, 1, 1, 1, 1
 
    5,13,8,4,2
    0.1,6,4,3,2
-
- 
 
 .. csv-table:: Total exception rules across the 49 datasets.
    :header: mincov,theta = 0.6,theta = 0.7,theta = 0.8,theta = 0.9
@@ -137,8 +133,6 @@ the covered observations belonging to the rule's target class and other classes;
 evaluated relative to its own conclusion, so these totals change when the
 target class changes.
 
- 
-
 .. _tab:classification-rule-examples:
 
 .. csv-table:: Classification CR--RR--ER examples for mincov = 5 and :math:`\theta=0.8`.
@@ -186,8 +180,6 @@ The table includes every dataset with a nonzero exception
 count. Rules and exceptions are counted separately; an exception count
 need not represent an additional independent top-level rule.
 
- 
-
 .. csv-table:: Regression discovery results (datasets with exceptions).
    :header: Dataset,Rules,Exceptions
    :widths: 50, 25, 25
@@ -220,8 +212,6 @@ and ER has premise :math:`A\land B`. This table gives one illustrated triple
 for each of the 17 datasets with discovered exceptions. The aggregate
 counts above may include additional exceptions for the same dataset.
 
- 
-
 .. csv-table:: Examples of regression rule premises.
    :header: No.,Dataset,CR premise :math:`A`,RR premise :math:`B`
    :widths: 5, 19, 38, 38
@@ -243,8 +233,6 @@ counts above may include additional exceptions for the same dataset.
    15,treasury,Currency :math:`\geq` 3474.10,CheckableDeposits :math:`\geq` 1148.30
    16,triazines,p4_branch :math:`\geq` 0.40,p4_flex :math:`\leq` 0.16
    17,veteran,Age :math:`\geq` 58.50 AND Karnofsky :math:`\geq` 55.00 AND Karnofsky :math:`\leq` 77.50,Months :math:`\geq` 13.50
-
- 
 
 .. _tab:regression_statistics:
 
@@ -290,8 +278,6 @@ Exception rules were discovered in **18 of 25** survival datasets.
 The table below includes all 25 datasets, including those
 where no exceptions were found.
 
- 
-
 .. csv-table:: Survival discovery results.
    :header: Dataset,Rules,Exceptions
    :widths: 50, 25, 25
@@ -330,8 +316,6 @@ Discovered rule premises
 Each row defines a triple: CR has premise :math:`A`, RR has premise :math:`B`,
 and ER has premise :math:`A\land B`. This table lists 28 discovered triples,
 complementing the dataset-level counts above.
-
- 
 
 .. csv-table:: Discovered survival rule premises.
    :header: No.,Dataset,CR premise :math:`A`,RR premise :math:`B`

@@ -5,12 +5,54 @@ Computational efficiency
 
 .. _supplement-computational-efficiency:
 
-This section collects induction times for classification, regression, and
-survival analysis. For each task, the comparison includes the exception-enabled
-learner, its version without exception search, RuleKit, and a task-specific
-decision tree. Classification also includes a parameter-sensitivity study. All durations are
-reported in seconds. Measurement scope is specified for each task;
-the three task-specific experiments do not form a common-platform speed benchmark.
+This section presents a computational evaluation of exception rule induction
+for classification, regression, and survival analysis. For each task, the
+comparison includes the exception-enabled learner, its counterpart without
+exception search, RuleKit, and a task-specific decision tree. Classification
+additionally includes a separate parameter-sensitivity study.
+
+Experimental environment and timing methodology
+-----------------------------------------------
+
+The comparative experiments were conducted on a Dell PowerEdge R7525 server
+equipped with two AMD EPYC 7H12 processors, providing a total of 128 physical
+CPU cores, 1 TiB of DDR4-3200 RAM, and two NVIDIA A100 PCIe GPUs, each with
+80 GB of GPU memory. The server was equipped with a 6.4 TB NVMe SSD and
+operated under Ubuntu Server.
+
+The comparative evaluation used 10-fold cross-validation, with fitting times
+recorded separately for each fold. Each model was therefore fitted on a
+training partition comprising approximately 90% of the corresponding dataset.
+Timing measurements from the individual folds capture variation associated
+with different training partitions as well as variation in execution;
+they are not independent repeated measurements of an identical training set. The experiments were executed concurrently. To reduce the influence of
+concurrent execution on the reported timings, the evaluation uses CPU process
+time (``process_time``) rather than elapsed wall-clock time
+(``raw_time``) or calling-thread CPU time (``thread_time``).
+
+The timing interval covers the model wrapper's ``fit`` call, including
+preprocessing inside the tree wrappers and estimator construction,
+fitting, and conversion to package rules inside the RuleKit wrapper.
+Dataset loading, fold creation, subsequent prediction or evaluation, and
+result export are excluded.
+
+The comparisons use dataset--fold pairs for which fitting times are
+available for all four methods. The four prediction variants of the
+exception-enabled classification learner share a single model fit, whose
+CPU time is counted once per dataset and fold. The evaluation comprises
+1956 classification, 1920 regression, and 976 survival fitting-time
+observations across the four methods (4852 observations in total).
+
+For each method, the mean, median, first and third quartiles (Q1 and Q3),
+minimum, and maximum are calculated directly from the individual
+retained fold measurements. Quartiles use linear interpolation.
+Consequently, these statistics capture variability across datasets and
+across folds. To separately characterise within-dataset variability,
+the last column of each table (Med. IQR) reports the median across datasets
+of their individual within-dataset interquartile ranges. All times are in
+seconds. For the dataset-level analysis in :ref:`the section <runtime-by-size>`,
+one representative fitting time per dataset and method is obtained by taking
+the median over its retained folds.
 
 Classification
 --------------
@@ -21,8 +63,6 @@ Parameter sensitivity
 The table below summarises median induction times across parameter settings.
 
 .. _execution-times:
-
- 
 
 .. csv-table:: Median classification exception-rule generation times (seconds).
    :header: mincov,theta = 0.6,theta = 0.7,theta = 0.8,theta = 0.9
@@ -39,113 +79,101 @@ early stopping affect runtime in addition to dataset dimensions.
 Comparison with other induction methods
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Four methods are compared on the same 49 datasets, using one fitting-time
-observation per method and dataset (196 observations). RulesClassifier
-and ExceptionRulesClassifier denote the learners without and with
-exception search, respectively.
+Four methods are compared on the same 49 classification datasets, with 489
+matched folds per method (1956 fitting-time observations). RulesClassifier
+and ExceptionRulesClassifier denote the learners without and with exception
+search, respectively. The comparison uses a minimum new coverage of five,
+C2 induction quality, and a five-condition rule-growth limit; the
+classification tree has maximum depth five.
 
 .. _tab:classification-fitting-times:
 
-.. csv-table:: Classification fitting times in seconds, aggregated from saved comparison records (49 datasets per method).
-   :header: Method,Mean,Median,Q1,Q3,Min,Max
-   :widths: 28, 12, 12, 12, 12, 12, 12
+.. csv-table:: Classification: fitting CPU times in seconds
+   :header: Method,Mean,Median,Q1,Q3,Min,Max,Med. IQR
+   :widths: 1, 1, 1, 1, 1, 1, 1, 1
 
-   DecisionTreeClassifier,0.025,0.014,0.008,0.021,0.005,0.170
-   RuleKit,0.437,0.291,0.127,0.459,0.013,2.602
-   RulesClassifier,5.661,0.766,0.267,2.589,0.010,78.187
-   ExceptionRulesClassifier,43.338,3.822,1.201,16.734,0.010,1009.613
+   DecisionTreeClassifier,0.029,0.015,0.008,0.023,0.005,0.218,0.0001
+   RuleKit,0.768,0.396,0.202,0.894,0.019,10.556,0.1487
+   RulesClassifier,7.863,0.935,0.339,3.903,0.004,121.693,0.0958
+   ExceptionRulesClassifier,53.976,3.951,1.216,28.077,0.004,1590.694,1.0819
 
-The four prediction variants of the exception-enabled model share one fit;
-its fitting time is counted once per dataset.
-
-The comparison uses a 70/30 train/test split with ``random_state=42``,
-minimum new coverage of five, C2 induction quality, and a five-condition growth
-limit; the classification tree has maximum depth five. Elapsed wall-clock
-time is measured with ``time.time()`` around the wrapper's ``fit`` call.
-For the tree this includes preprocessing; for RuleKit it includes estimator
-construction, fitting, and conversion to package rules. Data loading, splitting,
-subsequent prediction, and result export are outside the interval. CPU times
-are not included in the table.
-
-Means and quantiles weight datasets equally. Q1 and Q3 use inclusive linear
-interpolation, as in the survival summary. The median rises from 0.766 seconds
-without exception search to 3.822 seconds with it. RuleKit and the classification
-tree are faster in these saved runs. These measurements concern
-a training-partition experiment, separate from the complete-dataset parameter
-study above.
+The median fitting CPU time rises from 0.935 seconds without exception
+search to 3.951 seconds with it, corresponding to a ratio of approximately
+4.23 between the aggregate medians. The median within-dataset IQR is
+0.096 seconds without exception search and 1.082 seconds with it. The
+classification tree and RuleKit have lower aggregate median fitting CPU
+times than both learners. The largest exception-enabled fitting CPU time
+is 1590.694 seconds on fold 1 of ``segment``. The large difference
+between the mean and median indicates markedly heterogeneous computational
+costs across the retained folds and datasets.
 
 Regression
 ----------
 
-The table below summarises fitting times for the regression comparison.
-
 .. _training-times:
 
-The timed methods are the regression learner with and without exception
-search, RuleKit, and DecisionTreeRegressor. Rule growth and tree depth are
-limited to five. The comparison uses the training partition
-of a 70/30 split with ``random_state=42``; these fitting times are separate
-from the complete-dataset discovery counts above.
+The regression comparison covers 48 datasets, with all ten folds available
+for each of the four methods (480 fitting-time measurements per method;
+1920 in total). The timed methods are the regression learner with and
+without exception search, RuleKit, and DecisionTreeRegressor. Rule growth
+and tree depth are limited to five.
 
- 
+.. _tab:regression-fitting-times:
 
-.. csv-table:: Regression training times in seconds.
-   :header: Method,Mean,Median,Q1,Q3,Min,Max
-   :widths: 28, 12, 12, 12, 12, 12, 12
+.. csv-table:: Regression: fitting CPU times in seconds
+   :header: Method,Mean,Median,Q1,Q3,Min,Max,Med. IQR
+   :widths: 1, 1, 1, 1, 1, 1, 1, 1
 
-   DecisionTreeRegressor,0.009,0.008,0.006,0.010,0.004,0.017
-   RuleKit,0.696,0.182,0.062,1.298,0.010,2.951
-   RulesRegressor,15.414,1.148,0.366,9.028,0.028,166.118
-   ExceptionRulesRegressor,77.055,4.863,1.345,41.804,0.080,975.515
+   DecisionTreeRegressor,0.009,0.008,0.006,0.010,0.004,0.121,0.0003
+   RuleKit,2.092,0.417,0.124,1.360,0.013,22.851,0.1365
+   RulesRegressor,24.991,1.482,0.400,12.181,0.030,295.360,0.1461
+   ExceptionRulesRegressor,54.384,3.865,1.049,33.863,0.062,778.041,0.3669
 
-Exception search raises the reported median from 1.148 to 4.863 seconds and
-the maximum from 166.118 to 975.515 seconds. The tree and RuleKit are faster.
-This reflects the added candidate search and statistical checks, together with
-implementation differences; it should not be read as an isolated measurement
-of algorithmic complexity. The large difference between mean and median shows
-substantial variability across datasets.
+Exception search increases the median fitting CPU time from 1.482 to
+3.865 seconds, corresponding to a ratio of approximately 2.61 between the
+aggregate medians. The median within-dataset IQR increases from 0.146 to
+0.367 seconds. The tree and RuleKit have lower aggregate median fitting CPU
+times. The maximum CPU time for the exception-enabled learner is 778.041
+seconds on fold 4 of ``treasury``. The differences in computational
+cost reflect the additional candidate search and statistical checks
+associated with exception induction, together with implementation
+differences; they should not be read as an isolated measurement of
+algorithmic complexity.
 
 Survival analysis
 -----------------
 
 .. _execution-times-1:
 
-:ref:`the table <tab:survival-fitting-times>` summarises 100 fitting-time records:
-one observation per method and dataset for four methods on 25 datasets.
-
-Models were fitted on the training partition of a 70/30 split
-with ``random_state=42``. Rule growth and survival-tree depth are limited
-to five. These times are separate from complete-dataset discovery counts.
+:ref:`the table <tab:survival-fitting-times>` summarises 976 fitting-time records
+from 25 datasets. A total of 244 matched folds is retained per method.
+Rule growth and survival-tree depth are limited to five.
 
 .. _tab:survival-fitting-times:
 
-.. csv-table:: Survival fitting times in seconds, aggregated from saved experiment records (25 datasets per method).
-   :header: Method,Mean,Median,Q1,Q3,Min,Max
-   :widths: 28, 12, 12, 12, 12, 12, 12
+.. csv-table:: Survival analysis: fitting CPU times in seconds
+   :header: Method,Mean,Median,Q1,Q3,Min,Max,Med. IQR
+   :widths: 1, 1, 1, 1, 1, 1, 1, 1
 
-   SurvivalTree,0.025,0.015,0.012,0.022,0.007,0.171
-   RuleKit,0.687,0.445,0.358,0.793,0.181,2.029
-   RulesSurvival,69.754,26.366,12.175,53.005,2.517,399.441
-   ExceptionRulesSurvival,274.255,97.846,42.313,193.187,4.240,1933.616
+   SurvivalTree,0.024,0.017,0.013,0.027,0.007,0.097,0.0003
+   RuleKit,1.843,0.867,0.409,1.624,0.134,20.782,0.2446
+   RulesSurvival,87.771,25.779,14.565,70.161,3.083,999.889,3.7627
+   ExceptionRulesSurvival,289.969,114.448,63.101,241.102,6.795,3168.669,26.6673
 
-The comparison script measures elapsed wall-clock time using ``time.time()``
-immediately before and after the model wrapper's ``fit`` call. This includes
-work inside that wrapper: preprocessing for the survival tree, and model
-construction, fitting, and conversion to package rules for RuleKit. Dataset
-loading, the train/test split, subsequent predictive evaluation, and result
-export lie outside this interval. The separately saved ``process_time`` and
-``thread_time`` CPU measurements are not used in the table.
+Exception search increases the median fitting CPU time from 25.779 to
+114.448 seconds. The ratio of the unrounded medians is approximately 4.44.
+The median within-dataset IQR is 3.763 seconds without exception search and
+26.667 seconds with it, indicating greater variability across folds for
+the exception-enabled learner. The largest exception-enabled CPU time is
+3168.669 seconds (approximately 52.8 CPU minutes), recorded on fold 10
+of ``TRACE``, compared with 646.337 CPU seconds without
+exception search on the same fold. The survival tree and RuleKit have
+lower aggregate median fitting CPU times than the two rule learners.
 
-The summaries weight every dataset equally and use linear-interpolated 25th
-and 75th percentiles (the inclusive convention). They describe variation across
-datasets rather than repeated-run uncertainty.
-
-Exception search increases the median from 26.366 to 97.846 seconds. The ratio
-of the unrounded medians is approximately 3.71; this is a ratio of aggregate
-medians, not a median of per-dataset slowdowns. The largest exception-enabled
-time is 1933.616 seconds (about 32.2 minutes) on TRACE, compared with 399.441
-seconds without exceptions on that dataset. SurvivalTree and RuleKit are
-faster in this saved comparison. The difference between means and medians
-indicates an uneven distribution of computational costs across datasets.
+Across the three tasks, differences between means and medians reflect
+substantial variability in computational costs across datasets and folds.
+The reported median ratios are ratios of aggregate medians, not medians
+of individual paired slowdowns. In particular, CPU times should not be
+interpreted as end-to-end elapsed training times.
 
 .. include:: runtime_by_size.inc
