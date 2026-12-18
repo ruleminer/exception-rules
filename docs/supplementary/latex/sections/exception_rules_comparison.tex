@@ -1,0 +1,197 @@
+% Insert with \input{exception_rules_comparison_supervised} immediately before Discussion.
+% Required in the main document preamble:
+% \usepackage{booktabs,tabularx,array,pdflscape}
+% Insert the accompanying bibitems into the existing thebibliography environment.
+% If existing entries use different keys, change the corresponding \cite commands.
+
+\section{Comparison with existing exception rule mining approaches}
+\label{sec:related_exception_approaches}
+
+Existing exception rule mining approaches differ in the strategies employed to explore the search space and in the criteria used to assess the interestingness or reliability of exceptions. Although exception rule mining has also been extensively studied in the context of association rules, where exceptions may be identified without a predefined target variable, the comparison below focuses on approaches applicable to decision rules, i.e., rules whose conclusions refer to a designated target variable.  Conventional rule learners that do not explicitly represent exceptions are excluded from the comparison.
+
+Several of the reviewed publications describe experimental implementations of their algorithms. However, the reviewed publications do not identify publicly accessible and reusable implementations of these specific algorithms that would enable a reproducible head-to-head comparison with \texttt{exception-rules}. Reimplementing the algorithms from their published descriptions would require implementation choices that could affect the results. Moreover, differences in the definitions of exceptions and in the supported learning tasks complicate the design of a common evaluation protocol. We therefore provide a qualitative comparison based on the original publications rather than a quantitative benchmark. Table~\ref{tab:exception_capabilities} summarizes the supported learning tasks, data handling capabilities, experimental scope, and software availability. Table~\ref{tab:exception_methodology} compares the rule definitions, search strategies, evaluation criteria, and methodological limitations. 
+
+% \begin{landscape}
+% \begin{table}[p]
+% \centering
+% \caption{Comparison of supported tasks, data handling, empirical evaluation, and software availability.}
+% \label{tab:exception_capabilities}
+% \small
+% \setlength{\tabcolsep}{3.5pt}
+% \renewcommand{\arraystretch}{1.2}
+% \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.235\linewidth}*{3}{c}c>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{0.10\linewidth}@{}}
+% \toprule
+% & \multicolumn{3}{c}{Supported tasks} & \multicolumn{3}{c}{Data handling} & & \\
+% \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+% Method & Cl. & Reg. & Surv. & Nom. & Numerical attributes & Missing values & Datasets & Public code \\
+% \midrule
+% MEPRO \cite{suzukiShimura1996} & X$^{*}$ & -- & -- & X & Discrete input & NR & $\geq 1$ & NR \\
+% MEPROUX \cite{suzuki1996unexpected} & X$^{*}$ & -- & -- & X & Discretization & Encoded as category$^{\dagger}$ & $\geq 2$ & NR \\
+% PEDRE \cite{suzuki1997pedre} & X$^{*}$ & -- & -- & X & Discrete input & Encoded as category$^{\dagger}$ & $\geq 1$ & NR \\
+% Relative interestingness \cite{hussain2000relative} & X$^{*}$ & -- & -- & X & Discrete input & Encoded as category$^{\dagger}$ & 2 & NR \\
+% Evolutionary exception discovery \cite{vashishtha2013evolutionary} & X & -- & -- & X & Discrete input & NR & 4 & NR \\
+% ACO-based exception discovery \cite{ratnoo2018aco} & X & -- & -- & X & MDL discretization & NR & 10 & NR \\
+% \midrule
+% \textbf{\texttt{exception-rules} (this work)} & \textbf{X} & \textbf{X} & \textbf{X} & \textbf{X} & Native thresholds & NR & 49/48/25 & Yes (MIT) \\
+% \bottomrule
+% \end{tabularx}
+% \par\medskip
+% \begin{minipage}{\linewidth}\footnotesize
+% Cl.: classification; Reg.: regression; Surv.: survival analysis; Nom.: nominal attributes. X: supported within the stated scope; --: outside the stated scope; NR: not reported in the reviewed publication (not evidence of lack of support or nonexistence of code). $^{*}$Descriptive exception discovery applicable to a designated categorical target, not necessarily induction of a predictive classifier. $^{\dagger}$Published examples contain the missing-value marker as an attribute value; general missing-data handling is not established. $\geq$: lower bound on the number of explicitly identified datasets. Dataset counts refer to the experiments reported in the cited publications; 49/48/25 denotes classification/regression/survival datasets, respectively.
+% \end{minipage}
+% \end{table}
+% \clearpage
+% \begin{table}[p]
+% \centering
+% \caption{Comparison of exception rule definitions, search strategies, rule evaluation criteria, and methodological limitations. Limitations include both those discussed in the original publications and restrictions implied by the stated formulation or algorithm.}
+% \label{tab:exception_methodology}
+% \small
+% \setlength{\tabcolsep}{3pt}
+% \renewcommand{\arraystretch}{1.12}
+% \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}*{4}{>{\raggedright\arraybackslash}X}@{}}
+% \toprule
+% Method & Exception rule definition & Search strategy & Rule evaluation criteria & Main limitations \\
+% \midrule
+% MEPRO \cite{suzukiShimura1996} & $A\to X$, $A\land B\to Y$, $Y\ne X$. & Depth-first search with branch-and-bound. & Average compressed entropy product (ACEP). & Discrete input; bounded search depth; no explicit constraint on the reference rule. \\
+% MEPROUX \cite{suzuki1996unexpected} & CR--ER pair with constraints on $B\to Y$. & Depth-first search with branch-and-bound. & ACEP and stochastic unexpectedness constraints. & Discrete input; depth and number of pairs specified by the user. \\
+% PEDRE \cite{suzuki1997pedre} & CR--ER pair with a probabilistic upper bound on the confidence of $B\to Y$. & Depth-first search with statistically derived stopping criteria. & Probabilistic support and confidence bounds using normal approximations. & Discrete input; relies on distributional approximations and specified thresholds. \\
+% Relative interestingness \cite{hussain2000relative} & $A\to X$, $A\land B\to\neg X$, $B\to\neg X$; candidates generated from $A\to X$ and $B\to X$. & Apriori followed by pairing commonsense rules and evaluating candidate exceptions. & Support, confidence, relative interestingness. & Candidate space depends on mined frequent patterns; discrete itemsets. \\
+% Evolutionary approach \cite{vashishtha2013evolutionary} & Intra-class and inter-class exceptions to default rules. & Two-stage genetic algorithm: rule induction and exception discovery by mutation. & Precision, coverage and exception-specific thresholds. & Stochastic search; parameter sensitivity; constrained exception precision. \\
+% ACO-based approach \cite{ratnoo2018aco} & IF--THEN--UNLESS classification rules with alternative class conclusions. & Ant colony optimization and sequential covering with exception-term evaluation. & Classification rule quality and exception-specific thresholds. & Stochastic search; discretization; individual exception terms. \\
+% \midrule
+% \textbf{\texttt{exception-rules}} & $A\to X$, $B\to X$, $A\land B\to Y$; extended to numerical and survival outcomes. & Greedy separate-and-conquer with integrated reference and exception search. & Precision, C2, variability bands, Mann--Whitney U and log-rank criteria, depending on task. & Non-exhaustive search; restricted triplet structure; parameter sensitivity; exploratory statistical screening. \\
+% \bottomrule
+% \end{tabularx}
+% \par\medskip
+% \begin{minipage}{\linewidth}\footnotesize
+% CR: commonsense rule; ER: exception rule; RR: reference rule. $A$ and $B$ denote premises, and $X$ and $Y$ denote different categorical outcomes in the classification formulation. The regression and survival formulations use the outcome-specific criteria defined in the preceding sections.
+% \end{minipage}
+% \end{table}
+% \clearpage
+% \end{landscape}
+
+
+\begin{table}[!htbp]
+\centering
+\caption{Comparison of supported tasks, data handling, empirical evaluation, and software availability.}
+\label{tab:exception_capabilities}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}*{3}{c}c>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{0.095\linewidth}@{}}
+\toprule
+& \multicolumn{3}{c}{Supported tasks} & \multicolumn{3}{c}{Data handling} & & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & Cl. & Reg. & Surv. & Nom. 
+& \shortstack[l]{Numerical\\attributes} 
+& \shortstack[l]{Missing\\values} 
+& \shortstack{Data-\\sets} 
+& \shortstack[l]{Public\\code} \\
+\midrule
+MEPRO \cite{suzukiShimura1996} 
+& X & -- & -- & X & Discrete input & NR & 1 & NR \\
+
+MEPROUX \cite{suzuki1996unexpected} 
+& X & -- & -- & X & Discretization & Encoded as category$^{\dagger}$ & 2 & NR \\
+
+PEDRE \cite{suzuki1997pedre} 
+& X & -- & -- & X & Discrete input & Encoded as category$^{\dagger}$ & 1 & NR \\
+
+Relative interestingness \cite{hussain2000relative} 
+& X & -- & -- & X & Discrete input & Encoded as category$^{\dagger}$ & 2 & NR \\
+
+Evolutionary exception discovery \cite{vashishtha2013evolutionary} 
+& X & -- & -- & X & Discrete input & NR & 4 & NR \\
+
+ACO-based exception discovery \cite{ratnoo2018aco} 
+& X & -- & -- & X & MDL discretization & NR & 10 & NR \\
+
+\midrule
+\textbf{\texttt{exception-\allowbreak rules} (this work)} 
+& \textbf{X} & \textbf{X} & \textbf{X} & \textbf{X} 
+& Yes (native) & Yes & \textbf{122} & Yes (MIT) \\
+\bottomrule
+\end{tabularx}
+\par\medskip
+\begin{minipage}{\linewidth}\footnotesize
+Cl.: classification; Reg.: regression; Surv.: survival analysis; 
+Nom.: nominal attributes. X: supported within the stated scope; 
+--: outside the stated scope; NR: not reported in the reviewed 
+publication (not evidence of lack of support or nonexistence of code). 
+$^{\dagger}$Published examples contain the missing-value marker 
+as an attribute value; general missing-data handling is not established. 
+Dataset counts refer to the datasets explicitly identified in the 
+experimental results of the cited publications. The 122 datasets 
+for exception-rules comprise 49 classification, 48 regression, 
+and 25 survival analysis datasets.
+\end{minipage}
+\end{table}
+
+
+
+\begin{table}[!htbp]
+\centering
+\caption{Comparison of exception rule definitions, search strategies, rule evaluation criteria, and methodological limitations. Limitations include both those discussed in the original publications and restrictions implied by the stated formulation or algorithm.}
+\label{tab:exception_methodology}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.145\linewidth}*{4}{>{\raggedright\arraybackslash}X}@{}}
+\toprule
+Method & Exception rule definition & Search strategy & Rule evaluation criteria & Main limitations \\
+\midrule
+MEPRO \cite{suzukiShimura1996} & $A\to X$, $A\land B\to Y$, $Y\ne X$. & Depth-first search with branch-and-bound. & Average compressed entropy product (ACEP). & Discrete input; bounded search depth; no explicit constraint on the reference rule. \\
+MEPROUX \cite{suzuki1996unexpected} & CR--ER pair with constraints on $B\to Y$. & Depth-first search with branch-and-bound. & ACEP and stochastic unexpectedness constraints. & Discrete input; depth and number of pairs specified by the user. \\
+PEDRE \cite{suzuki1997pedre} & CR--ER pair with a probabilistic upper bound on the confidence of $B\to Y$. & Depth-first search with statistically derived stopping criteria. & Probabilistic support and confidence bounds using normal approximations. & Discrete input; relies on distributional approximations and specified thresholds. \\
+Relative interestingness \cite{hussain2000relative} & $A\to X$, $A\land B\to\neg X$, $B\to\neg X$; candidates generated from $A\to X$ and $B\to X$. & Apriori followed by pairing commonsense rules and evaluating candidate exceptions. & Support, confidence, relative interestingness. & Candidate space depends on mined frequent patterns; discrete itemsets. \\
+Evolutionary approach \cite{vashishtha2013evolutionary} & Intra-class and inter-class exceptions to default rules. & Two-stage genetic algorithm: rule induction and exception discovery by mutation. & Precision, coverage and exception-specific thresholds. & Stochastic search; parameter sensitivity; constrained exception precision. \\
+ACO-based approach \cite{ratnoo2018aco} & IF--THEN--UNLESS classification rules with alternative class conclusions. & Ant colony optimization and sequential covering with exception-term evaluation. & Classification rule quality and exception-specific thresholds. & Stochastic search; discretization; individual exception terms. \\
+\midrule
+\textbf{\texttt{exception-\allowbreak rules}} & $A\to X$, $B\to X$, $A\land B\to Y$; extended to numerical and survival outcomes. &  Separate-and-conquer with integrated reference and exception search. & Precision, C2, variability bands, Mann--Whitney U and log-rank criteria, depending on task. & Non-exhaustive search; restricted triplet structure; parameter sensitivity; exploratory statistical screening. \\
+\bottomrule
+\end{tabularx}
+\par\medskip
+\begin{minipage}{\linewidth}\footnotesize
+CR: commonsense rule; ER: exception rule; RR: reference rule. $A$ and $B$ denote premises, and $X$ and $Y$ denote different categorical outcomes in the classification formulation. The regression and survival formulations use the outcome-specific criteria defined in the preceding sections.
+\end{minipage}
+\end{table}
+
+
+\subsection{Exception rule definitions}
+
+Early approaches represent exceptions as pairs consisting of a commonsense rule $A\to X$ and a more specific rule $A\land B\to Y$, where $Y\ne X$. Suzuki and Shimura \cite{suzukiShimura1996} introduced an information-theoretic criterion for assessing such pairs. MEPROUX \cite{suzuki1996unexpected} additionally constrains the probability of $Y$ given $B$ to avoid easily predictable exceptions, whereas PEDRE \cite{suzuki1997pedre} evaluates their reliability using probabilistic estimates of support and confidence.
+
+The approach of Hussain et al.\ \cite{hussain2000relative} is particularly related to the classification formulation considered in this work. Its formal definition includes the reference rule $B\to\neg X$, which should have low support and/or low confidence. In the proposed mining algorithm, this requirement is operationalized by searching for two commonsense rules, $A\to X$ and $B\to X$, from which candidate exceptions are constructed. Thus, the use of two rules sharing the same conclusion has a precedent in the literature. In \texttt{exception-rules}, the compatible outcomes of the two parent rules and the deviation of their intersection are explicit components of the rule definition across all three learning tasks.
+
+Other classification-oriented approaches permit different types of exceptions. Vashishtha et al.\ \cite{vashishtha2013evolutionary} distinguish intra-class exceptions, which describe unusual characteristics without changing the predicted class, from inter-class exceptions, which change the class conclusion. Ratnoo et al.\ \cite{ratnoo2018aco} represent classification rules and their exceptions using the IF--THEN--UNLESS framework.
+
+In contrast to methods that also admit intra-class exceptions, \texttt{exception-rules} focuses on a particular interaction-oriented structure. The CR and RR describe compatible outcomes under the task-specific criteria, whereas their intersection exhibits different behavior. This requirement makes the resulting structure interpretable in a consistent manner across the supported tasks, but restricts the range of discoverable exceptional patterns. In particular, it does not establish a causal interaction.
+
+\subsection{Search strategies and data handling}
+
+The reviewed methods employ different search strategies. Information-theoretic and probabilistic approaches use depth-first search with pruning \cite{suzukiShimura1996,suzuki1996unexpected,suzuki1997pedre}. The relative interestingness approach generates candidate exceptions by pairing previously discovered commonsense rules \cite{hussain2000relative}. Evolutionary and swarm intelligence approaches use stochastic optimization to induce classification rules and discover their exceptions \cite{vashishtha2013evolutionary,ratnoo2018aco}. The related study of Pathak and Vashistha \cite{pathak2015nature} discusses nature-inspired rule mining and proposes a modification of cAnt-MinerPB for exception discovery; it is not counted as a separately evaluated algorithm in the tables.
+
+The algorithms implemented in \texttt{exception-rules} employ separate-and-conquer induction. During the growth of a commonsense rule, the algorithm searches for an additional premise satisfying the reference and exception rule criteria. Unlike approaches that first enumerate frequent itemsets or candidate commonsense rules, this strategy integrates exception discovery into rule induction. Candidate conditions are generated from nominal attribute values and numerical thresholds between adjacent distinct observed values. Consequently, global discretization of numerical attributes is not required. The search is heuristic, however, and does not guarantee discovery of every triplet satisfying the definition.
+
+\subsection{Supported learning tasks and related approaches}
+
+The earlier exception rule mining methods reviewed in Tables~\ref{tab:exception_capabilities} and~\ref{tab:exception_methodology} address categorical outcomes. Some discover descriptive patterns with categorical conclusions, whereas others induce classification models with explicit exceptions. \texttt{exception-rules} applies a common triplet representation to classification, regression, and survival analysis. For classification, exceptions change the class conclusion. For regression, exceptions are identified through deviations of subgroup means from the descriptive variability bands of the two parent rules, together with additional statistical screening. For survival analysis, exceptions concern differences in empirical survival distributions, with right-censored observations accounted for by Kaplan--Meier estimation.
+
+Exception rule mining is related to subgroup discovery, contrast set mining, emerging pattern mining, and exceptional model mining \cite{kraljNovak2009survey,lemmerich2014,furnkranzKliegr2015}. These approaches seek descriptions of subsets exhibiting unusual or contrasting target characteristics or model properties. Some support numerical targets and more complex target models, and implementations such as VIKAMINE are described in the literature \cite{lemmerich2014}. Their existence should therefore be distinguished from software availability for the dedicated exception rule mining algorithms listed in Table~\ref{tab:exception_capabilities}. The distinguishing objective of the present formulation is to identify an exceptional intersection of two parent subgroups with compatible outcomes, rather than merely a subgroup that deviates from a selected reference population or model.
+
+\subsection{Software availability and reproducibility}
+
+To the best of our knowledge, no publicly available implementations
+of the reviewed exception rule mining algorithms could be identified.
+Furthermore, the original publications do not provide sufficient
+algorithmic and implementation details to enable their faithful
+reimplementation. Consequently, independently reconstructed
+implementations would require additional assumptions and design
+decisions that could affect the experimental results and the fairness
+of the comparison.
+
+For these reasons, we provide a qualitative comparison based on
+the original publications, focusing on supported learning tasks,
+exception rule definitions, search strategies, rule evaluation
+criteria, data handling capabilities, and the scope of empirical
+evaluation.
