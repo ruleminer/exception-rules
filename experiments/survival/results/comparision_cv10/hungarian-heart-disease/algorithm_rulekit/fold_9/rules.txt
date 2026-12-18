@@ -1,0 +1,46 @@
+
+CR 0: IF cp = {2} AND oldpeak < 0.50 THEN class = 0 (p=79, n=1, P=170, N=95)
+
+CR 1: IF cp = {2} AND exang = {0} AND oldpeak < 2.50 AND age < 55.50 THEN class = 0 (p=78, n=1, P=170, N=95)
+
+CR 2: IF thalach >= 175.50 THEN class = 0 (p=12, n=0, P=170, N=95)
+
+CR 3: IF slope = {1} THEN class = 0 (p=11, n=0, P=170, N=95)
+
+CR 4: IF thal = {3} THEN class = 0 (p=6, n=0, P=170, N=95)
+
+CR 5: IF oldpeak < 0.90 AND exang = {0} AND sex = {0} AND fbs = {0} THEN class = 0 (p=44, n=0, P=170, N=95)
+
+CR 6: IF oldpeak < 0.90 AND exang = {0} AND age < 57.50 AND trestbps >= 119.00 THEN class = 0 (p=107, n=10, P=170, N=95)
+
+CR 7: IF oldpeak < 0.90 AND exang = {0} AND age < 57.50 AND thalach >= 113.00 AND chol < 479.50 THEN class = 0 (p=110, n=12, P=170, N=95)
+
+CR 8: IF oldpeak < 0.90 AND exang = {0} AND trestbps >= 119.00 AND age < 62.50 AND thalach >= 95.00 THEN class = 0 (p=115, n=12, P=170, N=95)
+
+CR 9: IF oldpeak < 0.90 AND thalach >= 97.00 AND trestbps >= 119.00 AND chol < 451.50 AND age < 62.50 THEN class = 0 (p=111, n=14, P=170, N=95)
+
+CR 10: IF sex = {0} AND trestbps < 133.50 AND age >= 33.50 AND thalach >= 105.00 AND fbs = {0} THEN class = 0 (p=41, n=1, P=170, N=95)
+
+CR 11: IF thalach >= 109.00 AND trestbps < 152.50 AND chol < 332.00 AND age < 62.50 AND trestbps >= 107.00 THEN class = 0 (p=125, n=46, P=170, N=95)
+
+CR 12: IF exang = {0} AND sex = {0} AND thalach < 149.00 THEN class = 0 (p=31, n=0, P=170, N=95)
+
+CR 13: IF slope = {2} AND sex = {1} AND trestbps >= 124.50 AND oldpeak >= 0.75 AND age < 58.50 THEN class = 1 (p=41, n=0, P=95, N=170)
+
+CR 14: IF slope = {2} AND sex = {1} AND oldpeak >= 0.75 AND cp = {4} AND trestbps >= 111.00 THEN class = 1 (p=47, n=2, P=95, N=170)
+
+CR 15: IF slope = {2} AND cp = {4} AND oldpeak >= 0.90 THEN class = 1 (p=54, n=7, P=95, N=170)
+
+CR 16: IF slope = {2} THEN class = 1 (p=65, n=17, P=95, N=170)
+
+CR 17: IF exang = {1} AND sex = {1} AND cp = {4} THEN class = 1 (p=52, n=6, P=95, N=170)
+
+CR 18: IF cp = {4} AND thalach < 131.00 AND sex = {1} AND trestbps < 175.00 THEN class = 1 (p=50, n=7, P=95, N=170)
+
+CR 19: IF cp = {4} AND sex = {1} AND thalach < 167.00 AND chol >= 150.50 THEN class = 1 (p=63, n=20, P=95, N=170)
+
+CR 20: IF thalach < 141.00 AND sex = {1} AND chol >= 171.50 AND trestbps < 175.00 THEN class = 1 (p=57, n=34, P=95, N=170)
+
+CR 21: IF chol >= 261.50 AND thalach < 177.50 AND age < 52.50 AND trestbps < 170.00 THEN class = 1 (p=28, n=27, P=95, N=170)
+
+CR 22: IF fbs = {1} AND thalach >= 165.00 THEN class = 1 (p=2, n=0, P=95, N=170)

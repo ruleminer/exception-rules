@@ -1,0 +1,36 @@
+
+CR 0: IF lym_nodes_dimin >= 1.50 AND by_pass = {yes} THEN class = fibrosis (p=3, n=0, P=3, N=130)
+
+CR 1: IF changes_in_stru = {stripped} THEN class = malign_lymph (p=7, n=0, P=55, N=78)
+
+CR 2: IF changes_in_node = {lac_central} AND lym_nodes_enlar >= 2.50 THEN class = malign_lymph (p=16, n=0, P=55, N=78)
+
+CR 3: IF lym_nodes_enlar >= 3.50 AND special_forms = {vesicles} THEN class = malign_lymph (p=17, n=0, P=55, N=78)
+
+CR 4: IF no_of_nodes_in >= 4.50 AND by_pass = {no} THEN class = malign_lymph (p=14, n=0, P=55, N=78)
+
+CR 5: IF no_of_nodes_in >= 2.50 AND by_pass = {no} AND special_forms = {vesicles} AND dislocation_of = {yes} THEN class = malign_lymph (p=22, n=0, P=55, N=78)
+
+CR 6: IF block_of_affere = {no} AND special_forms = {vesicles} AND changes_in_lym = {oval} THEN class = malign_lymph (p=20, n=0, P=55, N=78)
+
+CR 7: IF block_of_affere = {no} AND early_uptake_in = {yes} AND exclusion_of_no = {yes} THEN class = malign_lymph (p=30, n=4, P=55, N=78)
+
+CR 8: IF changes_in_node = {lacunar} AND lym_nodes_enlar >= 1.50 AND bl_of_lymph_s = {no} THEN class = malign_lymph (p=21, n=11, P=55, N=78)
+
+CR 9: IF lym_nodes_dimin < 1.50 THEN class = malign_lymph (p=54, n=74, P=55, N=78)
+
+CR 10: IF changes_in_node = {lac_margin} AND block_of_affere = {yes} AND no_of_nodes_in < 3.50 AND lym_nodes_enlar < 3.50 THEN class = metastases (p=42, n=0, P=73, N=60)
+
+CR 11: IF changes_in_node = {lac_margin} AND block_of_affere = {yes} THEN class = metastases (p=47, n=3, P=73, N=60)
+
+CR 12: IF changes_in_node = {lac_margin} AND no_of_nodes_in < 3.50 AND lym_nodes_enlar < 3.50 AND exclusion_of_no = {yes} THEN class = metastases (p=43, n=5, P=73, N=60)
+
+CR 13: IF no_of_nodes_in < 1.50 AND block_of_affere = {yes} THEN class = metastases (p=27, n=0, P=73, N=60)
+
+CR 14: IF no_of_nodes_in < 1.50 AND lymphatics = {arched} AND extravasates = {no} THEN class = metastases (p=16, n=2, P=73, N=60)
+
+CR 15: IF no_of_nodes_in < 2.50 AND lym_nodes_enlar < 3.50 THEN class = metastases (p=59, n=23, P=73, N=60)
+
+CR 16: IF dislocation_of = {no} AND changes_in_lym = {round} THEN class = metastases (p=17, n=0, P=73, N=60)
+
+CR 17: IF lymphatics = {normal} THEN class = normal (p=2, n=0, P=2, N=131)

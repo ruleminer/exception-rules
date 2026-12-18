@@ -1,0 +1,54 @@
+
+CR 0: IF TSH >= 6.05 AND FTI >= 64.50 AND on_thyroxine = {f} AND TT4 < 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=159, n=2, P=174, N=3221)
+
+CR 1: IF TSH >= 6.05 AND TT4 >= 63.50 AND on_thyroxine = {f} AND TT4 < 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=165, n=9, P=174, N=3221)
+
+CR 2: IF TSH >= 6.05 AND on_thyroxine = {f} AND TSH < 28.50 AND thyroid_surgery = {f} AND age < 83.50 THEN class = compensated_hypothyroid (p=157, n=29, P=174, N=3221)
+
+CR 3: IF TSH < 6.05 AND TT4 >= 48.50 THEN class = negative (p=2693, n=0, P=3133, N=262)
+
+CR 4: IF TSH < 6.05 AND TT4 >= 27.00 THEN class = negative (p=2712, n=1, P=3133, N=262)
+
+CR 5: IF TSH < 6.05 THEN class = negative (p=2735, n=2, P=3133, N=262)
+
+CR 6: IF TSH < 6.65 AND TT4 >= 60.50 AND age >= 1.50 THEN class = negative (p=2661, n=18, P=3133, N=262)
+
+CR 7: IF TSH < 7.05 AND FTI >= 67.50 THEN class = negative (p=2569, n=25, P=3133, N=262)
+
+CR 8: IF TSH < 7.65 AND FTI >= 67.50 THEN class = negative (p=2575, n=37, P=3133, N=262)
+
+CR 9: IF TSH < 8.15 AND TT4 >= 64.50 AND age >= 1.50 AND lithium = {f} THEN class = negative (p=2631, n=50, P=3133, N=262)
+
+CR 10: IF TSH < 8.55 AND FTI >= 79.50 AND lithium = {f} THEN class = negative (p=2449, n=46, P=3133, N=262)
+
+CR 11: IF FTI >= 134.50 AND age < 84.50 THEN class = negative (p=470, n=0, P=3133, N=262)
+
+CR 12: IF TT4 >= 148.50 THEN class = negative (p=338, n=0, P=3133, N=262)
+
+CR 13: IF TSH_measured = {f} THEN class = negative (p=325, n=0, P=3133, N=262)
+
+CR 14: IF FTI >= 114.50 AND age >= 9.00 AND age < 82.50 AND TT4 >= 106.50 THEN class = negative (p=879, n=5, P=3133, N=262)
+
+CR 15: IF FTI >= 103.50 AND on_thyroxine = {t} THEN class = negative (p=310, n=0, P=3133, N=262)
+
+CR 16: IF TT4 >= 91.50 AND on_thyroxine = {t} THEN class = negative (p=345, n=0, P=3133, N=262)
+
+CR 17: IF FTI >= 85.50 AND TSH < 14.50 AND query_hypothyroid = {f} AND query_on_thyroxine = {f} AND age >= 1.50 THEN class = negative (p=2205, n=70, P=3133, N=262)
+
+CR 18: IF on_thyroxine = {t} AND TT4 >= 68.00 THEN class = negative (p=387, n=0, P=3133, N=262)
+
+CR 19: IF thyroid_surgery = {t} AND T3 < 2.05 THEN class = negative (p=24, n=0, P=3133, N=262)
+
+CR 20: IF query_hypothyroid = {f} AND TSH < 50.50 AND age >= 7.50 AND tumor = {f} AND I131_treatment = {f} THEN class = negative (p=2526, n=165, P=3133, N=262)
+
+CR 21: IF FTI < 57.50 AND TSH >= 6.15 AND thyroid_surgery = {f} THEN class = primary_hypothyroid (p=67, n=1, P=86, N=3309)
+
+CR 22: IF FTI < 59.50 AND TSH >= 6.15 AND age >= 17.50 THEN class = primary_hypothyroid (p=70, n=2, P=86, N=3309)
+
+CR 23: IF TSH >= 41.50 AND TT4 < 63.50 AND thyroid_surgery = {f} THEN class = primary_hypothyroid (p=51, n=1, P=86, N=3309)
+
+CR 24: IF FTI < 64.50 AND TSH >= 8.50 AND thyroid_surgery = {f} THEN class = primary_hypothyroid (p=76, n=1, P=86, N=3309)
+
+CR 25: IF TSH >= 6.65 AND TT4_measured = {f} AND age < 61.50 AND T3_measured = {f} THEN class = primary_hypothyroid (p=3, n=0, P=86, N=3309)
+
+CR 26: IF TT4 < 48.50 AND TSH < 4.65 AND referral_source = {other} AND age >= 39.50 AND age < 49.50 THEN class = secondary_hypothyroid (p=2, n=0, P=2, N=3393)

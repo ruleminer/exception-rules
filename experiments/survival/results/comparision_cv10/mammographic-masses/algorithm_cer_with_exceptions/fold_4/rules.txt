@@ -1,0 +1,52 @@
+
+CR 0: IF bi_rads_assessment >= 4.50 AND density <= 3.00 AND density >= 1.50 THEN class = 1 (p=263, n=32, P=400, N=465)
+
+CR 1: IF bi_rads_assessment >= 4.50 AND density <= 4.00 THEN class = 1 (p=269, n=36, P=400, N=465)
+
+CR 2: IF bi_rads_assessment >= 4.50 THEN class = 1 (p=278, n=40, P=400, N=465)
+
+CR 3: IF shape = {4} AND age >= 59.50 THEN class = 1 (p=166, n=25, P=400, N=465)
+
+CR 4: IF shape = {4} AND bi_rads_assessment >= 3.50 THEN class = 1 (p=277, n=69, P=400, N=465)
+
+CR 5: IF age >= 70.00 THEN class = 1 (p=115, n=28, P=400, N=465)
+
+CR 6: IF age >= 66.50 AND density >= 2.50 THEN class = 1 (p=145, n=35, P=400, N=465)
+
+CR 7: IF age >= 64.00 AND density >= 2.50 AND density <= 3.00 AND bi_rads_assessment >= 4.00 THEN class = 1 (p=177, n=57, P=400, N=465)
+
+CR 8: IF margin = {4} AND age >= 55.50 AND density >= 1.50 AND bi_rads_assessment >= 4.00 THEN class = 1 (p=119, n=34, P=400, N=465)
+
+CR 9: IF age >= 57.50 AND density <= 3.00 THEN class = 1 (p=252, n=121, P=400, N=465)
+
+CR 10: IF age >= 53.50 THEN class = 1 (p=301, n=197, P=400, N=465)
+
+CR 11: IF age >= 50.00 AND density >= 3.00 AND density <= 3.00 AND bi_rads_assessment >= 3.00 THEN class = 1 (p=296, n=189, P=400, N=465)
+
+CR 12: IF age >= 45.00 AND bi_rads_assessment >= 3.00 THEN class = 1 (p=349, n=297, P=400, N=465)
+
+CR 13: IF age >= 41.50 AND bi_rads_assessment >= 4.00 THEN class = 1 (p=362, n=309, P=400, N=465)
+
+CR 14: IF margin = {1} THEN class = 0 (p=285, n=37, P=465, N=400)
+
+CR 15: IF bi_rads_assessment <= 4.00 AND age <= 63.00 THEN class = 0 (p=359, n=69, P=465, N=400)
+
+CR 16: IF bi_rads_assessment <= 4.00 AND age <= 66.00 THEN class = 0 (p=386, n=81, P=465, N=400)
+
+CR 17: IF bi_rads_assessment <= 4.00 AND age <= 68.00 THEN class = 0 (p=398, n=92, P=465, N=400)
+
+CR 18: IF bi_rads_assessment <= 4.00 AND age <= 76.00 AND bi_rads_assessment >= 1.00 THEN class = 0 (p=417, n=111, P=465, N=400)
+
+CR 19: IF shape = {2} THEN class = 0 (p=159, n=35, P=465, N=400)
+
+CR 20: IF age <= 43.00 THEN class = 0 (p=150, n=35, P=465, N=400)
+
+CR 21: IF age <= 53.00 AND bi_rads_assessment <= 5.00 THEN class = 0 (p=266, n=91, P=465, N=400)
+
+CR 22: IF age <= 56.00 THEN class = 0 (p=304, n=123, P=465, N=400)
+
+CR 23: IF age <= 62.00 AND bi_rads_assessment <= 5.00 THEN class = 0 (p=375, n=189, P=465, N=400)
+
+CR 24: IF age <= 69.00 AND bi_rads_assessment <= 5.00 THEN class = 0 (p=434, n=274, P=465, N=400)
+
+CR 25: IF age <= 86.00 AND bi_rads_assessment <= 5.00 AND bi_rads_assessment >= 1.00 THEN class = 0 (p=460, n=377, P=465, N=400)

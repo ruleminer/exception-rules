@@ -1,0 +1,40 @@
+
+CR 0: deg-malig <= 2.5 and tumor-size != 10-14 and inv-nodes != 0-2 and breast != left and inv-nodes != 9-11 => class: no-recurrence-events, samples: 16, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 1: deg-malig <= 2.5 and tumor-size != 10-14 and inv-nodes != 0-2 and breast != left and inv-nodes = 9-11 => class: no-recurrence-events, samples: 4, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 2: deg-malig <= 2.5 and tumor-size != 10-14 and inv-nodes != 0-2 and breast = left and age != 50-59 => class: recurrence-events, samples: 7, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 3: deg-malig <= 2.5 and tumor-size != 10-14 and inv-nodes != 0-2 and breast = left and age = 50-59 => class: no-recurrence-events, samples: 6, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 4: deg-malig <= 2.5 and tumor-size != 10-14 and inv-nodes = 0-2 and breast-quad != right_low and menopause != ge40 => class: no-recurrence-events, samples: 65, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 5: deg-malig <= 2.5 and tumor-size != 10-14 and inv-nodes = 0-2 and breast-quad != right_low and menopause = ge40 => class: no-recurrence-events, samples: 48, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 6: deg-malig <= 2.5 and tumor-size != 10-14 and inv-nodes = 0-2 and breast-quad = right_low => class: no-recurrence-events, samples: 14, class_counts: {'no-recurrence-events': 1, 'recurrence-events': 0}
+
+CR 7: deg-malig <= 2.5 and tumor-size = 10-14 => class: no-recurrence-events, samples: 22, class_counts: {'no-recurrence-events': 1, 'recurrence-events': 0}
+
+CR 8: deg-malig > 2.5 and inv-nodes != 0-2 and inv-nodes != 6-8 and age != 50-59 and breast-quad != left_low => class: recurrence-events, samples: 6, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 9: deg-malig > 2.5 and inv-nodes != 0-2 and inv-nodes != 6-8 and age != 50-59 and breast-quad = left_low => class: recurrence-events, samples: 9, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 10: deg-malig > 2.5 and inv-nodes != 0-2 and inv-nodes != 6-8 and age = 50-59 and breast-quad != left_up => class: recurrence-events, samples: 6, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 11: deg-malig > 2.5 and inv-nodes != 0-2 and inv-nodes != 6-8 and age = 50-59 and breast-quad = left_up => class: no-recurrence-events, samples: 3, class_counts: {'no-recurrence-events': 1, 'recurrence-events': 0}
+
+CR 12: deg-malig > 2.5 and inv-nodes != 0-2 and inv-nodes = 6-8 => class: recurrence-events, samples: 7, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 1}
+
+CR 13: deg-malig > 2.5 and inv-nodes = 0-2 and age != 60-69 and menopause != premeno and tumor-size != 30-34 => class: no-recurrence-events, samples: 10, class_counts: {'no-recurrence-events': 1, 'recurrence-events': 0}
+
+CR 14: deg-malig > 2.5 and inv-nodes = 0-2 and age != 60-69 and menopause != premeno and tumor-size = 30-34 => class: no-recurrence-events, samples: 3, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 15: deg-malig > 2.5 and inv-nodes = 0-2 and age != 60-69 and menopause = premeno and tumor-size != 25-29 => class: no-recurrence-events, samples: 17, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 16: deg-malig > 2.5 and inv-nodes = 0-2 and age != 60-69 and menopause = premeno and tumor-size = 25-29 => class: recurrence-events, samples: 4, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 17: deg-malig > 2.5 and inv-nodes = 0-2 and age = 60-69 and breast-quad != left_low and irradiat != no => class: recurrence-events, samples: 3, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 18: deg-malig > 2.5 and inv-nodes = 0-2 and age = 60-69 and breast-quad != left_low and irradiat = no => class: recurrence-events, samples: 4, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}
+
+CR 19: deg-malig > 2.5 and inv-nodes = 0-2 and age = 60-69 and breast-quad = left_low => class: no-recurrence-events, samples: 3, class_counts: {'no-recurrence-events': 0, 'recurrence-events': 0}

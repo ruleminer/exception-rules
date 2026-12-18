@@ -1,0 +1,42 @@
+
+CR 0: surgery != no and outcome != euthanized and pain != alert no pain and pulse <= 44.5 and respiratory_rate <= 22 => class: yes, samples: 9, class_counts: {'no': 0, 'yes': 0}
+
+CR 1: surgery != no and outcome != euthanized and pain != alert no pain and pulse <= 44.5 and respiratory_rate > 22 => class: yes, samples: 7, class_counts: {'no': 0, 'yes': 1}
+
+CR 2: surgery != no and outcome != euthanized and pain != alert no pain and pulse > 44.5 and pulse <= 116 => class: yes, samples: 120, class_counts: {'no': 0, 'yes': 0}
+
+CR 3: surgery != no and outcome != euthanized and pain != alert no pain and pulse > 44.5 and pulse > 116 => class: yes, samples: 21, class_counts: {'no': 0, 'yes': 0}
+
+CR 4: surgery != no and outcome != euthanized and pain = alert no pain and pulse <= 46 and total_protein <= 31.75 => class: yes, samples: 4, class_counts: {'no': 0, 'yes': 1}
+
+CR 5: surgery != no and outcome != euthanized and pain = alert no pain and pulse <= 46 and total_protein > 31.75 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 6: surgery != no and outcome != euthanized and pain = alert no pain and pulse > 46 => class: no, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 7: surgery != no and outcome = euthanized and total_protein <= 58.5 and pulse <= 84 => class: yes, samples: 8, class_counts: {'no': 0, 'yes': 1}
+
+CR 8: surgery != no and outcome = euthanized and total_protein <= 58.5 and pulse > 84 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 9: surgery != no and outcome = euthanized and total_protein > 58.5 and total_protein <= 63 => class: no, samples: 5, class_counts: {'no': 1, 'yes': 0}
+
+CR 10: surgery != no and outcome = euthanized and total_protein > 58.5 and total_protein > 63 and pulse <= 83 => class: yes, samples: 7, class_counts: {'no': 0, 'yes': 0}
+
+CR 11: surgery != no and outcome = euthanized and total_protein > 58.5 and total_protein > 63 and pulse > 83 => class: no, samples: 7, class_counts: {'no': 0, 'yes': 0}
+
+CR 12: surgery = no and outcome != lived and temp != extremities_normal and rectal_temperature <= 38.15 and abdominal != distension_none => class: yes, samples: 16, class_counts: {'no': 0, 'yes': 1}
+
+CR 13: surgery = no and outcome != lived and temp != extremities_normal and rectal_temperature <= 38.15 and abdominal = distension_none => class: no, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 14: surgery = no and outcome != lived and temp != extremities_normal and rectal_temperature > 38.15 and rectal_temperature <= 38.75 => class: no, samples: 7, class_counts: {'no': 0, 'yes': 0}
+
+CR 15: surgery = no and outcome != lived and temp != extremities_normal and rectal_temperature > 38.15 and rectal_temperature > 38.75 => class: yes, samples: 6, class_counts: {'no': 0, 'yes': 1}
+
+CR 16: surgery = no and outcome != lived and temp = extremities_normal => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 17: surgery = no and outcome = lived and abdominal != distension_moderate and nasogastric_reflux_PH <= 5.15 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 18: surgery = no and outcome = lived and abdominal != distension_moderate and nasogastric_reflux_PH > 5.15 and respiratory_rate <= 34 => class: no, samples: 73, class_counts: {'no': 0, 'yes': 0}
+
+CR 19: surgery = no and outcome = lived and abdominal != distension_moderate and nasogastric_reflux_PH > 5.15 and respiratory_rate > 34 => class: no, samples: 16, class_counts: {'no': 0, 'yes': 0}
+
+CR 20: surgery = no and outcome = lived and abdominal = distension_moderate => class: yes, samples: 5, class_counts: {'no': 0, 'yes': 0}

@@ -1,0 +1,28 @@
+
+CR 0: IF ALBUMIN >= 3.85 AND SPIDERS = {no} THEN class = LIVE (p=58, n=0, P=111, N=29)
+
+CR 1: IF ALBUMIN >= 3.85 AND BILIRUBIN <= 1.80 THEN class = LIVE (p=69, n=1, P=111, N=29)
+
+CR 2: IF FATIGUE = {no} AND HISTOLOGY = {no} THEN class = LIVE (p=32, n=0, P=111, N=29)
+
+CR 3: IF FATIGUE = {no} AND VARICES = {no} THEN class = LIVE (p=46, n=1, P=111, N=29)
+
+CR 4: IF ALBUMIN >= 3.75 AND BILIRUBIN >= 0.55 AND VARICES = {no} THEN class = LIVE (p=72, n=3, P=111, N=29)
+
+CR 5: IF PROTIME >= 50.50 AND ALK_PHOSPHATE <= 229.00 AND SGOT >= 23.50 THEN class = LIVE (p=42, n=0, P=111, N=29)
+
+CR 6: IF BILIRUBIN <= 1.15 AND VARICES = {no} AND BILIRUBIN >= 0.55 AND AGE <= 61.50 THEN class = LIVE (p=70, n=2, P=111, N=29)
+
+CR 7: IF HISTOLOGY = {no} AND ALBUMIN >= 2.75 AND ALK_PHOSPHATE <= 247.50 AND LIVER_BIG = {yes} THEN class = LIVE (p=49, n=1, P=111, N=29)
+
+CR 8: IF ASCITES = {no} AND SGOT <= 152.50 THEN class = LIVE (p=88, n=10, P=111, N=29)
+
+CR 9: IF ALBUMIN <= 2.85 AND LIVER_BIG = {yes} THEN class = DIE (p=8, n=0, P=29, N=111)
+
+CR 10: IF ASCITES = {yes} AND AGE >= 30.50 AND SGOT <= 84.50 THEN class = DIE (p=10, n=0, P=29, N=111)
+
+CR 11: IF PROTIME <= 44.50 AND HISTOLOGY = {yes} AND PROTIME >= 26.00 THEN class = DIE (p=12, n=0, P=29, N=111)
+
+CR 12: IF BILIRUBIN >= 1.65 AND AGE >= 38.50 AND SGOT <= 255.50 AND SEX = {female} THEN class = DIE (p=13, n=2, P=29, N=111)
+
+CR 13: IF AGE >= 33.00 AND SEX = {female} AND ANTIVIRALS = {no} AND AGE <= 74.00 THEN class = DIE (p=26, n=55, P=29, N=111)

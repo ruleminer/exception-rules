@@ -1,0 +1,46 @@
+
+CR 0: surgery != yes and outcome != lived and mucous != membranes_bright red and rectal_temperature <= 38.15 and peripheral != pulse_normal => class: yes, samples: 14, class_counts: {'no': 0, 'yes': 1}
+
+CR 1: surgery != yes and outcome != lived and mucous != membranes_bright red and rectal_temperature <= 38.15 and peripheral = pulse_normal => class: yes, samples: 9, class_counts: {'no': 0, 'yes': 0}
+
+CR 2: surgery != yes and outcome != lived and mucous != membranes_bright red and rectal_temperature > 38.15 and outcome != died => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 3: surgery != yes and outcome != lived and mucous != membranes_bright red and rectal_temperature > 38.15 and outcome = died => class: no, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 4: surgery != yes and outcome != lived and mucous = membranes_bright red and capillary != refill_time_>=3 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 5: surgery != yes and outcome != lived and mucous = membranes_bright red and capillary = refill_time_>=3 => class: no, samples: 5, class_counts: {'no': 1, 'yes': 0}
+
+CR 6: surgery != yes and outcome = lived and respiratory_rate <= 51.5 and total_protein <= 72.5 and total_protein <= 6.05 => class: no, samples: 12, class_counts: {'no': 0, 'yes': 0}
+
+CR 7: surgery != yes and outcome = lived and respiratory_rate <= 51.5 and total_protein <= 72.5 and total_protein > 6.05 => class: no, samples: 75, class_counts: {'no': 0, 'yes': 0}
+
+CR 8: surgery != yes and outcome = lived and respiratory_rate <= 51.5 and total_protein > 72.5 and packed_cell_volume <= 47.5 => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 9: surgery != yes and outcome = lived and respiratory_rate <= 51.5 and total_protein > 72.5 and packed_cell_volume > 47.5 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}
+
+CR 10: surgery != yes and outcome = lived and respiratory_rate > 51.5 => class: yes, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 11: surgery = yes and total_protein <= 59 and peristalsis != normal and respiratory_rate <= 13 and nasogastric != tube_slight => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 12: surgery = yes and total_protein <= 59 and peristalsis != normal and respiratory_rate <= 13 and nasogastric = tube_slight => class: yes, samples: 5, class_counts: {'no': 0, 'yes': 1}
+
+CR 13: surgery = yes and total_protein <= 59 and peristalsis != normal and respiratory_rate > 13 and rectal_temperature <= 38.85 => class: yes, samples: 116, class_counts: {'no': 0, 'yes': 0}
+
+CR 14: surgery = yes and total_protein <= 59 and peristalsis != normal and respiratory_rate > 13 and rectal_temperature > 38.85 => class: yes, samples: 17, class_counts: {'no': 0, 'yes': 0}
+
+CR 15: surgery = yes and total_protein <= 59 and peristalsis = normal and pulse <= 42 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}
+
+CR 16: surgery = yes and total_protein <= 59 and peristalsis = normal and pulse > 42 and abdomen != distended large intestine => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 17: surgery = yes and total_protein <= 59 and peristalsis = normal and pulse > 42 and abdomen = distended large intestine => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 18: surgery = yes and total_protein > 59 and total_protein <= 63 => class: no, samples: 5, class_counts: {'no': 1, 'yes': 0}
+
+CR 19: surgery = yes and total_protein > 59 and total_protein > 63 and outcome != lived and pulse <= 83 => class: yes, samples: 8, class_counts: {'no': 0, 'yes': 0}
+
+CR 20: surgery = yes and total_protein > 59 and total_protein > 63 and outcome != lived and pulse > 83 => class: no, samples: 9, class_counts: {'no': 0, 'yes': 0}
+
+CR 21: surgery = yes and total_protein > 59 and total_protein > 63 and outcome = lived and respiratory_rate <= 17 => class: no, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 22: surgery = yes and total_protein > 59 and total_protein > 63 and outcome = lived and respiratory_rate > 17 => class: yes, samples: 20, class_counts: {'no': 0, 'yes': 1}

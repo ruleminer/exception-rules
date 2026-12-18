@@ -1,0 +1,22 @@
+
+CR 0: IF ALBUMIN >= 3.85 THEN class = LIVE (p=73, n=3, P=111, N=29)
+
+CR 1: IF FATIGUE = {no} THEN class = LIVE (p=48, n=2, P=111, N=29)
+
+CR 2: IF ALBUMIN >= 3.55 THEN class = LIVE (p=83, n=7, P=111, N=29)
+
+CR 3: IF BILIRUBIN <= 1.15 THEN class = LIVE (p=76, n=7, P=111, N=29)
+
+CR 4: IF HISTOLOGY = {no} THEN class = LIVE (p=72, n=7, P=111, N=29)
+
+CR 5: IF ASCITES = {no} AND SPLEEN_PALPABLE = {no} THEN class = LIVE (p=88, n=8, P=111, N=29)
+
+CR 6: IF ALBUMIN <= 2.85 AND LIVER_BIG = {yes} THEN class = DIE (p=8, n=0, P=29, N=111)
+
+CR 7: IF ASCITES = {yes} AND AGE >= 30.50 AND SGOT <= 84.50 THEN class = DIE (p=10, n=0, P=29, N=111)
+
+CR 8: IF PROTIME <= 44.50 AND HISTOLOGY = {yes} THEN class = DIE (p=12, n=2, P=29, N=111)
+
+CR 9: IF BILIRUBIN >= 1.65 AND AGE >= 38.50 AND SGOT <= 255.50 THEN class = DIE (p=13, n=3, P=29, N=111)
+
+CR 10: IF AGE >= 33.00 AND SEX = {female} AND ANTIVIRALS = {no} AND AGE <= 74.00 THEN class = DIE (p=26, n=55, P=29, N=111)

@@ -1,0 +1,24 @@
+
+CR 0: sex != male and pclass != 3rd and pclass != 1st and age != child and pclass != 2nd => class: yes, samples: 19, class_counts: {'no': 0, 'yes': 0}
+
+CR 1: sex != male and pclass != 3rd and pclass != 1st and age != child and pclass = 2nd => class: yes, samples: 88, class_counts: {'no': 0, 'yes': 0}
+
+CR 2: sex != male and pclass != 3rd and pclass != 1st and age = child => class: yes, samples: 12, class_counts: {'no': 0, 'yes': 1}
+
+CR 3: sex != male and pclass != 3rd and pclass = 1st => class: yes, samples: 133, class_counts: {'no': 0, 'yes': 0}
+
+CR 4: sex != male and pclass = 3rd and age != adult => class: no, samples: 29, class_counts: {'no': 0, 'yes': 0}
+
+CR 5: sex != male and pclass = 3rd and age = adult => class: no, samples: 146, class_counts: {'no': 0, 'yes': 0}
+
+CR 6: sex = male and age != child and pclass != 1st and pclass != crew and pclass != 3rd => class: no, samples: 149, class_counts: {'no': 0, 'yes': 0}
+
+CR 7: sex = male and age != child and pclass != 1st and pclass != crew and pclass = 3rd => class: no, samples: 417, class_counts: {'no': 0, 'yes': 0}
+
+CR 8: sex = male and age != child and pclass != 1st and pclass = crew => class: no, samples: 766, class_counts: {'no': 0, 'yes': 0}
+
+CR 9: sex = male and age != child and pclass = 1st => class: no, samples: 162, class_counts: {'no': 0, 'yes': 0}
+
+CR 10: sex = male and age = child and pclass != 3rd => class: yes, samples: 13, class_counts: {'no': 0, 'yes': 1}
+
+CR 11: sex = male and age = child and pclass = 3rd => class: no, samples: 47, class_counts: {'no': 0, 'yes': 0}

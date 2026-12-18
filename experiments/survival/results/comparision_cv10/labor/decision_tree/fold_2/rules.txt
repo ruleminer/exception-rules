@@ -1,0 +1,12 @@
+
+CR 0: wage-increase-first-year <= 2.9 and statutory-holidays <= 11.5 and pension != empl_contr => class: bad, samples: 8, class_counts: {'bad': 1, 'good': 0}
+
+CR 1: wage-increase-first-year <= 2.9 and statutory-holidays <= 11.5 and pension = empl_contr => class: bad, samples: 4, class_counts: {'bad': 0, 'good': 0}
+
+CR 2: wage-increase-first-year <= 2.9 and statutory-holidays > 11.5 => class: good, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 3: wage-increase-first-year > 2.9 and longterm-disability-assistance != yes => class: bad, samples: 5, class_counts: {'bad': 1, 'good': 0}
+
+CR 4: wage-increase-first-year > 2.9 and longterm-disability-assistance = yes and wage-increase-second-year <= 3.75 => class: good, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 5: wage-increase-first-year > 2.9 and longterm-disability-assistance = yes and wage-increase-second-year > 3.75 => class: good, samples: 28, class_counts: {'bad': 0, 'good': 1}

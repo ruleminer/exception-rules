@@ -1,0 +1,20 @@
+
+CR 0: IF survival >= 21.50 AND wall-motion-score < 20.50 AND age-at-heart-attack < 73.50 THEN class = 0 (p=54, n=0, P=79, N=39)
+
+CR 1: IF survival >= 21.50 AND wall-motion-index < 1.89 THEN class = 0 (p=58, n=1, P=79, N=39)
+
+CR 2: IF epss < 19.15 AND survival >= 15.50 THEN class = 0 (p=57, n=1, P=79, N=39)
+
+CR 3: IF survival >= 11.00 AND epss < 19.15 AND age-at-heart-attack < 73.50 THEN class = 0 (p=57, n=1, P=79, N=39)
+
+CR 4: IF survival >= 8.25 AND age-at-heart-attack < 73.50 AND wall-motion-index < 1.91 AND fractional-shortening >= 0.03 THEN class = 0 (p=63, n=2, P=79, N=39)
+
+CR 5: IF survival >= 0.88 AND lvdd < 6.25 AND wall-motion-score < 25.00 AND age-at-heart-attack < 73.50 THEN class = 0 (p=67, n=11, P=79, N=39)
+
+CR 6: IF survival < 8.25 AND mult < 0.96 THEN class = 1 (p=27, n=0, P=39, N=79)
+
+CR 7: IF survival < 15.50 THEN class = 1 (p=32, n=11, P=39, N=79)
+
+CR 8: IF survival < 28.50 AND fractional-shortening < 0.24 AND age-at-heart-attack >= 55.00 AND mult < 0.96 THEN class = 1 (p=25, n=14, P=39, N=79)
+
+CR 9: IF fractional-shortening < 0.24 AND age-at-heart-attack >= 57.50 AND mult >= 0.79 AND epss >= 2.40 AND group >= 1.50 THEN class = 1 (p=12, n=2, P=39, N=79)

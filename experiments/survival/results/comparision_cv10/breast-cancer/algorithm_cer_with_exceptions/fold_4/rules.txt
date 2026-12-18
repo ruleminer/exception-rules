@@ -1,0 +1,48 @@
+
+CR 0: IF node-caps = {yes} AND deg-malig = {3} AND breast = {left} AND irradiat = {yes} THEN class = recurrence-events (p=9, n=0, P=76, N=181)
+
+CR 1: IF node-caps = {yes} AND deg-malig = {3} AND breast = {left} THEN class = recurrence-events (p=14, n=2, P=76, N=181)
+
+CR 2: IF node-caps = {yes} AND deg-malig = {3} AND menopause = {premeno} AND irradiat = {no} THEN class = recurrence-events (p=8, n=0, P=76, N=181)
+
+CR 3: IF node-caps = {yes} THEN class = recurrence-events (p=28, n=22, P=76, N=181)
+
+CR 4: IF deg-malig = {3} AND tumor-size = {30-34} AND breast = {right} THEN class = recurrence-events (p=7, n=2, P=76, N=181)
+
+CR 5: IF deg-malig = {3} AND menopause = {premeno} AND breast = {left} THEN class = recurrence-events (p=13, n=6, P=76, N=181)
+
+CR 6: IF deg-malig = {3} AND breast-quad = {left_low} THEN class = recurrence-events (p=19, n=13, P=76, N=181)
+
+CR 7: IF irradiat = {yes} THEN class = recurrence-events (p=26, n=35, P=76, N=181)
+
+CR 8: IF age = {30-39} AND menopause = {premeno} THEN class = recurrence-events (p=14, n=18, P=76, N=181)
+
+CR 9: IF menopause = {premeno} AND tumor-size = {25-29} THEN class = recurrence-events (p=12, n=19, P=76, N=181)
+
+CR 10: IF menopause = {premeno} THEN class = recurrence-events (p=44, n=90, P=76, N=181)
+
+CR 11: IF tumor-size = {20-24} THEN class = recurrence-events (p=14, n=30, P=76, N=181)
+
+CR 12: IF menopause = {ge40} THEN class = recurrence-events (p=30, n=87, P=76, N=181)
+
+CR 13: IF tumor-size = {10-14} THEN class = no-recurrence-events (p=25, n=0, P=181, N=76)
+
+CR 14: IF deg-malig = {1} THEN class = no-recurrence-events (p=54, n=11, P=181, N=76)
+
+CR 15: IF inv-nodes = {0-2} AND breast-quad = {right_low} THEN class = no-recurrence-events (p=13, n=1, P=181, N=76)
+
+CR 16: IF inv-nodes = {0-2} AND menopause = {ge40} THEN class = no-recurrence-events (p=73, n=13, P=181, N=76)
+
+CR 17: IF inv-nodes = {0-2} AND deg-malig = {2} THEN class = no-recurrence-events (p=69, n=14, P=181, N=76)
+
+CR 18: IF inv-nodes = {0-2} AND irradiat = {no} AND node-caps = {no} THEN class = no-recurrence-events (p=128, n=28, P=181, N=76)
+
+CR 19: IF node-caps = {no} AND irradiat = {no} THEN class = no-recurrence-events (p=134, n=33, P=181, N=76)
+
+CR 20: IF node-caps = {no} THEN class = no-recurrence-events (p=154, n=46, P=181, N=76)
+
+CR 21: IF deg-malig = {2} AND irradiat = {no} THEN class = no-recurrence-events (p=67, n=16, P=181, N=76)
+
+CR 22: IF deg-malig = {2} AND menopause = {premeno} AND irradiat = {yes} AND node-caps = {yes} THEN class = no-recurrence-events (p=5, n=1, P=181, N=76)
+
+CR 23: IF menopause = {ge40} THEN class = no-recurrence-events (p=87, n=30, P=181, N=76)

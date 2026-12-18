@@ -1,0 +1,38 @@
+
+CR 0: IF cp = {2} AND oldpeak <= 0.00 THEN class = 0 (p=78, n=1, P=169, N=96)
+
+CR 1: IF cp = {2} AND exang = {0} AND oldpeak <= 2.50 THEN class = 0 (p=84, n=2, P=169, N=96)
+
+CR 2: IF slope = {1} THEN class = 0 (p=9, n=0, P=169, N=96)
+
+CR 3: IF thalach >= 182.00 THEN class = 0 (p=8, n=0, P=169, N=96)
+
+CR 4: IF oldpeak <= 0.90 AND exang = {0} AND sex = {0} AND fbs = {0} THEN class = 0 (p=46, n=0, P=169, N=96)
+
+CR 5: IF oldpeak <= 0.90 AND exang = {0} AND trestbps >= 119.00 AND thalach >= 95.00 AND chol <= 451.50 THEN class = 0 (p=106, n=10, P=169, N=96)
+
+CR 6: IF oldpeak <= 0.90 AND exang = {0} AND thalach >= 113.00 AND age <= 57.50 THEN class = 0 (p=126, n=16, P=169, N=96)
+
+CR 7: IF oldpeak <= 0.90 AND thalach >= 113.00 AND trestbps >= 119.00 THEN class = 0 (p=115, n=16, P=169, N=96)
+
+CR 8: IF sex = {0} AND trestbps <= 133.50 AND age >= 33.50 AND fbs = {0} THEN class = 0 (p=44, n=3, P=169, N=96)
+
+CR 9: IF oldpeak <= 1.00 AND thalach >= 113.00 AND chol <= 439.00 AND trestbps >= 105.00 THEN class = 0 (p=130, n=29, P=169, N=96)
+
+CR 10: IF slope = {2} AND sex = {1} AND trestbps >= 124.50 AND oldpeak >= 0.75 AND age <= 58.50 THEN class = 1 (p=42, n=0, P=96, N=169)
+
+CR 11: IF slope = {2} AND sex = {1} AND cp = {4} AND oldpeak >= 1.00 THEN class = 1 (p=48, n=3, P=96, N=169)
+
+CR 12: IF slope = {2} AND cp = {4} AND oldpeak >= 1.00 THEN class = 1 (p=54, n=7, P=96, N=169)
+
+CR 13: IF slope = {2} AND thalach <= 179.50 AND age <= 58.50 THEN class = 1 (p=61, n=15, P=96, N=169)
+
+CR 14: IF exang = {1} AND sex = {1} AND cp = {4} THEN class = 1 (p=50, n=6, P=96, N=169)
+
+CR 15: IF cp = {4} AND sex = {1} AND thalach <= 130.00 AND restecg = {0} THEN class = 1 (p=38, n=5, P=96, N=169)
+
+CR 16: IF cp = {4} AND sex = {1} AND thalach <= 167.00 AND chol >= 150.50 THEN class = 1 (p=59, n=18, P=96, N=169)
+
+CR 17: IF thalach <= 140.00 AND sex = {1} AND chol >= 211.00 AND trestbps <= 175.00 THEN class = 1 (p=48, n=26, P=96, N=169)
+
+CR 18: IF chol >= 246.00 AND thalach <= 175.00 AND age <= 52.00 AND trestbps <= 160.00 THEN class = 1 (p=36, n=33, P=96, N=169)

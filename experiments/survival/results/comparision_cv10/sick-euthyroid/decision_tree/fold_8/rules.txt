@@ -1,0 +1,48 @@
+
+CR 0: T3 <= 1.15 and TT4 <= 53.5 and TSH <= 17.2 and FTI <= 64.5 => class: sick, samples: 5, class_counts: {'negative': 0, 'sick': 1}
+
+CR 1: T3 <= 1.15 and TT4 <= 53.5 and TSH <= 17.2 and FTI > 64.5 and T4U <= 0.67 => class: negative, samples: 10, class_counts: {'negative': 1, 'sick': 0}
+
+CR 2: T3 <= 1.15 and TT4 <= 53.5 and TSH <= 17.2 and FTI > 64.5 and T4U > 0.67 => class: sick, samples: 3, class_counts: {'negative': 0, 'sick': 0}
+
+CR 3: T3 <= 1.15 and TT4 <= 53.5 and TSH > 17.2 => class: negative, samples: 47, class_counts: {'negative': 1, 'sick': 0}
+
+CR 4: T3 <= 1.15 and TT4 > 53.5 and FTI <= 155.5 and referral != source_other and FTI <= 62.5 => class: negative, samples: 3, class_counts: {'negative': 0, 'sick': 0}
+
+CR 5: T3 <= 1.15 and TT4 > 53.5 and FTI <= 155.5 and referral != source_other and FTI > 62.5 => class: sick, samples: 157, class_counts: {'negative': 0, 'sick': 1}
+
+CR 6: T3 <= 1.15 and TT4 > 53.5 and FTI <= 155.5 and referral = source_other and age <= 70.5 => class: negative, samples: 24, class_counts: {'negative': 0, 'sick': 0}
+
+CR 7: T3 <= 1.15 and TT4 > 53.5 and FTI <= 155.5 and referral = source_other and age > 70.5 => class: sick, samples: 16, class_counts: {'negative': 0, 'sick': 0}
+
+CR 8: T3 <= 1.15 and TT4 > 53.5 and FTI > 155.5 and TT4 <= 106.5 => class: sick, samples: 3, class_counts: {'negative': 0, 'sick': 0}
+
+CR 9: T3 <= 1.15 and TT4 > 53.5 and FTI > 155.5 and TT4 > 106.5 => class: negative, samples: 13, class_counts: {'negative': 1, 'sick': 0}
+
+CR 10: T3 > 1.15 and FTI <= 171.5 and FTI <= 52.5 and TSH <= 7.15 and referral != source_SVI => class: negative, samples: 3, class_counts: {'negative': 0, 'sick': 0}
+
+CR 11: T3 > 1.15 and FTI <= 171.5 and FTI <= 52.5 and TSH <= 7.15 and referral = source_SVI => class: sick, samples: 5, class_counts: {'negative': 0, 'sick': 1}
+
+CR 12: T3 > 1.15 and FTI <= 171.5 and FTI <= 52.5 and TSH > 7.15 => class: negative, samples: 22, class_counts: {'negative': 1, 'sick': 0}
+
+CR 13: T3 > 1.15 and FTI <= 171.5 and FTI > 52.5 and TT4 <= 56.5 and referral != source_SVI => class: negative, samples: 14, class_counts: {'negative': 1, 'sick': 0}
+
+CR 14: T3 > 1.15 and FTI <= 171.5 and FTI > 52.5 and TT4 <= 56.5 and referral = source_SVI => class: negative, samples: 3, class_counts: {'negative': 0, 'sick': 0}
+
+CR 15: T3 > 1.15 and FTI <= 171.5 and FTI > 52.5 and TT4 > 56.5 and FTI <= 163.5 => class: negative, samples: 2911, class_counts: {'negative': 1, 'sick': 0}
+
+CR 16: T3 > 1.15 and FTI <= 171.5 and FTI > 52.5 and TT4 > 56.5 and FTI > 163.5 => class: negative, samples: 39, class_counts: {'negative': 0, 'sick': 0}
+
+CR 17: T3 > 1.15 and FTI > 171.5 and T3 <= 1.95 and age <= 57.5 => class: sick, samples: 4, class_counts: {'negative': 0, 'sick': 1}
+
+CR 18: T3 > 1.15 and FTI > 171.5 and T3 <= 1.95 and age > 57.5 and TSH <= 0.26 => class: negative, samples: 5, class_counts: {'negative': 0, 'sick': 0}
+
+CR 19: T3 > 1.15 and FTI > 171.5 and T3 <= 1.95 and age > 57.5 and TSH > 0.26 => class: negative, samples: 5, class_counts: {'negative': 1, 'sick': 0}
+
+CR 20: T3 > 1.15 and FTI > 171.5 and T3 > 1.95 and referral != source_SVI and T3 <= 2.55 => class: negative, samples: 39, class_counts: {'negative': 0, 'sick': 0}
+
+CR 21: T3 > 1.15 and FTI > 171.5 and T3 > 1.95 and referral != source_SVI and T3 > 2.55 => class: negative, samples: 55, class_counts: {'negative': 1, 'sick': 0}
+
+CR 22: T3 > 1.15 and FTI > 171.5 and T3 > 1.95 and referral = source_SVI and age <= 64.5 => class: negative, samples: 5, class_counts: {'negative': 0, 'sick': 0}
+
+CR 23: T3 > 1.15 and FTI > 171.5 and T3 > 1.95 and referral = source_SVI and age > 64.5 => class: sick, samples: 4, class_counts: {'negative': 0, 'sick': 1}

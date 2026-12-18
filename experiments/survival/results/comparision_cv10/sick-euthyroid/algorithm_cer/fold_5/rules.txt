@@ -1,0 +1,88 @@
+
+CR 0: IF T3 >= 1.15 AND FTI <= 172.50 AND TT4 >= 40.00 AND TT4 >= 56.50 THEN class = negative (p=2158, n=1, P=3187, N=208)
+
+CR 1: IF T3 >= 1.15 AND FTI <= 172.50 AND TT4 >= 40.00 THEN class = negative (p=2173, n=2, P=3187, N=208)
+
+CR 2: IF T3 >= 1.15 AND FTI <= 172.50 AND FTI >= 18.50 THEN class = negative (p=2183, n=3, P=3187, N=208)
+
+CR 3: IF T3 >= 1.15 AND TT4 <= 152.00 AND TT4 >= 56.50 THEN class = negative (p=2135, n=1, P=3187, N=208)
+
+CR 4: IF T3 >= 1.15 AND TT4 <= 152.00 AND TT4 >= 20.50 THEN class = negative (p=2165, n=3, P=3187, N=208)
+
+CR 5: IF T3 >= 1.15 AND FTI <= 174.00 AND TT4 >= 55.50 AND TT4 >= 56.50 THEN class = negative (p=2163, n=3, P=3187, N=208)
+
+CR 6: IF T3 >= 1.15 AND TT4 <= 160.00 THEN class = negative (p=2214, n=7, P=3187, N=208)
+
+CR 7: IF T3 >= 1.15 AND TSH >= 0.04 AND TT4 >= 55.50 AND TSH >= 0.04 THEN class = negative (p=2126, n=6, P=3187, N=208)
+
+CR 8: IF T3 >= 1.15 AND TSH >= 0.04 THEN class = negative (p=2173, n=9, P=3187, N=208)
+
+CR 9: IF T3 >= 1.15 AND TSH >= 0.02 AND TT4 >= 56.50 THEN class = negative (p=2181, n=8, P=3187, N=208)
+
+CR 10: IF T3 >= 1.15 AND TT4 >= 40.00 AND TSH >= 0.02 AND TT4 >= 56.50 THEN class = negative (p=2223, n=11, P=3187, N=208)
+
+CR 11: IF T3 >= 1.15 AND TT4 >= 40.00 THEN class = negative (p=2363, n=17, P=3187, N=208)
+
+CR 12: IF T3 >= 1.15 THEN class = negative (p=2409, n=19, P=3187, N=208)
+
+CR 13: IF referral_source = {other} AND age <= 70.00 AND sick = {f} AND query_hypothyroid = {f} AND FTI <= 163.50 THEN class = negative (p=1188, n=4, P=3187, N=208)
+
+CR 14: IF referral_source = {other} AND age <= 70.00 AND sick = {f} AND query_hypothyroid = {f} THEN class = negative (p=1529, n=12, P=3187, N=208)
+
+CR 15: IF referral_source = {other} AND age <= 70.00 AND sick = {f} AND TT4 <= 156.50 AND TSH <= 13.50 THEN class = negative (p=1117, n=2, P=3187, N=208)
+
+CR 16: IF referral_source = {other} AND age <= 70.00 AND sick = {f} AND TT4 <= 156.50 AND I131_treatment = {f} THEN class = negative (p=1275, n=6, P=3187, N=208)
+
+CR 17: IF referral_source = {other} AND age <= 70.00 AND sick = {f} THEN class = negative (p=1639, n=15, P=3187, N=208)
+
+CR 18: IF referral_source = {other} AND age <= 70.00 THEN class = negative (p=1678, n=17, P=3187, N=208)
+
+CR 19: IF referral_source = {other} AND age <= 76.00 AND age <= 72.50 AND sick = {f} THEN class = negative (p=1698, n=15, P=3187, N=208)
+
+CR 20: IF referral_source = {other} AND age <= 76.00 AND sick = {f} AND query_hypothyroid = {f} AND FTI <= 160.50 THEN class = negative (p=1305, n=6, P=3187, N=208)
+
+CR 21: IF referral_source = {other} AND age <= 76.00 AND sick = {f} AND query_on_thyroxine = {f} THEN class = negative (p=1767, n=19, P=3187, N=208)
+
+CR 22: IF referral_source = {other} AND age <= 78.00 AND sick = {f} AND query_on_thyroxine = {f} AND query_hypothyroid = {f} THEN class = negative (p=1664, n=18, P=3187, N=208)
+
+CR 23: IF referral_source = {other} AND age <= 78.00 AND query_on_thyroxine = {f} THEN class = negative (p=1847, n=24, P=3187, N=208)
+
+CR 24: IF referral_source = {other} AND sick = {f} AND query_hypothyroid = {f} AND query_on_thyroxine = {f} THEN class = negative (p=1732, n=20, P=3187, N=208)
+
+CR 25: IF T3_measured = {f} AND FTI >= 52.50 THEN class = negative (p=504, n=0, P=3187, N=208)
+
+CR 26: IF T3_measured = {f} AND goitre = {f} AND query_hypothyroid = {f} THEN class = negative (p=608, n=1, P=3187, N=208)
+
+CR 27: IF T4U >= 1.03 AND query_hypothyroid = {f} AND age <= 84.50 AND T3 >= 0.65 AND T4U >= 1.04 THEN class = negative (p=807, n=6, P=3187, N=208)
+
+CR 28: IF T4U >= 0.96 AND age <= 70.00 AND query_hypothyroid = {f} AND FTI <= 163.00 AND goitre = {f} THEN class = negative (p=1221, n=11, P=3187, N=208)
+
+CR 29: IF age <= 53.00 AND query_hypothyroid = {f} AND sick = {f} AND goitre = {f} AND lithium = {f} THEN class = negative (p=1487, n=30, P=3187, N=208)
+
+CR 30: IF T3 >= 1.00 AND age <= 80.00 AND query_hypothyroid = {f} AND TT4 <= 156.50 AND sick = {f} THEN class = negative (p=1949, n=47, P=3187, N=208)
+
+CR 31: IF TT4 <= 36.50 AND TSH >= 13.35 THEN class = negative (p=48, n=0, P=3187, N=208)
+
+CR 32: IF T4U >= 0.84 AND FTI <= 173.00 AND FTI >= 52.50 AND sick = {f} AND FTI <= 172.50 THEN class = negative (p=2241, n=74, P=3187, N=208)
+
+CR 33: IF age <= 76.00 AND sick = {f} AND goitre = {f} AND lithium = {f} AND FTI <= 118.00 THEN class = negative (p=1721, n=85, P=3187, N=208)
+
+CR 34: IF T3 <= 1.10 AND TT4 >= 53.50 AND referral_source = {SVI} AND FTI <= 157.00 AND FTI >= 61.00 THEN class = sick (p=139, n=0, P=208, N=3187)
+
+CR 35: IF T3 <= 1.10 AND TT4 >= 53.50 AND referral_source = {SVI} AND TT4 <= 135.50 AND TSH >= 0.03 THEN class = sick (p=144, n=4, P=208, N=3187)
+
+CR 36: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 155.50 AND FTI >= 61.50 AND age >= 43.00 THEN class = sick (p=154, n=10, P=208, N=3187)
+
+CR 37: IF T3 <= 1.10 AND TT4 >= 53.50 AND TT4 <= 141.50 AND TSH <= 160.50 AND age >= 15.00 THEN class = sick (p=175, n=27, P=208, N=3187)
+
+CR 38: IF T3 <= 1.10 AND TSH <= 19.00 AND referral_source = {SVI} AND TT4 <= 135.50 AND TT4 >= 43.50 THEN class = sick (p=149, n=9, P=208, N=3187)
+
+CR 39: IF T3 <= 1.20 AND referral_source = {SVI} AND TSH <= 19.00 AND TT4 <= 145.50 AND age >= 18.00 THEN class = sick (p=155, n=46, P=208, N=3187)
+
+CR 40: IF referral_source = {SVI} AND FTI >= 176.00 AND TT4 <= 166.50 AND TT4 >= 149.50 THEN class = sick (p=5, n=0, P=208, N=3187)
+
+CR 41: IF referral_source = {SVI} AND T4U <= 1.13 AND age >= 43.50 AND TSH <= 18.00 AND age <= 87.00 THEN class = sick (p=142, n=506, P=208, N=3187)
+
+CR 42: IF T3 <= 1.80 AND T4U <= 1.00 AND TSH <= 14.60 AND on_thyroxine = {f} AND age >= 22.00 THEN class = sick (p=152, n=499, P=208, N=3187)
+
+CR 43: IF T4U <= 0.95 AND on_thyroxine = {f} AND TSH <= 18.00 AND psych = {f} AND age >= 19.00 THEN class = sick (p=148, n=874, P=208, N=3187)

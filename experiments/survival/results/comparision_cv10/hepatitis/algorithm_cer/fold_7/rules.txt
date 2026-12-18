@@ -1,0 +1,30 @@
+
+CR 0: IF ALBUMIN >= 4.00 AND SPIDERS = {no} THEN class = LIVE (p=52, n=0, P=111, N=29)
+
+CR 1: IF ALBUMIN >= 4.00 AND BILIRUBIN <= 1.80 AND BILIRUBIN >= 0.65 THEN class = LIVE (p=55, n=0, P=111, N=29)
+
+CR 2: IF AGE <= 29.00 THEN class = LIVE (p=23, n=0, P=111, N=29)
+
+CR 3: IF ALBUMIN >= 3.80 AND BILIRUBIN <= 2.25 AND BILIRUBIN >= 0.60 AND BILIRUBIN <= 1.80 THEN class = LIVE (p=69, n=1, P=111, N=29)
+
+CR 4: IF ALBUMIN >= 3.60 AND BILIRUBIN <= 2.25 AND BILIRUBIN >= 0.45 AND VARICES = {no} AND SPLEEN_PALPABLE = {no} THEN class = LIVE (p=68, n=1, P=111, N=29)
+
+CR 5: IF SEX = {male} THEN class = LIVE (p=16, n=0, P=111, N=29)
+
+CR 6: IF FATIGUE = {no} AND VARICES = {no} AND LIVER_FIRM = {no} THEN class = LIVE (p=32, n=0, P=111, N=29)
+
+CR 7: IF SPIDERS = {no} AND ASCITES = {no} AND ALK_PHOSPHATE <= 218.50 AND VARICES = {no} THEN class = LIVE (p=66, n=0, P=111, N=29)
+
+CR 8: IF PROTIME >= 44.50 AND BILIRUBIN <= 6.10 AND ALBUMIN >= 2.75 AND FATIGUE = {yes} THEN class = LIVE (p=36, n=0, P=111, N=29)
+
+CR 9: IF AGE <= 69.50 THEN class = LIVE (p=109, n=28, P=111, N=29)
+
+CR 10: IF ALBUMIN <= 2.65 THEN class = DIE (p=5, n=0, P=29, N=111)
+
+CR 11: IF BILIRUBIN >= 3.70 AND ALBUMIN <= 3.70 THEN class = DIE (p=7, n=0, P=29, N=111)
+
+CR 12: IF PROTIME <= 44.50 AND ALK_PHOSPHATE <= 128.00 AND FATIGUE = {yes} THEN class = DIE (p=8, n=0, P=29, N=111)
+
+CR 13: IF BILIRUBIN >= 1.85 AND SPIDERS = {yes} AND SGOT <= 255.50 AND SEX = {female} THEN class = DIE (p=12, n=1, P=29, N=111)
+
+CR 14: IF MALAISE = {yes} AND AGE >= 38.00 AND SEX = {female} AND STEROID = {no} THEN class = DIE (p=13, n=10, P=29, N=111)

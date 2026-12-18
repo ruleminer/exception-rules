@@ -1,0 +1,52 @@
+
+CR 0: IF surface-quality = {E} THEN class = 3 (p=264, n=12, P=616, N=192)
+RR 0: IF carbon >= 3.50 THEN class = 3 (p=68, n=2, P=616, N=192)
+ER 0: IF surface-quality = {E} AND carbon >= 3.50 THEN class = U (p=2, n=0, P=36, N=772)
+
+CR 1: IF surface-quality = {F} THEN class = 3 (p=54, n=0, P=616, N=192)
+
+CR 2: IF carbon >= 27.50 THEN class = 3 (p=50, n=0, P=616, N=192)
+
+CR 3: IF surface-quality = {D} THEN class = 3 (p=49, n=0, P=616, N=192)
+
+CR 4: IF oil = {N} THEN class = 3 (p=21, n=0, P=616, N=192)
+
+CR 5: IF steel = {W} THEN class = 3 (p=16, n=0, P=616, N=192)
+
+CR 6: IF enamelability = {1} THEN class = 3 (p=5, n=0, P=616, N=192)
+
+CR 7: IF bf = {Y} THEN class = 3 (p=111, n=4, P=616, N=192)
+
+CR 8: IF carbon >= 3.50 THEN class = 3 (p=68, n=2, P=616, N=192)
+RR 8: IF surface-quality = {E} THEN class = 3 (p=264, n=12, P=616, N=192)
+ER 8: IF carbon >= 3.50 AND surface-quality = {E} THEN class = U (p=2, n=0, P=36, N=772)
+
+CR 9: IF thick <= 0.30 THEN class = 3 (p=40, n=1, P=616, N=192)
+
+CR 10: IF thick <= 0.32 THEN class = 3 (p=53, n=2, P=616, N=192)
+
+CR 11: IF thick <= 0.80 THEN class = 3 (p=341, n=37, P=616, N=192)
+
+CR 12: IF cbond = {Y} THEN class = 3 (p=60, n=4, P=616, N=192)
+
+CR 13: IF lustre = {Y} THEN class = 3 (p=46, n=3, P=616, N=192)
+
+CR 14: IF condition = {S} THEN class = 3 (p=423, n=72, P=616, N=192)
+
+CR 15: IF family = {?} THEN class = 3 (p=573, n=120, P=616, N=192)
+
+CR 16: IF hardness >= 80.00 AND width >= 39.50 THEN class = U (p=33, n=0, P=36, N=772)
+
+CR 17: IF strength >= 150.00 AND thick <= 1.00 AND surface-quality = {?} AND shape = {COIL} THEN class = 1 (p=6, n=0, P=7, N=801)
+
+CR 18: IF family = {TN} THEN class = 5 (p=60, n=0, P=60, N=748)
+
+CR 19: IF surface-finish = {P} THEN class = 2 (p=9, n=0, P=89, N=719)
+
+CR 20: IF enamelability = {2} THEN class = 2 (p=9, n=0, P=89, N=719)
+
+CR 21: IF width >= 1,410.05 THEN class = 2 (p=12, n=2, P=89, N=719)
+
+CR 22: IF strength >= 450.00 AND steel = {M} THEN class = 2 (p=11, n=0, P=89, N=719)
+
+CR 23: IF surface-quality = {?} AND condition = {S} THEN class = 2 (p=70, n=9, P=89, N=719)

@@ -1,0 +1,40 @@
+
+CR 0: surgery != no and total_protein <= 59 and abdomen != normal and nasogastric != tube_significant and nasogastric_reflux_PH <= 7.25 => class: yes, samples: 123, class_counts: {'no': 0, 'yes': 0}
+
+CR 1: surgery != no and total_protein <= 59 and abdomen != normal and nasogastric != tube_significant and nasogastric_reflux_PH > 7.25 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 2: surgery != no and total_protein <= 59 and abdomen != normal and nasogastric = tube_significant and Age != young => class: yes, samples: 10, class_counts: {'no': 0, 'yes': 0}
+
+CR 3: surgery != no and total_protein <= 59 and abdomen != normal and nasogastric = tube_significant and Age = young => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 4: surgery != no and total_protein <= 59 and abdomen = normal and pulse <= 64 => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 5: surgery != no and total_protein <= 59 and abdomen = normal and pulse > 64 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}
+
+CR 6: surgery != no and total_protein > 59 and total_protein <= 63 => class: no, samples: 5, class_counts: {'no': 1, 'yes': 0}
+
+CR 7: surgery != no and total_protein > 59 and total_protein > 63 and outcome != lived and abdominocentesis != appearance_serosanguinous => class: no, samples: 12, class_counts: {'no': 0, 'yes': 0}
+
+CR 8: surgery != no and total_protein > 59 and total_protein > 63 and outcome != lived and abdominocentesis = appearance_serosanguinous => class: yes, samples: 4, class_counts: {'no': 0, 'yes': 1}
+
+CR 9: surgery != no and total_protein > 59 and total_protein > 63 and outcome = lived and respiratory_rate <= 17 => class: no, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 10: surgery != no and total_protein > 59 and total_protein > 63 and outcome = lived and respiratory_rate > 17 => class: yes, samples: 19, class_counts: {'no': 0, 'yes': 1}
+
+CR 11: surgery = no and outcome != lived and abdominal != distension_moderate and rectal_temperature <= 38.15 and packed_cell_volume <= 62 => class: yes, samples: 15, class_counts: {'no': 0, 'yes': 0}
+
+CR 12: surgery = no and outcome != lived and abdominal != distension_moderate and rectal_temperature <= 38.15 and packed_cell_volume > 62 => class: no, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 13: surgery = no and outcome != lived and abdominal != distension_moderate and rectal_temperature > 38.15 and nasogastric != tube_slight => class: yes, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 14: surgery = no and outcome != lived and abdominal != distension_moderate and rectal_temperature > 38.15 and nasogastric = tube_slight => class: no, samples: 6, class_counts: {'no': 1, 'yes': 0}
+
+CR 15: surgery = no and outcome != lived and abdominal = distension_moderate => class: yes, samples: 12, class_counts: {'no': 0, 'yes': 1}
+
+CR 16: surgery = no and outcome = lived and respiratory_rate <= 51.5 and total_protein <= 72.5 and packed_cell_volume <= 32.5 => class: no, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 17: surgery = no and outcome = lived and respiratory_rate <= 51.5 and total_protein <= 72.5 and packed_cell_volume > 32.5 => class: no, samples: 86, class_counts: {'no': 0, 'yes': 0}
+
+CR 18: surgery = no and outcome = lived and respiratory_rate <= 51.5 and total_protein > 72.5 => class: yes, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 19: surgery = no and outcome = lived and respiratory_rate > 51.5 => class: yes, samples: 4, class_counts: {'no': 0, 'yes': 0}

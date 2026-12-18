@@ -1,0 +1,10 @@
+
+CR 0: wage-increase-first-year <= 2.65 and education-allowance != no => class: bad, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 1: wage-increase-first-year <= 2.65 and education-allowance = no => class: bad, samples: 9, class_counts: {'bad': 1, 'good': 0}
+
+CR 2: wage-increase-first-year > 2.65 and longterm-disability-assistance != yes => class: bad, samples: 5, class_counts: {'bad': 1, 'good': 0}
+
+CR 3: wage-increase-first-year > 2.65 and longterm-disability-assistance = yes and statutory-holidays <= 10.5 => class: good, samples: 5, class_counts: {'bad': 0, 'good': 0}
+
+CR 4: wage-increase-first-year > 2.65 and longterm-disability-assistance = yes and statutory-holidays > 10.5 => class: good, samples: 29, class_counts: {'bad': 0, 'good': 1}

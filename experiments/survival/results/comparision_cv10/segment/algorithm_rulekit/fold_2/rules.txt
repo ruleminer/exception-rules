@@ -1,0 +1,198 @@
+
+CR 0: IF exred-mean >= 0.72 AND region-centroid-row < 150.00 THEN class = brickface (p=158, n=0, P=297, N=1782)
+
+CR 1: IF exred-mean >= 0.17 AND exgreen-mean < -4.94 AND intensity-mean < 31.46 THEN class = brickface (p=166, n=0, P=297, N=1782)
+
+CR 2: IF exred-mean >= -0.17 AND saturation-mean >= 0.30 AND region-centroid-row < 150.00 THEN class = brickface (p=172, n=0, P=297, N=1782)
+
+CR 3: IF exred-mean >= -0.39 AND saturation-mean >= 0.37 AND region-centroid-row < 150.00 THEN class = brickface (p=176, n=0, P=297, N=1782)
+
+CR 4: IF exred-mean >= -0.83 AND exgreen-mean < -5.00 AND intensity-mean < 30.43 THEN class = brickface (p=186, n=0, P=297, N=1782)
+
+CR 5: IF exred-mean >= -1.06 AND exgreen-mean < -5.00 AND intensity-mean < 30.41 THEN class = brickface (p=191, n=0, P=297, N=1782)
+
+CR 6: IF exred-mean >= -1.50 AND exgreen-mean < -5.61 AND intensity-mean < 30.89 THEN class = brickface (p=204, n=0, P=297, N=1782)
+
+CR 7: IF exred-mean >= -1.83 AND exgreen-mean < -5.61 AND intensity-mean < 30.89 THEN class = brickface (p=210, n=0, P=297, N=1782)
+
+CR 8: IF exred-mean >= -2.06 AND exgreen-mean < -5.61 AND intensity-mean < 30.67 THEN class = brickface (p=216, n=0, P=297, N=1782)
+
+CR 9: IF exred-mean >= -2.28 AND exgreen-mean < -5.61 AND intensity-mean < 30.67 THEN class = brickface (p=221, n=0, P=297, N=1782)
+
+CR 10: IF exgreen-mean < -5.61 AND rawgreen-mean < 19.22 AND hue-mean >= -1.72 THEN class = brickface (p=248, n=4, P=297, N=1782)
+
+CR 11: IF exred-mean >= -4.06 AND rawgreen-mean < 19.33 AND region-centroid-row < 152.00 AND exgreen-mean < -5.39 THEN class = brickface (p=253, n=2, P=297, N=1782)
+
+CR 12: IF exred-mean >= -4.28 AND rawgreen-mean < 19.33 AND region-centroid-row < 152.00 AND exgreen-mean < -5.39 THEN class = brickface (p=260, n=2, P=297, N=1782)
+
+CR 13: IF exred-mean >= -4.94 AND exgreen-mean < -5.56 AND saturation-mean >= 0.32 AND hue-mean >= -1.77 THEN class = brickface (p=265, n=1, P=297, N=1782)
+
+CR 14: IF exred-mean >= -5.61 AND exgreen-mean < -6.00 AND saturation-mean >= 0.32 AND hue-mean >= -1.79 THEN class = brickface (p=274, n=2, P=297, N=1782)
+
+CR 15: IF hue-mean >= -1.85 AND exgreen-mean < -5.00 AND saturation-mean >= 0.29 AND vedge-mean < 2.81 AND exred-mean >= -10.56 THEN class = brickface (p=285, n=3, P=297, N=1782)
+
+CR 16: IF hue-mean >= -2.02 AND region-centroid-row < 149.50 AND saturation-mean >= 0.37 AND exgreen-mean < -5.39 AND rawred-mean >= 3.78 THEN class = brickface (p=295, n=11, P=297, N=1782)
+
+CR 17: IF vedge-mean >= 4.36 AND vegde-sd < 1.47 THEN class = cement (p=5, n=0, P=297, N=1782)
+
+CR 18: IF vedge-mean >= 4.36 AND hedge-mean < 2.44 AND intensity-mean >= 25.11 THEN class = cement (p=37, n=0, P=297, N=1782)
+
+CR 19: IF vedge-mean >= 4.36 AND hue-mean >= -2.14 AND region-centroid-row < 142.50 AND rawred-mean >= 19.50 THEN class = cement (p=42, n=0, P=297, N=1782)
+
+CR 20: IF vedge-mean >= 4.19 AND hedge-mean < 1.69 AND rawblue-mean >= 29.78 THEN class = cement (p=38, n=0, P=297, N=1782)
+
+CR 21: IF rawblue-mean >= 36.67 AND exred-mean >= -7.78 THEN class = cement (p=23, n=0, P=297, N=1782)
+
+CR 22: IF rawblue-mean >= 36.67 AND exred-mean >= -8.28 AND region-centroid-row < 159.50 THEN class = cement (p=29, n=0, P=297, N=1782)
+
+CR 23: IF exred-mean >= -9.28 AND region-centroid-row < 158.50 AND intensity-mean >= 30.59 THEN class = cement (p=37, n=0, P=297, N=1782)
+
+CR 24: IF exred-mean >= -11.17 AND region-centroid-row < 158.50 AND intensity-mean >= 28.67 THEN class = cement (p=65, n=0, P=297, N=1782)
+
+CR 25: IF exred-mean >= -11.94 AND region-centroid-row < 167.50 AND intensity-mean >= 28.59 THEN class = cement (p=75, n=0, P=297, N=1782)
+
+CR 26: IF hue-mean >= -2.17 AND region-centroid-row < 159.00 AND intensity-mean < 89.28 AND intensity-mean >= 28.59 THEN class = cement (p=247, n=0, P=297, N=1782)
+
+CR 27: IF rawblue-mean >= 36.67 AND hue-mean >= -2.21 AND region-centroid-row < 159.00 AND intensity-mean < 81.65 AND rawgreen-mean >= 22.00 THEN class = cement (p=252, n=6, P=297, N=1782)
+
+CR 28: IF intensity-mean >= 26.07 AND rawgreen-mean < 65.50 AND region-centroid-row < 159.50 AND hue-mean >= -2.24 AND rawgreen-mean >= 22.39 THEN class = cement (p=262, n=17, P=297, N=1782)
+
+CR 29: IF rawblue-mean >= 31.50 AND hue-mean >= -2.18 AND region-centroid-row < 159.00 AND intensity-mean < 89.28 AND hue-mean < -1.89 THEN class = cement (p=239, n=3, P=297, N=1782)
+
+CR 30: IF rawblue-mean >= 28.83 AND hue-mean >= -2.18 AND region-centroid-row < 159.50 AND hue-mean < -1.88 AND intensity-mean < 89.28 THEN class = cement (p=247, n=15, P=297, N=1782)
+
+CR 31: IF rawblue-mean >= 27.28 AND hue-mean >= -2.18 AND region-centroid-row < 165.50 AND hue-mean < -1.88 AND intensity-mean < 89.28 THEN class = cement (p=252, n=25, P=297, N=1782)
+
+CR 32: IF rawblue-mean >= 22.28 AND hue-mean >= -2.18 AND region-centroid-row < 159.50 AND region-centroid-row >= 118.50 AND hue-mean < -1.59 THEN class = cement (p=94, n=8, P=297, N=1782)
+
+CR 33: IF exgreen-mean < -6.83 AND hue-mean >= -2.18 AND region-centroid-row < 159.50 AND hue-mean < -1.88 AND saturation-mean < 0.55 THEN class = cement (p=261, n=85, P=297, N=1782)
+
+CR 34: IF exblue-mean >= 8.61 AND hue-mean >= -2.17 AND region-centroid-row < 166.50 AND hue-mean < -1.88 AND vedge-mean >= 0.53 THEN class = cement (p=258, n=131, P=297, N=1782)
+
+CR 35: IF vedge-mean >= 1.86 AND hedge-mean < 1.47 AND saturation-mean < 0.52 AND exblue-mean >= 4.28 AND hue-mean >= -2.14 THEN class = cement (p=72, n=9, P=297, N=1782)
+
+CR 36: IF saturation-mean >= 0.68 AND hue-mean < -2.11 AND region-centroid-row < 149.50 THEN class = foliage (p=181, n=4, P=297, N=1782)
+
+CR 37: IF saturation-mean >= 0.68 AND hue-mean < -2.09 AND region-centroid-row < 132.50 THEN class = foliage (p=179, n=0, P=297, N=1782)
+
+CR 38: IF saturation-mean >= 0.68 AND hue-mean < -2.09 AND region-centroid-row < 148.00 AND vedge-mean >= 0.19 AND hedge-mean >= 0.08 THEN class = foliage (p=206, n=10, P=297, N=1782)
+
+CR 39: IF saturation-mean >= 0.68 AND hue-mean < -2.02 AND region-centroid-col < 241.50 AND region-centroid-row >= 67.00 AND region-centroid-row < 148.00 THEN class = foliage (p=214, n=34, P=297, N=1782)
+
+CR 40: IF saturation-mean >= 0.66 AND hue-mean < -2.11 AND region-centroid-row < 149.50 THEN class = foliage (p=187, n=5, P=297, N=1782)
+
+CR 41: IF saturation-mean >= 0.64 AND hue-mean < -2.11 AND region-centroid-row < 149.50 AND vegde-sd >= 0.05 THEN class = foliage (p=190, n=8, P=297, N=1782)
+
+CR 42: IF saturation-mean >= 0.63 AND hue-mean < -2.15 AND hedge-sd >= 0.16 THEN class = foliage (p=170, n=1, P=297, N=1782)
+
+CR 43: IF saturation-mean >= 0.60 AND hue-mean < -2.15 AND hedge-sd >= 0.16 THEN class = foliage (p=176, n=2, P=297, N=1782)
+
+CR 44: IF hedge-sd >= 237.01 THEN class = foliage (p=10, n=0, P=297, N=1782)
+
+CR 45: IF saturation-mean >= 0.60 AND hue-mean < -2.04 AND region-centroid-row < 132.50 AND region-centroid-row >= 65.50 AND region-centroid-col < 234.50 THEN class = foliage (p=198, n=10, P=297, N=1782)
+
+CR 46: IF rawred-mean < 3.61 AND hue-mean < -2.11 AND region-centroid-row < 149.00 THEN class = foliage (p=168, n=4, P=297, N=1782)
+
+CR 47: IF rawred-mean < 3.61 AND hue-mean < -2.09 AND region-centroid-row < 138.50 AND region-centroid-col < 239.00 THEN class = foliage (p=187, n=14, P=297, N=1782)
+
+CR 48: IF region-centroid-col < 118.50 AND region-centroid-row < 149.00 AND exgreen-mean >= -4.83 THEN class = foliage (p=150, n=22, P=297, N=1782)
+
+CR 49: IF vedge-mean >= 14.64 AND hedge-mean >= 8.03 THEN class = foliage (p=16, n=0, P=297, N=1782)
+
+CR 50: IF saturation-mean >= 0.56 AND region-centroid-row < 129.50 AND region-centroid-col < 143.00 AND exred-mean < -0.33 THEN class = foliage (p=159, n=1, P=297, N=1782)
+
+CR 51: IF saturation-mean >= 0.51 AND hue-mean < -2.06 AND region-centroid-col < 142.50 AND vedge-mean >= 0.25 AND hedge-sd >= 0.13 THEN class = foliage (p=185, n=13, P=297, N=1782)
+
+CR 52: IF exgreen-mean >= -9.94 AND hue-mean < -1.54 AND region-centroid-col < 132.50 AND region-centroid-row < 145.50 AND region-centroid-row >= 41.50 THEN class = foliage (p=216, n=45, P=297, N=1782)
+
+CR 53: IF saturation-mean >= 0.43 AND hue-mean < -1.61 AND region-centroid-row >= 68.50 AND region-centroid-row < 144.50 AND hedge-mean >= 0.67 THEN class = foliage (p=198, n=80, P=297, N=1782)
+
+CR 54: IF hue-mean >= 0.64 THEN class = grass (p=294, n=0, P=297, N=1782)
+
+CR 55: IF region-centroid-row >= 163.50 AND exblue-mean < 11.67 THEN class = grass (p=274, n=0, P=297, N=1782)
+
+CR 56: IF region-centroid-row >= 158.50 AND rawblue-mean >= 32.28 THEN class = path (p=295, n=0, P=297, N=1782)
+
+CR 57: IF region-centroid-row >= 158.50 AND exblue-mean >= 12.50 AND intensity-mean >= 23.22 THEN class = path (p=297, n=0, P=297, N=1782)
+
+CR 58: IF intensity-mean >= 82.98 THEN class = sky (p=297, n=0, P=297, N=1782)
+
+CR 59: IF saturation-mean < 0.07 AND region-centroid-col >= 115.50 THEN class = window (p=40, n=0, P=297, N=1782)
+
+CR 60: IF vedge-mean < 0.19 AND region-centroid-col >= 116.00 AND rawred-mean < 5.72 AND hue-mean >= -2.11 THEN class = window (p=67, n=0, P=297, N=1782)
+
+CR 61: IF vedge-mean < 0.19 AND region-centroid-col >= 35.50 AND region-centroid-row >= 126.00 THEN class = window (p=65, n=5, P=297, N=1782)
+
+CR 62: IF hedge-mean < 0.25 AND region-centroid-col >= 114.00 AND exred-mean >= -3.06 AND intensity-mean < 4.39 THEN class = window (p=76, n=0, P=297, N=1782)
+
+CR 63: IF hedge-mean < 0.25 AND region-centroid-col >= 75.00 AND saturation-mean < 0.99 AND exred-mean < 1.78 THEN class = window (p=76, n=2, P=297, N=1782)
+
+CR 64: IF hedge-mean < 0.25 AND exred-mean < 1.78 AND region-centroid-col >= 4.50 AND hue-mean >= -2.13 THEN class = window (p=87, n=20, P=297, N=1782)
+
+CR 65: IF hedge-mean < 0.28 AND region-centroid-col >= 124.50 AND saturation-mean < 0.99 AND exred-mean < 1.78 THEN class = window (p=79, n=0, P=297, N=1782)
+
+CR 66: IF hedge-mean < 0.28 AND region-centroid-row >= 133.50 AND region-centroid-col >= 8.50 AND hue-mean >= -2.15 THEN class = window (p=61, n=8, P=297, N=1782)
+
+CR 67: IF hedge-mean < 0.36 AND region-centroid-col >= 111.00 AND saturation-mean < 0.99 AND exred-mean < 1.78 AND intensity-mean < 82.31 THEN class = window (p=88, n=1, P=297, N=1782)
+
+CR 68: IF vedge-mean < 0.22 AND region-centroid-col >= 115.00 AND region-centroid-row >= 126.50 THEN class = window (p=67, n=0, P=297, N=1782)
+
+CR 69: IF rawblue-mean < 1.94 AND region-centroid-col >= 33.50 AND exred-mean >= -1.50 AND saturation-mean < 0.98 AND hue-mean >= -2.14 THEN class = window (p=73, n=6, P=297, N=1782)
+
+CR 70: IF hedge-mean < 0.39 AND region-centroid-col >= 124.50 AND exred-mean < 1.78 AND saturation-mean < 0.99 AND intensity-mean < 42.22 THEN class = window (p=97, n=0, P=297, N=1782)
+
+CR 71: IF hedge-mean < 0.50 AND region-centroid-col >= 156.50 AND exred-mean < 1.06 AND saturation-mean < 0.99 AND intensity-mean < 43.33 THEN class = window (p=100, n=0, P=297, N=1782)
+
+CR 72: IF hedge-mean < 0.50 AND exred-mean < 1.06 AND saturation-mean < 0.99 AND region-centroid-col >= 33.50 AND intensity-mean < 33.72 THEN class = window (p=132, n=11, P=297, N=1782)
+
+CR 73: IF rawblue-mean < 3.28 AND hue-mean >= -2.06 AND region-centroid-col >= 26.50 THEN class = window (p=73, n=1, P=297, N=1782)
+
+CR 74: IF vedge-mean < 0.28 AND region-centroid-col >= 106.50 AND rawred-mean < 5.33 AND saturation-mean < 0.99 AND vegde-sd < 0.36 THEN class = window (p=70, n=2, P=297, N=1782)
+
+CR 75: IF hedge-mean < 0.50 AND region-centroid-col >= 118.00 AND exred-mean < 1.06 AND saturation-mean < 0.98 AND rawblue-mean < 39.39 THEN class = window (p=119, n=1, P=297, N=1782)
+
+CR 76: IF hedge-mean < 0.56 AND region-centroid-col >= 75.50 AND saturation-mean < 0.98 AND exred-mean < 1.06 AND rawblue-mean < 39.39 THEN class = window (p=132, n=6, P=297, N=1782)
+
+CR 77: IF hedge-mean < 0.56 AND exred-mean < 1.06 AND saturation-mean < 0.98 AND rawblue-mean < 39.39 AND region-centroid-col >= 30.00 THEN class = window (p=147, n=16, P=297, N=1782)
+
+CR 78: IF value-mean < 5.17 AND hue-mean >= -2.08 AND region-centroid-col >= 26.50 THEN class = window (p=92, n=1, P=297, N=1782)
+
+CR 79: IF hedge-mean < 0.61 AND region-centroid-col >= 154.50 AND exred-mean < 1.06 AND intensity-mean < 37.74 AND saturation-mean < 0.98 THEN class = window (p=117, n=3, P=297, N=1782)
+
+CR 80: IF value-mean < 5.83 AND hue-mean >= -2.23 AND intensity-mean < 3.70 AND rawred-mean >= 0.28 THEN class = window (p=62, n=5, P=297, N=1782)
+
+CR 81: IF hedge-mean < 0.67 AND exred-mean < 0.89 AND intensity-mean < 32.31 AND saturation-mean < 0.86 AND region-centroid-row < 158.00 THEN class = window (p=153, n=31, P=297, N=1782)
+
+CR 82: IF hedge-mean < 0.72 AND exred-mean < 0.72 AND intensity-mean < 31.67 AND saturation-mean < 0.90 AND region-centroid-col >= 55.00 THEN class = window (p=157, n=23, P=297, N=1782)
+
+CR 83: IF rawred-mean < 6.17 AND region-centroid-row < 70.00 THEN class = window (p=29, n=0, P=297, N=1782)
+
+CR 84: IF hue-mean >= -2.09 AND rawred-mean < 4.83 AND region-centroid-col >= 33.50 AND region-centroid-row < 175.50 THEN class = window (p=122, n=3, P=297, N=1782)
+
+CR 85: IF rawred-mean < 6.17 AND region-centroid-col >= 151.50 AND hue-mean >= -2.15 AND region-centroid-row < 173.00 AND saturation-mean < 0.89 THEN class = window (p=110, n=5, P=297, N=1782)
+
+CR 86: IF saturation-mean < 0.69 AND exblue-mean >= 12.72 AND intensity-mean < 9.91 AND vegde-sd >= 0.13 THEN class = window (p=34, n=0, P=297, N=1782)
+
+CR 87: IF hedge-mean < 0.83 AND intensity-mean < 31.67 AND exblue-mean >= 14.33 AND region-centroid-col >= 93.00 AND hue-mean >= -2.26 THEN class = window (p=67, n=2, P=297, N=1782)
+
+CR 88: IF rawgreen-mean < 12.50 AND region-centroid-row < 80.50 AND hue-mean >= -2.20 AND region-centroid-col >= 122.00 THEN class = window (p=41, n=0, P=297, N=1782)
+
+CR 89: IF rawgreen-mean < 12.50 AND region-centroid-col >= 151.50 AND exgreen-mean < -8.39 THEN class = window (p=33, n=0, P=297, N=1782)
+
+CR 90: IF rawgreen-mean < 12.50 AND exgreen-mean < -8.50 AND hue-mean < -1.79 AND exred-mean >= -15.67 AND short-line-density-2 < 0.06 THEN class = window (p=39, n=0, P=297, N=1782)
+
+CR 91: IF rawgreen-mean < 13.83 AND region-centroid-col >= 142.50 AND rawblue-mean >= 9.89 AND hue-mean >= -2.21 AND region-centroid-row < 156.50 THEN class = window (p=74, n=0, P=297, N=1782)
+
+CR 92: IF rawgreen-mean < 13.94 AND region-centroid-col >= 40.50 AND saturation-mean < 0.69 AND region-centroid-row < 156.50 AND value-mean >= 9.61 THEN class = window (p=87, n=39, P=297, N=1782)
+
+CR 93: IF vedge-mean < 0.53 AND region-centroid-col >= 120.50 AND exred-mean < 1.22 AND rawgreen-mean < 27.50 AND exblue-mean >= -0.28 THEN class = window (p=109, n=18, P=297, N=1782)
+
+CR 94: IF hedge-sd < 0.46 AND rawgreen-mean < 28.83 AND exblue-mean >= 22.33 AND vegde-sd < 3.43 AND exred-mean >= -25.11 THEN class = window (p=36, n=0, P=297, N=1782)
+
+CR 95: IF exblue-mean >= 21.17 AND exred-mean >= -14.39 AND region-centroid-row < 121.50 AND intensity-mean < 20.28 THEN class = window (p=39, n=0, P=297, N=1782)
+
+CR 96: IF rawgreen-mean < 19.50 AND hue-mean < -1.80 AND hue-mean >= -2.18 AND rawred-mean >= 0.28 AND region-centroid-row < 155.50 THEN class = window (p=187, n=44, P=297, N=1782)
+
+CR 97: IF rawgreen-mean < 26.50 AND region-centroid-col >= 154.50 AND hue-mean < -1.41 AND hue-mean >= -2.22 AND saturation-mean < 0.89 THEN class = window (p=136, n=14, P=297, N=1782)
+
+CR 98: IF rawgreen-mean < 27.17 AND region-centroid-col >= 154.50 AND hue-mean < -1.41 AND saturation-mean < 0.71 AND exgreen-mean >= -14.33 THEN class = window (p=126, n=11, P=297, N=1782)

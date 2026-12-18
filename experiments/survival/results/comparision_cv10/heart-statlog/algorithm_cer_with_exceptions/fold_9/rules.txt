@@ -1,0 +1,28 @@
+
+CR 0: IF oldpeak >= 2.45 THEN class = present (p=27, n=3, P=108, N=135)
+
+CR 1: IF thal >= 6.50 AND chest >= 3.50 THEN class = present (p=57, n=5, P=108, N=135)
+
+CR 2: IF thal >= 6.50 AND oldpeak >= 0.80 THEN class = present (p=57, n=7, P=108, N=135)
+
+CR 3: IF thal >= 6.00 AND number_of_major_vessels >= 0.50 THEN class = present (p=53, n=5, P=108, N=135)
+
+CR 4: IF oldpeak >= 1.80 AND chest >= 4.00 THEN class = present (p=36, n=3, P=108, N=135)
+
+CR 5: IF number_of_major_vessels >= 0.50 AND chest >= 4.00 THEN class = present (p=56, n=4, P=108, N=135)
+
+CR 6: IF chest >= 4.00 AND maximum_heart_rate_achieved <= 177.50 AND resting_blood_pressure >= 107.00 AND age <= 70.50 AND serum_cholestoral <= 353.50 THEN class = present (p=78, n=22, P=108, N=135)
+
+CR 7: IF age >= 54.50 AND sex >= 0.50 AND serum_cholestoral >= 245.50 THEN class = present (p=36, n=5, P=108, N=135)
+
+CR 8: IF age >= 70.50 THEN class = absent (p=5, n=0, P=135, N=108)
+
+CR 9: IF thal <= 3.00 AND chest <= 3.00 THEN class = absent (p=84, n=7, P=135, N=108)
+
+CR 10: IF thal <= 3.00 AND number_of_major_vessels <= 0.00 THEN class = absent (p=89, n=11, P=135, N=108)
+
+CR 11: IF chest <= 3.00 THEN class = absent (p=101, n=25, P=135, N=108)
+
+CR 12: IF thal <= 6.00 AND maximum_heart_rate_achieved >= 125.50 THEN class = absent (p=104, n=21, P=135, N=108)
+
+CR 13: IF oldpeak <= 0.80 AND resting_blood_pressure <= 149.00 AND number_of_major_vessels <= 1.00 THEN class = absent (p=80, n=17, P=135, N=108)

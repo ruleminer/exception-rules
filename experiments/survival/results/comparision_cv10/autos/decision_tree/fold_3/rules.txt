@@ -1,0 +1,28 @@
+
+CR 0: wheel-base <= 94.8 and bore <= 3.275 and width <= 64.3 and wheel-base <= 93.05 => class: 2, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 1: wheel-base <= 94.8 and bore <= 3.275 and width <= 64.3 and wheel-base > 93.05 and price <= 9916.5 => class: 1, samples: 32, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 1, '2': 0, '3': 0}
+
+CR 2: wheel-base <= 94.8 and bore <= 3.275 and width <= 64.3 and wheel-base > 93.05 and price > 9916.5 => class: 0, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 3: wheel-base <= 94.8 and bore <= 3.275 and width > 64.3 => class: 2, samples: 4, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 4: wheel-base <= 94.8 and bore > 3.275 and curb-weight <= 2442.5 => class: 2, samples: 4, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 5: wheel-base <= 94.8 and bore > 3.275 and curb-weight > 2442.5 => class: 3, samples: 7, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 1}
+
+CR 6: wheel-base > 94.8 and height <= 50.9 and engine-type != ohcv => class: 3, samples: 11, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 1}
+
+CR 7: wheel-base > 94.8 and height <= 50.9 and engine-type = ohcv => class: 0, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 8: wheel-base > 94.8 and height > 50.9 and normalized-losses <= 75.5 and body-style != hatchback => class: -1, samples: 6, class_counts: {'-1': 1, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 9: wheel-base > 94.8 and height > 50.9 and normalized-losses <= 75.5 and body-style = hatchback => class: -1, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 10: wheel-base > 94.8 and height > 50.9 and normalized-losses > 75.5 and num-of-doors != two and length <= 187.25 => class: 0, samples: 58, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 11: wheel-base > 94.8 and height > 50.9 and normalized-losses > 75.5 and num-of-doors != two and length > 187.25 => class: -1, samples: 24, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 12: wheel-base > 94.8 and height > 50.9 and normalized-losses > 75.5 and num-of-doors = two and width <= 66.4 => class: 2, samples: 16, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 13: wheel-base > 94.8 and height > 50.9 and normalized-losses > 75.5 and num-of-doors = two and width > 66.4 => class: 3, samples: 10, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}

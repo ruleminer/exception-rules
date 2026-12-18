@@ -1,0 +1,54 @@
+
+CR 0: IF thalach >= 177.50 AND thal = {normal} THEN class = <50 (p=23, n=0, P=149, N=124)
+
+CR 1: IF thal = {normal} AND ca <= 0.00 AND oldpeak <= 2.80 AND exang = {no} AND thalach >= 83.50 THEN class = <50 (p=78, n=1, P=149, N=124)
+
+CR 2: IF thal = {normal} AND ca <= 0.00 AND oldpeak <= 2.80 AND thalach >= 83.50 AND trestbps <= 167.00 THEN class = <50 (p=87, n=3, P=149, N=124)
+
+CR 3: IF thal = {normal} AND slope = {up} AND trestbps >= 118.00 AND ca <= 1.00 AND trestbps <= 153.00 THEN class = <50 (p=55, n=0, P=149, N=124)
+
+CR 4: IF thal = {normal} AND slope = {up} AND trestbps >= 118.00 AND ca <= 2.00 THEN class = <50 (p=65, n=2, P=149, N=124)
+
+CR 5: IF thal = {normal} AND slope = {up} AND age <= 75.50 AND chol >= 153.00 THEN class = <50 (p=82, n=7, P=149, N=124)
+
+CR 6: IF thalach >= 168.50 AND ca <= 0.00 AND oldpeak <= 3.65 AND oldpeak <= 1.55 THEN class = <50 (p=44, n=0, P=149, N=124)
+
+CR 7: IF slope = {up} AND ca <= 0.00 AND thalach >= 158.50 AND chol <= 297.00 THEN class = <50 (p=49, n=0, P=149, N=124)
+
+CR 8: IF slope = {up} AND ca <= 0.00 AND exang = {no} AND chol >= 173.50 THEN class = <50 (p=65, n=3, P=149, N=124)
+
+CR 9: IF slope = {up} AND oldpeak <= 1.60 AND age <= 75.50 AND trestbps <= 186.00 THEN class = <50 (p=98, n=23, P=149, N=124)
+
+CR 10: IF ca <= 0.00 AND exang = {no} AND thalach >= 147.50 AND trestbps <= 151.00 AND chol >= 185.50 THEN class = <50 (p=74, n=3, P=149, N=124)
+
+CR 11: IF ca <= 0.00 AND thalach >= 144.50 AND chol >= 185.50 AND age <= 66.50 AND age >= 38.50 THEN class = <50 (p=86, n=10, P=149, N=124)
+
+CR 12: IF oldpeak <= 0.50 AND exang = {no} AND trestbps <= 165.00 AND trestbps >= 100.50 AND trestbps >= 113.50 THEN class = <50 (p=66, n=8, P=149, N=124)
+
+CR 13: IF oldpeak >= 1.95 AND thal = {reversable_defect} AND trestbps <= 174.00 THEN class = >50_1 (p=32, n=0, P=124, N=149)
+
+CR 14: IF oldpeak >= 1.95 AND exang = {yes} AND trestbps >= 107.00 THEN class = >50_1 (p=28, n=0, P=124, N=149)
+
+CR 15: IF oldpeak >= 1.95 AND thalach <= 165.50 AND age <= 62.50 AND trestbps >= 107.00 AND trestbps <= 174.00 THEN class = >50_1 (p=33, n=0, P=124, N=149)
+
+CR 16: IF oldpeak >= 1.70 AND cp = {asympt} AND trestbps >= 106.00 AND age <= 65.50 THEN class = >50_1 (p=39, n=0, P=124, N=149)
+
+CR 17: IF exang = {yes} AND cp = {asympt} AND oldpeak >= 0.40 AND trestbps >= 106.00 THEN class = >50_1 (p=53, n=1, P=124, N=149)
+
+CR 18: IF exang = {yes} AND cp = {asympt} AND thalach <= 147.50 THEN class = >50_1 (p=54, n=3, P=124, N=149)
+
+CR 19: IF exang = {yes} AND cp = {asympt} AND thalach <= 166.50 AND trestbps >= 107.00 THEN class = >50_1 (p=63, n=6, P=124, N=149)
+
+CR 20: IF cp = {asympt} AND ca >= 1.00 AND oldpeak >= 0.45 THEN class = >50_1 (p=51, n=0, P=124, N=149)
+
+CR 21: IF cp = {asympt} AND ca >= 1.00 AND trestbps >= 108.00 AND trestbps >= 109.00 THEN class = >50_1 (p=62, n=2, P=124, N=149)
+
+CR 22: IF cp = {asympt} AND thal = {reversable_defect} AND age <= 63.50 THEN class = >50_1 (p=60, n=5, P=124, N=149)
+
+CR 23: IF thal = {reversable_defect} AND oldpeak >= 0.70 AND thalach <= 150.50 AND trestbps <= 174.00 THEN class = >50_1 (p=55, n=1, P=124, N=149)
+
+CR 24: IF thal = {reversable_defect} AND trestbps >= 110.00 AND thalach <= 172.00 AND age <= 63.50 AND trestbps <= 171.00 THEN class = >50_1 (p=67, n=10, P=124, N=149)
+
+CR 25: IF ca >= 1.00 AND sex = {male} AND thalach <= 172.00 AND trestbps >= 109.00 AND age <= 67.50 THEN class = >50_1 (p=61, n=5, P=124, N=149)
+
+CR 26: IF chol >= 227.50 AND age >= 46.00 AND chol <= 301.00 AND age <= 67.00 AND trestbps >= 106.50 THEN class = >50_1 (p=62, n=40, P=124, N=149)

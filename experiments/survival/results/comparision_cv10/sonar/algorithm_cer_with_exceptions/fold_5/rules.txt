@@ -1,0 +1,42 @@
+
+CR 0: IF attribute_11 <= 0.09 THEN class = Rock (p=20, n=0, P=87, N=100)
+
+CR 1: IF attribute_12 <= 0.13 THEN class = Rock (p=39, n=4, P=87, N=100)
+
+CR 2: IF attribute_12 <= 0.17 THEN class = Rock (p=51, n=8, P=87, N=100)
+
+CR 3: IF attribute_11 <= 0.16 THEN class = Rock (p=50, n=8, P=87, N=100)
+
+CR 4: IF attribute_11 <= 0.20 THEN class = Rock (p=61, n=15, P=87, N=100)
+
+CR 5: IF attribute_9 <= 0.12 THEN class = Rock (p=49, n=12, P=87, N=100)
+
+CR 6: IF attribute_49 <= 0.02 THEN class = Rock (p=32, n=7, P=87, N=100)
+
+CR 7: IF attribute_51 <= 0.01 AND attribute_23 <= 0.70 THEN class = Rock (p=33, n=6, P=87, N=100)
+
+CR 8: IF attribute_58 >= 0.02 THEN class = Mine (p=10, n=0, P=100, N=87)
+
+CR 9: IF attribute_44 >= 0.43 THEN class = Mine (p=19, n=1, P=100, N=87)
+
+CR 10: IF attribute_54 >= 0.02 THEN class = Mine (p=19, n=1, P=100, N=87)
+
+CR 11: IF attribute_28 >= 0.98 THEN class = Mine (p=18, n=1, P=100, N=87)
+RR 11: IF attribute_1 >= 0.07 THEN class = Mine (p=13, n=2, P=100, N=87)
+ER 11: IF attribute_28 >= 0.98 AND attribute_1 >= 0.07 THEN class = Rock (p=1, n=0, P=87, N=100)
+
+CR 12: IF attribute_28 >= 0.96 THEN class = Mine (p=24, n=2, P=100, N=87)
+RR 12: IF attribute_1 >= 0.07 THEN class = Mine (p=13, n=2, P=100, N=87)
+ER 12: IF attribute_28 >= 0.96 AND attribute_1 >= 0.07 THEN class = Rock (p=1, n=0, P=87, N=100)
+
+CR 13: IF attribute_45 >= 0.39 THEN class = Mine (p=27, n=3, P=100, N=87)
+
+CR 14: IF attribute_2 >= 0.08 THEN class = Mine (p=19, n=2, P=100, N=87)
+
+CR 15: IF attribute_11 >= 0.34 THEN class = Mine (p=28, n=4, P=100, N=87)
+
+CR 16: IF attribute_11 >= 0.22 AND attribute_27 >= 0.82 THEN class = Mine (p=45, n=0, P=100, N=87)
+
+CR 17: IF attribute_11 >= 0.22 AND attribute_16 <= 0.67 THEN class = Mine (p=68, n=8, P=100, N=87)
+
+CR 18: IF attribute_12 >= 0.17 AND attribute_31 <= 0.44 THEN class = Mine (p=47, n=6, P=100, N=87)

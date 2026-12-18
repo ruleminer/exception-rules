@@ -1,0 +1,42 @@
+
+CR 0: IF Al <= 1.41 AND Mg >= 3.41 AND Mg <= 3.51 THEN class = build wind float (p=15, n=0, P=63, N=129)
+
+CR 1: IF Al <= 1.41 AND Mg >= 3.41 AND Si >= 72.91 AND Al >= 1.10 THEN class = build wind float (p=22, n=0, P=63, N=129)
+
+CR 2: IF Al <= 1.41 AND Mg >= 3.41 AND Mg <= 3.62 AND RI >= 1.52 AND Al >= 1.08 THEN class = build wind float (p=28, n=0, P=63, N=129)
+
+CR 3: IF Al <= 1.41 AND Mg >= 3.41 AND Ca >= 9.67 THEN class = build wind float (p=9, n=0, P=63, N=129)
+
+CR 4: IF Al <= 1.41 AND Mg >= 3.41 AND Mg <= 3.83 AND RI >= 1.52 AND Fe <= 0.11 THEN class = build wind float (p=37, n=5, P=63, N=129)
+
+CR 5: IF Al <= 1.41 AND Mg >= 3.34 AND RI >= 1.52 AND Fe <= 0.17 AND Ca >= 8.43 THEN class = build wind float (p=40, n=6, P=63, N=129)
+
+CR 6: IF Al <= 1.49 AND RI >= 1.52 AND Mg >= 2.79 AND Mg <= 3.62 AND RI <= 1.52 THEN class = build wind float (p=39, n=3, P=63, N=129)
+
+CR 7: IF Ca >= 12.74 THEN class = build wind non-float (p=7, n=0, P=68, N=124)
+
+CR 8: IF Ca <= 8.23 AND Mg >= 3.46 THEN class = build wind non-float (p=31, n=6, P=68, N=124)
+
+CR 9: IF Ca <= 8.27 AND Ca >= 7.02 AND Al >= 1.42 THEN class = build wind non-float (p=31, n=3, P=68, N=124)
+
+CR 10: IF Ca <= 8.43 AND Mg >= 3.75 THEN class = build wind non-float (p=9, n=0, P=68, N=124)
+
+CR 11: IF K >= 0.61 AND K <= 0.74 AND RI >= 1.52 THEN class = build wind non-float (p=25, n=5, P=68, N=124)
+
+CR 12: IF Fe >= 0.11 AND Mg <= 3.31 THEN class = build wind non-float (p=10, n=2, P=68, N=124)
+
+CR 13: IF Ca <= 8.55 AND Mg >= 3.29 AND Na >= 12.89 AND RI >= 1.51 AND Al >= 1.06 THEN class = build wind non-float (p=38, n=15, P=68, N=124)
+
+CR 14: IF Al <= 0.96 AND Ca <= 9.67 AND Al >= 0.52 AND Na <= 14.34 AND Na >= 13.13 THEN class = vehic wind float (p=5, n=0, P=15, N=177)
+
+CR 15: IF Si <= 72.71 AND Si >= 72.59 AND Al <= 1.40 AND K >= 0.15 THEN class = vehic wind float (p=6, n=0, P=15, N=177)
+
+CR 16: IF Mg >= 3.33 AND Ca >= 8.57 AND RI <= 1.52 AND Na >= 12.84 AND K <= 0.58 THEN class = vehic wind float (p=7, n=0, P=15, N=177)
+
+CR 17: IF Ba >= 0.34 AND Si >= 72.16 THEN class = headlamps (p=23, n=0, P=27, N=165)
+
+CR 18: IF K >= 0.74 AND Na <= 14.13 AND Na >= 12.40 AND RI >= 1.51 THEN class = containers (p=5, n=0, P=11, N=181)
+
+CR 19: IF Ca >= 11.25 AND RI <= 1.52 AND Na <= 13.93 THEN class = containers (p=5, n=0, P=11, N=181)
+
+CR 20: IF K <= 0.00 AND Si <= 72.81 AND RI <= 1.52 THEN class = tableware (p=6, n=0, P=8, N=184)

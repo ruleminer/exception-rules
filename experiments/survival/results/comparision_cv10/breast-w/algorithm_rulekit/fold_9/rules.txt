@@ -1,0 +1,26 @@
+
+CR 0: IF Normal_Nucleoli < 3.50 AND Marginal_Adhesion < 3.50 AND Mitoses < 1.50 AND Bare_Nuclei < 4.50 THEN class = benign (p=364, n=3, P=413, N=216)
+
+CR 1: IF Normal_Nucleoli < 3.50 AND Marginal_Adhesion < 3.50 AND Mitoses < 1.50 AND Bare_Nuclei < 7.50 THEN class = benign (p=369, n=4, P=413, N=216)
+
+CR 2: IF Cell_Size_Uniformity < 1.50 AND Normal_Nucleoli < 3.50 THEN class = benign (p=341, n=1, P=413, N=216)
+
+CR 3: IF Cell_Shape_Uniformity < 2.50 AND Clump_Thickness < 5.50 AND Bland_Chromatin < 7.50 THEN class = benign (p=354, n=1, P=413, N=216)
+
+CR 4: IF Bland_Chromatin < 3.50 AND Clump_Thickness < 6.50 AND Marginal_Adhesion < 5.50 AND Normal_Nucleoli < 8.00 THEN class = benign (p=387, n=6, P=413, N=216)
+
+CR 5: IF Cell_Shape_Uniformity < 5.50 AND Clump_Thickness < 8.50 AND Marginal_Adhesion < 6.50 AND Normal_Nucleoli < 9.50 AND Mitoses < 2.50 THEN class = benign (p=402, n=26, P=413, N=216)
+
+CR 6: IF Clump_Thickness < 6.50 AND Cell_Shape_Uniformity < 7.50 AND Normal_Nucleoli < 8.50 AND Marginal_Adhesion < 9.50 AND Mitoses < 1.50 THEN class = benign (p=394, n=26, P=413, N=216)
+
+CR 7: IF Bland_Chromatin >= 2.50 AND Bare_Nuclei >= 1.50 AND Clump_Thickness >= 3.50 THEN class = malignant (p=180, n=12, P=216, N=413)
+
+CR 8: IF Bland_Chromatin >= 2.50 AND Clump_Thickness >= 2.50 AND Bare_Nuclei >= 2.50 THEN class = malignant (p=181, n=13, P=216, N=413)
+
+CR 9: IF Bland_Chromatin >= 2.50 AND Bare_Nuclei >= 3.50 THEN class = malignant (p=174, n=10, P=216, N=413)
+
+CR 10: IF Cell_Size_Uniformity >= 3.50 AND Bland_Chromatin >= 2.50 THEN class = malignant (p=178, n=10, P=216, N=413)
+
+CR 11: IF Cell_Size_Uniformity >= 3.50 THEN class = malignant (p=183, n=13, P=216, N=413)
+
+CR 12: IF Clump_Thickness >= 1.50 THEN class = malignant (p=213, n=286, P=216, N=413)

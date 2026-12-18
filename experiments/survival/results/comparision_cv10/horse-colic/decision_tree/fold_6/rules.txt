@@ -1,0 +1,44 @@
+
+CR 0: surgery != yes and outcome != lived and mucous != membranes_bright red and mucous != membranes_dark cyanotic and total_protein <= 8.45 => class: yes, samples: 21, class_counts: {'no': 0, 'yes': 1}
+
+CR 1: surgery != yes and outcome != lived and mucous != membranes_bright red and mucous != membranes_dark cyanotic and total_protein > 8.45 => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 2: surgery != yes and outcome != lived and mucous != membranes_bright red and mucous = membranes_dark cyanotic => class: no, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 3: surgery != yes and outcome != lived and mucous = membranes_bright red and abdomcentesis_total_protein <= 2.15 => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 4: surgery != yes and outcome != lived and mucous = membranes_bright red and abdomcentesis_total_protein > 2.15 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 5: surgery != yes and outcome = lived and total_protein <= 72.5 and packed_cell_volume <= 33.5 and rectal_temperature <= 38.1 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}
+
+CR 6: surgery != yes and outcome = lived and total_protein <= 72.5 and packed_cell_volume <= 33.5 and rectal_temperature > 38.1 => class: no, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 7: surgery != yes and outcome = lived and total_protein <= 72.5 and packed_cell_volume > 33.5 and rectal_temperature <= 38.75 => class: no, samples: 81, class_counts: {'no': 0, 'yes': 0}
+
+CR 8: surgery != yes and outcome = lived and total_protein <= 72.5 and packed_cell_volume > 33.5 and rectal_temperature > 38.75 => class: no, samples: 7, class_counts: {'no': 0, 'yes': 0}
+
+CR 9: surgery != yes and outcome = lived and total_protein > 72.5 => class: yes, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 10: surgery = yes and outcome != euthanized and pain != alert no pain and pulse <= 44.5 and respiratory_rate <= 20.5 => class: yes, samples: 9, class_counts: {'no': 0, 'yes': 0}
+
+CR 11: surgery = yes and outcome != euthanized and pain != alert no pain and pulse <= 44.5 and respiratory_rate > 20.5 => class: yes, samples: 7, class_counts: {'no': 0, 'yes': 1}
+
+CR 12: surgery = yes and outcome != euthanized and pain != alert no pain and pulse > 44.5 and pulse <= 116 => class: yes, samples: 123, class_counts: {'no': 0, 'yes': 0}
+
+CR 13: surgery = yes and outcome != euthanized and pain != alert no pain and pulse > 44.5 and pulse > 116 => class: yes, samples: 18, class_counts: {'no': 0, 'yes': 0}
+
+CR 14: surgery = yes and outcome != euthanized and pain = alert no pain and pulse <= 46 and packed_cell_volume <= 38.5 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 15: surgery = yes and outcome != euthanized and pain = alert no pain and pulse <= 46 and packed_cell_volume > 38.5 => class: yes, samples: 4, class_counts: {'no': 0, 'yes': 1}
+
+CR 16: surgery = yes and outcome != euthanized and pain = alert no pain and pulse > 46 => class: no, samples: 4, class_counts: {'no': 1, 'yes': 0}
+
+CR 17: surgery = yes and outcome = euthanized and rectal_temperature <= 37.45 => class: no, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 18: surgery = yes and outcome = euthanized and rectal_temperature > 37.45 and pulse <= 84 and total_protein <= 67 => class: yes, samples: 10, class_counts: {'no': 0, 'yes': 1}
+
+CR 19: surgery = yes and outcome = euthanized and rectal_temperature > 37.45 and pulse <= 84 and total_protein > 67 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 20: surgery = yes and outcome = euthanized and rectal_temperature > 37.45 and pulse > 84 and packed_cell_volume <= 60 => class: no, samples: 7, class_counts: {'no': 0, 'yes': 0}
+
+CR 21: surgery = yes and outcome = euthanized and rectal_temperature > 37.45 and pulse > 84 and packed_cell_volume > 60 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}

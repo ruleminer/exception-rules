@@ -1,0 +1,38 @@
+
+CR 0: IF T3 >= 1.15 THEN class = negative (p=2393, n=20, P=3187, N=208)
+
+CR 1: IF referral_source = {other} THEN class = negative (p=1948, n=32, P=3187, N=208)
+
+CR 2: IF T3 >= 1.05 THEN class = negative (p=2406, n=49, P=3187, N=208)
+
+CR 3: IF T3_measured = {f} THEN class = negative (p=699, n=2, P=3187, N=208)
+
+CR 4: IF T4U >= 0.96 THEN class = negative (p=1653, n=33, P=3187, N=208)
+
+CR 5: IF TT4 <= 18.50 THEN class = negative (p=29, n=0, P=3187, N=208)
+
+CR 6: IF age <= 53.00 THEN class = negative (p=1600, n=40, P=3187, N=208)
+
+CR 7: IF T4U >= 0.84 THEN class = negative (p=2453, n=100, P=3187, N=208)
+
+CR 8: IF age <= 71.00 THEN class = negative (p=2700, n=122, P=3187, N=208)
+
+CR 9: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 148.50 AND FTI >= 61.50 AND age >= 44.00 THEN class = sick (p=152, n=7, P=208, N=3187)
+
+CR 10: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 148.50 AND FTI >= 61.50 AND referral_source = {SVI} THEN class = sick (p=130, n=0, P=208, N=3187)
+
+CR 11: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 155.00 AND FTI >= 61.50 AND TT4 <= 144.00 THEN class = sick (p=166, n=16, P=208, N=3187)
+
+CR 12: IF T3 <= 1.10 AND TT4 >= 53.50 AND TT4 <= 137.00 AND referral_source = {SVI} AND TT4 <= 127.00 THEN class = sick (p=135, n=5, P=208, N=3187)
+
+CR 13: IF T3 <= 1.10 AND TT4 >= 50.50 AND referral_source = {SVI} AND TT4 <= 153.00 AND TSH <= 17.20 THEN class = sick (p=144, n=10, P=208, N=3187)
+
+CR 14: IF T3 <= 1.10 AND TSH <= 19.00 AND FTI <= 148.50 AND age >= 43.00 AND T3 >= 0.08 THEN class = sick (p=154, n=14, P=208, N=3187)
+
+CR 15: IF T3 <= 1.40 AND TSH <= 19.00 AND TT4 <= 87.00 AND T4U <= 1.09 AND T4U >= 0.43 THEN class = sick (p=94, n=68, P=208, N=3187)
+
+CR 16: IF T3 <= 1.80 AND T4U <= 0.90 AND TSH <= 14.60 AND age >= 22.00 AND thyroid_surgery = {f} THEN class = sick (p=135, n=327, P=208, N=3187)
+
+CR 17: IF referral_source = {SVI} AND T3 <= 2.50 AND T4U <= 1.13 AND age >= 44.00 AND TSH <= 18.00 THEN class = sick (p=140, n=477, P=208, N=3187)
+
+CR 18: IF T4U <= 0.91 AND age >= 32.50 AND on_thyroxine = {f} AND TSH <= 14.60 AND thyroid_surgery = {f} THEN class = sick (p=136, n=597, P=208, N=3187)

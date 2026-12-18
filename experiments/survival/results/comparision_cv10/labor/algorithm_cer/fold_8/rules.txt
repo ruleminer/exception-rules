@@ -1,0 +1,10 @@
+
+CR 0: IF wage-increase-first-year >= 4.50 THEN class = good (p=19, n=1, P=34, N=18)
+
+CR 1: IF wage-increase-third-year >= 3.50 THEN class = good (p=8, n=0, P=34, N=18)
+
+CR 2: IF shift-differential >= 3.50 AND wage-increase-second-year >= 2.25 THEN class = good (p=13, n=0, P=34, N=18)
+
+CR 3: IF pension = {none} THEN class = bad (p=9, n=0, P=18, N=34)
+
+CR 4: IF wage-increase-first-year <= 2.65 AND working-hours >= 35.00 THEN class = bad (p=11, n=1, P=18, N=34)

@@ -1,0 +1,44 @@
+
+CR 0: cp != asympt and thal != normal and ca <= 0.5 and thalach <= 142.5 => class: >50_1, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 1: cp != asympt and thal != normal and ca <= 0.5 and thalach > 142.5 and slope != up => class: <50, samples: 15, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 2: cp != asympt and thal != normal and ca <= 0.5 and thalach > 142.5 and slope = up => class: <50, samples: 7, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 3: cp != asympt and thal != normal and ca > 0.5 and slope != flat => class: <50, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 4: cp != asympt and thal != normal and ca > 0.5 and slope = flat and ca <= 2 => class: >50_1, samples: 8, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 5: cp != asympt and thal != normal and ca > 0.5 and slope = flat and ca > 2 => class: >50_1, samples: 4, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 6: cp != asympt and thal = normal and oldpeak <= 2.5 and ca <= 0.5 and trestbps <= 109 => class: <50, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 7: cp != asympt and thal = normal and oldpeak <= 2.5 and ca <= 0.5 and trestbps > 109 => class: <50, samples: 65, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 8: cp != asympt and thal = normal and oldpeak <= 2.5 and ca > 0.5 and chol <= 237.5 => class: <50, samples: 10, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 9: cp != asympt and thal = normal and oldpeak <= 2.5 and ca > 0.5 and chol > 237.5 => class: <50, samples: 15, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 10: cp != asympt and thal = normal and oldpeak > 2.5 => class: >50_1, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 11: cp = asympt and ca <= 0.5 and thal != reversable_defect and exang != yes and thalach <= 131.5 => class: <50, samples: 3, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 12: cp = asympt and ca <= 0.5 and thal != reversable_defect and exang != yes and thalach > 131.5 => class: <50, samples: 17, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 13: cp = asympt and ca <= 0.5 and thal != reversable_defect and exang = yes and restecg != left_vent_hyper => class: >50_1, samples: 9, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 14: cp = asympt and ca <= 0.5 and thal != reversable_defect and exang = yes and restecg = left_vent_hyper => class: <50, samples: 4, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 15: cp = asympt and ca <= 0.5 and thal = reversable_defect and oldpeak <= 0.65 and chol <= 237.5 => class: <50, samples: 6, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 16: cp = asympt and ca <= 0.5 and thal = reversable_defect and oldpeak <= 0.65 and chol > 237.5 => class: >50_1, samples: 4, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 17: cp = asympt and ca <= 0.5 and thal = reversable_defect and oldpeak > 0.65 => class: >50_1, samples: 17, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 18: cp = asympt and ca > 0.5 and oldpeak <= 0.45 and thalach <= 159.5 and restecg != left_vent_hyper => class: <50, samples: 4, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 19: cp = asympt and ca > 0.5 and oldpeak <= 0.45 and thalach <= 159.5 and restecg = left_vent_hyper => class: >50_1, samples: 6, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 20: cp = asympt and ca > 0.5 and oldpeak <= 0.45 and thalach > 159.5 => class: >50_1, samples: 8, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 21: cp = asympt and ca > 0.5 and oldpeak > 0.45 => class: >50_1, samples: 51, class_counts: {'<50': 0, '>50_1': 1}

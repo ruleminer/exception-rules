@@ -1,0 +1,34 @@
+
+CR 0: oldpeak <= 0.9 and cp <= 3.5 and exang <= 0.5 and cp <= 1.5 => class: 0, samples: 5, class_counts: {'0': 0, '1': 0}
+
+CR 1: oldpeak <= 0.9 and cp <= 3.5 and exang <= 0.5 and cp > 1.5 and cp <= 2.5 => class: 0, samples: 79, class_counts: {'0': 0, '1': 0}
+
+CR 2: oldpeak <= 0.9 and cp <= 3.5 and exang <= 0.5 and cp > 1.5 and cp > 2.5 => class: 0, samples: 38, class_counts: {'0': 0, '1': 0}
+
+CR 3: oldpeak <= 0.9 and cp <= 3.5 and exang > 0.5 => class: 0, samples: 4, class_counts: {'0': 0, '1': 0}
+
+CR 4: oldpeak <= 0.9 and cp > 3.5 and trestbps <= 127.5 and restecg <= 0.5 and thalach <= 131 => class: 1, samples: 5, class_counts: {'0': 0, '1': 1}
+
+CR 5: oldpeak <= 0.9 and cp > 3.5 and trestbps <= 127.5 and restecg <= 0.5 and thalach > 131 => class: 1, samples: 10, class_counts: {'0': 0, '1': 0}
+
+CR 6: oldpeak <= 0.9 and cp > 3.5 and trestbps <= 127.5 and restecg > 0.5 => class: 0, samples: 3, class_counts: {'0': 1, '1': 0}
+
+CR 7: oldpeak <= 0.9 and cp > 3.5 and trestbps > 127.5 and age <= 58.5 and trestbps <= 137.5 => class: 0, samples: 11, class_counts: {'0': 0, '1': 0}
+
+CR 8: oldpeak <= 0.9 and cp > 3.5 and trestbps > 127.5 and age <= 58.5 and trestbps > 137.5 => class: 0, samples: 13, class_counts: {'0': 0, '1': 0}
+
+CR 9: oldpeak <= 0.9 and cp > 3.5 and trestbps > 127.5 and age > 58.5 => class: 1, samples: 4, class_counts: {'0': 0, '1': 0}
+
+CR 10: oldpeak > 0.9 and slope <= 1.5 => class: 0, samples: 10, class_counts: {'0': 1, '1': 0}
+
+CR 11: oldpeak > 0.9 and slope > 1.5 and sex <= 0.5 and chol <= 333 and thalach <= 147.5 => class: 0, samples: 9, class_counts: {'0': 0, '1': 0}
+
+CR 12: oldpeak > 0.9 and slope > 1.5 and sex <= 0.5 and chol <= 333 and thalach > 147.5 => class: 1, samples: 5, class_counts: {'0': 0, '1': 0}
+
+CR 13: oldpeak > 0.9 and slope > 1.5 and sex <= 0.5 and chol > 333 => class: 1, samples: 3, class_counts: {'0': 0, '1': 1}
+
+CR 14: oldpeak > 0.9 and slope > 1.5 and sex > 0.5 and trestbps <= 124.5 and cp <= 3.5 => class: 0, samples: 6, class_counts: {'0': 0, '1': 0}
+
+CR 15: oldpeak > 0.9 and slope > 1.5 and sex > 0.5 and trestbps <= 124.5 and cp > 3.5 => class: 1, samples: 14, class_counts: {'0': 0, '1': 0}
+
+CR 16: oldpeak > 0.9 and slope > 1.5 and sex > 0.5 and trestbps > 124.5 => class: 1, samples: 46, class_counts: {'0': 0, '1': 1}

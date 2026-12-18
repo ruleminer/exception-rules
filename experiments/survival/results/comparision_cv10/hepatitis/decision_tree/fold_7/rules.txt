@@ -1,0 +1,28 @@
+
+CR 0: ASCITES != yes and SPIDERS != no and BILIRUBIN <= 1.35 and LIVER != FIRM_no => class: LIVE, samples: 13, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 1: ASCITES != yes and SPIDERS != no and BILIRUBIN <= 1.35 and LIVER = FIRM_no => class: DIE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 2: ASCITES != yes and SPIDERS != no and BILIRUBIN > 1.35 and ALK_PHOSPHATE <= 138.5 and MALAISE != no => class: DIE, samples: 5, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 3: ASCITES != yes and SPIDERS != no and BILIRUBIN > 1.35 and ALK_PHOSPHATE <= 138.5 and MALAISE = no => class: DIE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 4: ASCITES != yes and SPIDERS != no and BILIRUBIN > 1.35 and ALK_PHOSPHATE > 138.5 and LIVER != BIG_no => class: LIVE, samples: 4, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 5: ASCITES != yes and SPIDERS != no and BILIRUBIN > 1.35 and ALK_PHOSPHATE > 138.5 and LIVER = BIG_no => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 6: ASCITES != yes and SPIDERS = no and PROTIME <= 43.5 => class: DIE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 7: ASCITES != yes and SPIDERS = no and PROTIME > 43.5 and BILIRUBIN <= 0.55 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 8: ASCITES != yes and SPIDERS = no and PROTIME > 43.5 and BILIRUBIN > 0.55 and AGE <= 61.5 => class: LIVE, samples: 73, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 9: ASCITES != yes and SPIDERS = no and PROTIME > 43.5 and BILIRUBIN > 0.55 and AGE > 61.5 => class: LIVE, samples: 7, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 10: ASCITES = yes and AGE <= 29 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 11: ASCITES = yes and AGE > 29 and PROTIME <= 64 and ALK_PHOSPHATE <= 83.5 => class: DIE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 12: ASCITES = yes and AGE > 29 and PROTIME <= 64 and ALK_PHOSPHATE > 83.5 => class: DIE, samples: 10, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 13: ASCITES = yes and AGE > 29 and PROTIME > 64 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}

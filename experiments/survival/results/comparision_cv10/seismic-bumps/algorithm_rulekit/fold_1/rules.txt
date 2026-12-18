@@ -1,0 +1,328 @@
+
+CR 0: IF gimpuls < 32.50 THEN class = 0 (p=148, n=0, P=2172, N=153)
+
+CR 1: IF senergy < 650.00 AND goenergy >= -84.50 AND goimpuls < -0.50 AND genergy < 13,675.00 THEN class = 0 (p=441, n=0, P=2172, N=153)
+
+CR 2: IF genergy < 16,885.00 AND senergy < 650.00 AND goenergy >= -84.50 THEN class = 0 (p=693, n=4, P=2172, N=153)
+
+CR 3: IF senergy < 650.00 AND genergy >= 1,635.00 AND goimpuls < -0.50 AND genergy < 13,675.00 THEN class = 0 (p=433, n=0, P=2172, N=153)
+
+CR 4: IF genergy < 16,885.00 AND nbumps3 < 0.50 AND goenergy >= -84.50 THEN class = 0 (p=712, n=5, P=2172, N=153)
+
+CR 5: IF genergy < 16,885.00 AND senergy < 2,200.00 AND goenergy >= -84.50 THEN class = 0 (p=727, n=6, P=2172, N=153)
+
+CR 6: IF genergy < 16,885.00 AND maxenergy < 3,500.00 AND nbumps < 1.50 AND goenergy >= -84.50 THEN class = 0 (p=734, n=6, P=2172, N=153)
+
+CR 7: IF genergy < 16,885.00 AND maxenergy < 3,500.00 AND nbumps < 1.50 THEN class = 0 (p=763, n=7, P=2172, N=153)
+
+CR 8: IF genergy < 16,885.00 AND maxenergy < 3,500.00 AND goenergy >= -84.50 THEN class = 0 (p=746, n=7, P=2172, N=153)
+
+CR 9: IF genergy < 16,885.00 AND nbumps < 1.50 AND genergy >= 1,865.00 AND senergy < 4,500.00 THEN class = 0 (p=731, n=6, P=2172, N=153)
+
+CR 10: IF nbumps < 1.50 AND genergy >= 1,865.00 AND goimpuls < -5.50 AND genergy < 12,480.00 THEN class = 0 (p=419, n=0, P=2172, N=153)
+
+CR 11: IF genergy < 16,885.00 AND nbumps < 1.50 AND genergy >= 1,865.00 AND goenergy < 68.00 THEN class = 0 (p=712, n=6, P=2172, N=153)
+
+CR 12: IF genergy < 17,635.00 AND senergy < 150.00 AND goenergy >= -84.50 THEN class = 0 (p=676, n=4, P=2172, N=153)
+
+CR 13: IF genergy < 17,635.00 AND nbumps3 < 0.50 AND gimpuls < 772.50 AND goenergy >= -84.50 THEN class = 0 (p=740, n=5, P=2172, N=153)
+
+CR 14: IF genergy < 17,635.00 AND nbumps3 < 1.50 AND genergy >= 1,865.00 AND goenergy < 68.00 THEN class = 0 (p=757, n=8, P=2172, N=153)
+
+CR 15: IF gimpuls < 54.50 AND senergy < 3,700.00 THEN class = 0 (p=223, n=0, P=2172, N=153)
+
+CR 16: IF genergy < 18,585.00 AND senergy < 650.00 AND gimpuls < 536.00 AND goenergy >= -84.50 THEN class = 0 (p=719, n=4, P=2172, N=153)
+
+CR 17: IF genergy < 18,585.00 AND senergy < 650.00 AND goimpuls < 230.50 AND goenergy >= -84.50 THEN class = 0 (p=744, n=5, P=2172, N=153)
+
+CR 18: IF genergy < 18,585.00 AND nbumps < 2.50 AND gimpuls < 536.00 AND genergy >= 1,865.00 AND goimpuls < 66.00 THEN class = 0 (p=763, n=8, P=2172, N=153)
+
+CR 19: IF ghazard = {c} THEN class = 0 (p=27, n=0, P=2172, N=153)
+
+CR 20: IF goenergy >= 297.50 THEN class = 0 (p=22, n=0, P=2172, N=153)
+
+CR 21: IF senergy >= 115,450.00 THEN class = 0 (p=10, n=0, P=2172, N=153)
+
+CR 22: IF genergy >= 1,789,250.00 THEN class = 0 (p=8, n=0, P=2172, N=153)
+
+CR 23: IF shift = {N} AND senergy < 150.00 AND genergy < 51,290.00 AND goenergy >= -84.50 AND goimpuls < -0.50 THEN class = 0 (p=366, n=0, P=2172, N=153)
+
+CR 24: IF shift = {N} AND senergy < 150.00 AND genergy < 51,290.00 AND goenergy >= -84.50 THEN class = 0 (p=568, n=3, P=2172, N=153)
+
+CR 25: IF shift = {N} AND senergy < 150.00 AND goenergy >= -73.50 AND goimpuls < -0.50 THEN class = 0 (p=355, n=0, P=2172, N=153)
+
+CR 26: IF shift = {N} AND senergy < 150.00 AND goenergy >= -73.50 AND goimpuls < 96.00 THEN class = 0 (p=540, n=3, P=2172, N=153)
+
+CR 27: IF shift = {N} AND maxenergy < 650.00 AND goimpuls < 96.00 AND goenergy >= -73.50 THEN class = 0 (p=578, n=3, P=2172, N=153)
+
+CR 28: IF shift = {N} AND nbumps2 < 0.50 AND goenergy >= -72.50 AND goimpuls < -0.50 THEN class = 0 (p=411, n=0, P=2172, N=153)
+
+CR 29: IF shift = {N} AND nbumps2 < 0.50 AND goenergy >= -72.50 AND goimpuls < 66.50 THEN class = 0 (p=590, n=3, P=2172, N=153)
+
+CR 30: IF shift = {N} AND nbumps2 < 0.50 AND goenergy >= -72.50 AND goimpuls < 96.00 THEN class = 0 (p=634, n=4, P=2172, N=153)
+
+CR 31: IF shift = {N} AND nbumps2 < 0.50 AND maxenergy < 3,500.00 AND goenergy >= -84.50 THEN class = 0 (p=656, n=5, P=2172, N=153)
+
+CR 32: IF shift = {N} AND nbumps2 < 0.50 AND genergy < 51,810.00 AND genergy >= 1,865.00 THEN class = 0 (p=643, n=4, P=2172, N=153)
+
+CR 33: IF shift = {N} AND nbumps < 1.50 AND genergy >= 1,865.00 AND senergy < 4,500.00 AND goimpuls < 230.50 THEN class = 0 (p=707, n=6, P=2172, N=153)
+
+CR 34: IF genergy < 18,810.00 AND nbumps < 3.50 AND gimpuls < 786.00 AND genergy >= 1,865.00 THEN class = 0 (p=838, n=12, P=2172, N=153)
+
+CR 35: IF genergy < 19,310.00 AND senergy < 650.00 AND gimpuls < 536.00 AND goenergy >= -84.50 THEN class = 0 (p=737, n=6, P=2172, N=153)
+
+CR 36: IF genergy < 19,310.00 AND senergy < 4,950.00 AND goimpuls < 230.50 AND genergy >= 1,865.00 THEN class = 0 (p=831, n=11, P=2172, N=153)
+
+CR 37: IF genergy < 19,510.00 AND maxenergy < 1,500.00 AND gimpuls < 786.00 AND goenergy >= -84.50 THEN class = 0 (p=801, n=9, P=2172, N=153)
+
+CR 38: IF senergy < 550.00 AND goimpuls < 96.00 AND goenergy < 120.50 AND gimpuls < 362.50 THEN class = 0 (p=798, n=8, P=2172, N=153)
+
+CR 39: IF senergy < 550.00 AND gimpuls < 449.00 AND goimpuls < 96.00 AND goenergy < 120.50 AND goenergy >= -84.50 THEN class = 0 (p=909, n=11, P=2172, N=153)
+
+CR 40: IF senergy < 550.00 AND gimpuls < 449.00 AND goimpuls < 96.00 AND goenergy >= -84.50 AND maxenergy < 350.00 THEN class = 0 (p=891, n=11, P=2172, N=153)
+
+CR 41: IF senergy < 550.00 AND genergy < 20,525.00 AND goenergy < 117.50 AND goenergy >= -84.50 THEN class = 0 (p=781, n=7, P=2172, N=153)
+
+CR 42: IF senergy < 550.00 AND gimpuls < 461.00 AND genergy < 40,520.00 AND goenergy >= -84.50 AND goenergy < 119.50 THEN class = 0 (p=851, n=11, P=2172, N=153)
+
+CR 43: IF senergy < 550.00 AND genergy < 26,190.00 AND goenergy < 117.50 AND gimpuls < 537.50 AND goenergy >= -84.50 THEN class = 0 (p=836, n=9, P=2172, N=153)
+
+CR 44: IF senergy < 550.00 AND genergy < 26,190.00 AND goenergy < 117.50 AND goenergy >= -84.50 AND ghazard = {a} THEN class = 0 (p=847, n=10, P=2172, N=153)
+
+CR 45: IF genergy < 26,190.00 AND goenergy < 117.50 AND goenergy >= -84.50 AND maxenergy < 350.00 THEN class = 0 (p=879, n=11, P=2172, N=153)
+
+CR 46: IF genergy < 27,260.00 AND gimpuls < 537.50 AND goenergy >= -84.50 AND senergy < 350.00 THEN class = 0 (p=852, n=10, P=2172, N=153)
+
+CR 47: IF genergy < 27,260.00 AND goenergy < 119.50 AND goenergy >= -84.50 AND maxenergy < 350.00 THEN class = 0 (p=903, n=12, P=2172, N=153)
+
+CR 48: IF senergy < 550.00 AND genergy < 31,790.00 AND goenergy < 114.50 AND gimpuls < 537.50 AND goenergy >= -84.50 THEN class = 0 (p=900, n=10, P=2172, N=153)
+
+CR 49: IF senergy < 550.00 AND genergy < 31,790.00 AND goenergy < 114.50 AND goenergy >= -84.50 THEN class = 0 (p=1004, n=14, P=2172, N=153)
+
+CR 50: IF senergy < 550.00 AND genergy < 31,790.00 AND goenergy >= -84.50 THEN class = 0 (p=1048, n=19, P=2172, N=153)
+
+CR 51: IF senergy < 550.00 AND goenergy < 87.50 AND genergy < 32,735.00 AND goenergy >= -84.50 AND ghazard = {a} THEN class = 0 (p=922, n=12, P=2172, N=153)
+
+CR 52: IF senergy < 550.00 AND goenergy < 87.50 AND genergy < 40,050.00 AND goenergy >= -84.50 AND gimpuls < 522.50 THEN class = 0 (p=900, n=12, P=2172, N=153)
+
+CR 53: IF senergy < 550.00 AND goenergy < 87.50 AND genergy < 40,050.00 AND goenergy >= -84.50 THEN class = 0 (p=1057, n=17, P=2172, N=153)
+
+CR 54: IF senergy < 550.00 AND goenergy < 87.50 AND gimpuls < 1,342.50 AND goimpuls < 96.00 AND goenergy >= -84.50 THEN class = 0 (p=1220, n=22, P=2172, N=153)
+
+CR 55: IF senergy < 550.00 AND goenergy < 87.50 AND gimpuls < 1,732.00 AND goimpuls < 96.00 AND goenergy >= -84.50 THEN class = 0 (p=1234, n=23, P=2172, N=153)
+
+CR 56: IF senergy < 550.00 AND goenergy < 87.50 AND gimpuls < 2,168.00 AND goimpuls < 96.00 AND goenergy >= -84.50 THEN class = 0 (p=1243, n=24, P=2172, N=153)
+
+CR 57: IF senergy < 550.00 AND goenergy < 87.50 AND genergy < 1,608,425.00 AND goimpuls < 96.00 AND goenergy >= -84.50 THEN class = 0 (p=1248, n=25, P=2172, N=153)
+
+CR 58: IF senergy < 550.00 AND gimpuls < 514.50 AND goimpuls < 96.00 AND goenergy >= -84.50 THEN class = 0 (p=1008, n=17, P=2172, N=153)
+
+CR 59: IF senergy < 550.00 AND goenergy < 104.50 AND gimpuls < 1,342.50 AND goimpuls < 96.00 AND goenergy >= -84.50 THEN class = 0 (p=1258, n=24, P=2172, N=153)
+
+CR 60: IF senergy < 550.00 AND goenergy < 104.50 AND genergy < 1,608,425.00 AND goenergy >= -84.50 THEN class = 0 (p=1302, n=29, P=2172, N=153)
+
+CR 61: IF senergy < 550.00 AND genergy < 40,050.00 AND goimpuls < 230.50 AND goenergy >= -84.50 THEN class = 0 (p=1137, n=22, P=2172, N=153)
+
+CR 62: IF senergy < 550.00 AND goimpuls < 96.50 AND gimpuls < 1,342.50 AND goenergy < 120.50 AND goenergy >= -84.50 THEN class = 0 (p=1271, n=25, P=2172, N=153)
+
+CR 63: IF senergy < 550.00 AND goimpuls < 96.50 AND gimpuls < 1,342.50 AND goenergy < 158.50 AND goenergy >= -84.50 THEN class = 0 (p=1292, n=26, P=2172, N=153)
+
+CR 64: IF goimpuls < 96.50 AND gimpuls < 1,342.50 AND nbumps < 1.50 THEN class = 0 (p=1641, n=38, P=2172, N=153)
+
+CR 65: IF gimpuls < 1,210.00 AND goimpuls < 130.50 AND nbumps < 1.50 THEN class = 0 (p=1659, n=41, P=2172, N=153)
+
+CR 66: IF gimpuls < 1,210.00 AND goimpuls < 312.00 AND nbumps < 1.50 THEN class = 0 (p=1706, n=44, P=2172, N=153)
+
+CR 67: IF senergy < 550.00 AND gimpuls < 1,427.50 AND goimpuls < 230.50 AND genergy < 261,340.00 THEN class = 0 (p=1379, n=35, P=2172, N=153)
+
+CR 68: IF senergy < 650.00 AND goimpuls < 96.50 AND goenergy < 120.50 AND genergy < 1,608,425.00 THEN class = 0 (p=1347, n=31, P=2172, N=153)
+
+CR 69: IF nbumps < 1.50 AND gimpuls < 1,485.00 AND goimpuls < 96.50 AND goenergy < 88.50 AND genergy < 924,995.00 THEN class = 0 (p=1533, n=35, P=2172, N=153)
+
+CR 70: IF nbumps < 1.50 AND genergy < 134,765.00 AND goimpuls < 312.00 AND genergy >= 1,865.00 THEN class = 0 (p=1637, n=45, P=2172, N=153)
+
+CR 71: IF nbumps < 1.50 AND gimpuls < 1,752.00 AND goimpuls < 96.50 AND goenergy < 88.50 AND genergy >= 1,865.00 THEN class = 0 (p=1509, n=36, P=2172, N=153)
+
+CR 72: IF nbumps < 1.50 AND goimpuls < 96.50 AND gimpuls < 2,674.50 AND goenergy < 88.50 AND genergy >= 1,865.00 THEN class = 0 (p=1528, n=41, P=2172, N=153)
+
+CR 73: IF genergy < 27,260.00 AND nbumps3 < 0.50 AND gimpuls < 537.50 AND goenergy < 119.50 AND goenergy >= -84.50 THEN class = 0 (p=908, n=10, P=2172, N=153)
+
+CR 74: IF genergy < 27,260.00 AND maxenergy < 3,500.00 AND goenergy < 105.50 AND gimpuls < 537.50 AND nbumps < 3.50 THEN class = 0 (p=988, n=16, P=2172, N=153)
+
+CR 75: IF genergy >= 21,230.00 AND genergy < 25,190.00 THEN class = 0 (p=151, n=0, P=2172, N=153)
+
+CR 76: IF genergy < 27,260.00 AND genergy >= 21,230.00 AND senergy >= 1,050.00 THEN class = 0 (p=57, n=0, P=2172, N=153)
+
+CR 77: IF genergy < 28,515.00 AND goenergy < 105.50 AND nbumps < 3.50 AND genergy >= 1,865.00 AND gimpuls < 537.50 THEN class = 0 (p=1044, n=22, P=2172, N=153)
+
+CR 78: IF maxenergy < 550.00 AND goenergy < 87.50 AND gimpuls < 1,252.50 AND nbumps < 2.50 AND goimpuls < 96.00 THEN class = 0 (p=1244, n=25, P=2172, N=153)
+
+CR 79: IF genergy < 29,405.00 AND goenergy < 105.50 AND senergy < 9,850.00 AND maxenergy < 7,500.00 AND genergy >= 1,865.00 THEN class = 0 (p=1132, n=28, P=2172, N=153)
+
+CR 80: IF genergy < 31,245.00 AND genergy >= 29,945.00 THEN class = 0 (p=29, n=0, P=2172, N=153)
+
+CR 81: IF goenergy >= 184.50 AND goimpuls < 311.00 THEN class = 0 (p=77, n=0, P=2172, N=153)
+
+CR 82: IF gimpuls < 168.50 AND goimpuls < 27.00 AND goenergy >= -43.50 THEN class = 0 (p=242, n=1, P=2172, N=153)
+
+CR 83: IF maxenergy < 650.00 AND gimpuls < 1,342.50 AND goimpuls < 230.50 AND goenergy < 158.50 THEN class = 0 (p=1378, n=38, P=2172, N=153)
+
+CR 84: IF genergy < 32,680.00 AND senergy < 4,650.00 AND goimpuls < 105.50 AND nbumps3 < 2.50 AND ghazard = {a} THEN class = 0 (p=1144, n=24, P=2172, N=153)
+
+CR 85: IF genergy < 34,315.00 AND genergy >= 32,925.00 THEN class = 0 (p=29, n=0, P=2172, N=153)
+
+CR 86: IF maxenergy < 750.00 AND genergy < 45,240.00 AND goenergy < 114.50 AND goenergy >= -84.50 THEN class = 0 (p=1175, n=25, P=2172, N=153)
+
+CR 87: IF maxenergy < 750.00 AND goenergy < 87.50 AND gimpuls < 1,732.00 AND senergy < 1,550.00 AND goimpuls < 96.00 THEN class = 0 (p=1316, n=33, P=2172, N=153)
+
+CR 88: IF nbumps2 < 0.50 AND gimpuls < 362.50 AND maxenergy < 3,500.00 AND goimpuls < 96.00 AND goenergy < 118.00 THEN class = 0 (p=799, n=9, P=2172, N=153)
+
+CR 89: IF nbumps2 < 0.50 AND gimpuls < 1,141.50 AND goenergy < 88.50 AND nbumps3 < 1.50 AND goimpuls < 96.00 THEN class = 0 (p=1338, n=27, P=2172, N=153)
+
+CR 90: IF nbumps2 < 0.50 AND gimpuls < 1,141.50 AND goenergy < 88.50 AND nbumps3 < 2.50 AND goimpuls < 96.00 THEN class = 0 (p=1359, n=29, P=2172, N=153)
+
+CR 91: IF nbumps2 < 0.50 AND gimpuls < 1,141.50 AND goenergy < 104.50 AND nbumps3 < 3.50 AND goenergy >= -72.50 THEN class = 0 (p=1325, n=29, P=2172, N=153)
+
+CR 92: IF nbumps2 < 0.50 AND gimpuls < 1,372.00 AND nbumps3 < 3.50 AND goimpuls < 118.50 AND genergy >= 1,865.00 THEN class = 0 (p=1466, n=37, P=2172, N=153)
+
+CR 93: IF nbumps2 < 0.50 AND gimpuls < 1,687.00 AND goenergy < 87.50 AND nbumps3 < 2.50 AND genergy < 406,110.00 THEN class = 0 (p=1388, n=31, P=2172, N=153)
+
+CR 94: IF nbumps2 < 0.50 AND gimpuls < 1,687.00 AND goenergy < 87.50 AND nbumps3 < 2.50 AND goimpuls < 96.00 THEN class = 0 (p=1403, n=33, P=2172, N=153)
+
+CR 95: IF nbumps2 < 0.50 AND nbumps3 < 1.50 AND senergy >= 28,500.00 THEN class = 0 (p=42, n=0, P=2172, N=153)
+
+CR 96: IF nbumps2 < 0.50 AND goenergy < 87.50 AND nbumps < 2.50 AND genergy < 1,026,530.00 AND goimpuls < 96.00 THEN class = 0 (p=1415, n=38, P=2172, N=153)
+
+CR 97: IF nbumps2 < 0.50 AND goenergy < 87.50 AND genergy < 1,733,075.00 AND goimpuls < 96.00 AND senergy < 67,000.00 THEN class = 0 (p=1428, n=44, P=2172, N=153)
+
+CR 98: IF gimpuls < 305.50 AND senergy < 3,100.00 AND goimpuls < 17.50 AND goenergy >= -84.50 THEN class = 0 (p=685, n=9, P=2172, N=153)
+
+CR 99: IF gimpuls < 305.50 AND senergy < 7,950.00 AND goimpuls < -6.50 AND genergy >= 21,065.00 THEN class = 0 (p=117, n=0, P=2172, N=153)
+
+CR 100: IF gimpuls < 305.50 AND maxenergy < 8,500.00 AND genergy >= 29,195.00 AND goimpuls < 96.00 THEN class = 0 (p=138, n=0, P=2172, N=153)
+
+CR 101: IF maxenergy < 850.00 AND goenergy < 87.50 AND genergy < 531,845.00 AND goimpuls < 96.00 AND ghazard = {a} THEN class = 0 (p=1233, n=31, P=2172, N=153)
+
+CR 102: IF maxenergy < 950.00 AND goimpuls < 96.50 AND nbumps < 2.50 AND gimpuls < 2,888.00 AND goenergy < 158.50 THEN class = 0 (p=1442, n=43, P=2172, N=153)
+
+CR 103: IF genergy < 39,695.00 AND nbumps < 2.50 AND goimpuls < 105.50 AND nbumps2 < 1.50 AND senergy < 40,300.00 THEN class = 0 (p=1364, n=33, P=2172, N=153)
+
+CR 104: IF senergy < 1,550.00 AND gimpuls < 1,210.00 AND nbumps2 < 1.50 AND goimpuls < 96.50 AND goenergy < 158.50 THEN class = 0 (p=1390, n=33, P=2172, N=153)
+
+CR 105: IF gimpuls < 361.50 AND maxenergy < 3,500.00 AND goimpuls < 96.00 AND nbumps2 < 2.50 AND goenergy < 118.00 THEN class = 0 (p=935, n=16, P=2172, N=153)
+
+CR 106: IF genergy < 40,050.00 AND nbumps3 < 2.50 AND goenergy < 105.50 AND senergy < 40,300.00 AND genergy >= 1,865.00 THEN class = 0 (p=1352, n=39, P=2172, N=153)
+
+CR 107: IF gimpuls < 375.50 AND maxenergy < 35,000.00 AND goimpuls < 58.50 AND goenergy < 118.00 AND genergy >= 1,865.00 THEN class = 0 (p=1021, n=28, P=2172, N=153)
+
+CR 108: IF genergy < 45,255.00 AND genergy >= 43,280.00 THEN class = 0 (p=38, n=0, P=2172, N=153)
+
+CR 109: IF senergy < 1,850.00 AND nbumps2 < 1.50 AND goenergy < 104.50 AND gimpuls < 2,168.00 AND goimpuls < 96.00 THEN class = 0 (p=1397, n=34, P=2172, N=153)
+
+CR 110: IF nbumps3 < 0.50 AND nbumps2 < 1.50 AND goenergy < 87.50 AND gimpuls < 1,836.00 AND goimpuls < 96.00 THEN class = 0 (p=1345, n=31, P=2172, N=153)
+
+CR 111: IF nbumps3 < 0.50 AND genergy < 263,640.00 AND goenergy < 87.50 AND gimpuls < 1,739.00 AND goimpuls < 96.00 THEN class = 0 (p=1351, n=37, P=2172, N=153)
+
+CR 112: IF genergy < 48,545.00 AND genergy >= 46,690.00 THEN class = 0 (p=26, n=0, P=2172, N=153)
+
+CR 113: IF genergy < 49,095.00 AND nbumps3 < 2.50 AND goenergy < 104.50 AND gimpuls < 1,414.00 AND senergy < 40,300.00 THEN class = 0 (p=1500, n=47, P=2172, N=153)
+
+CR 114: IF gimpuls < 514.50 AND senergy < 3,950.00 AND goimpuls < 96.00 THEN class = 0 (p=1226, n=31, P=2172, N=153)
+
+CR 115: IF gimpuls < 514.50 AND senergy < 5,750.00 AND goimpuls < 96.00 AND genergy >= 1,865.00 THEN class = 0 (p=1265, n=34, P=2172, N=153)
+
+CR 116: IF gimpuls < 514.50 AND senergy < 9,850.00 AND goimpuls < 96.00 AND maxenergy < 7,500.00 AND goenergy < 95.50 THEN class = 0 (p=1304, n=37, P=2172, N=153)
+
+CR 117: IF gimpuls < 514.50 AND senergy < 85,400.00 AND goimpuls < 96.50 AND goenergy >= -84.50 AND goenergy < 95.50 THEN class = 0 (p=1333, n=46, P=2172, N=153)
+
+CR 118: IF maxenergy < 1,500.00 AND gimpuls < 1,210.00 AND goenergy < 104.50 AND goimpuls < 96.00 THEN class = 0 (p=1410, n=40, P=2172, N=153)
+
+CR 119: IF senergy < 3,150.00 AND nbumps2 < 1.50 AND goenergy < 87.50 AND gimpuls < 1,749.50 AND nbumps < 2.50 THEN class = 0 (p=1447, n=35, P=2172, N=153)
+
+CR 120: IF genergy < 59,830.00 AND goimpuls < 96.50 AND nbumps2 < 2.50 AND senergy < 40,300.00 AND goenergy >= -84.50 THEN class = 0 (p=1575, n=59, P=2172, N=153)
+
+CR 121: IF gimpuls < 725.50 AND goenergy < 68.50 AND senergy < 85,450.00 AND goimpuls < 96.50 AND goenergy >= -84.50 THEN class = 0 (p=1498, n=57, P=2172, N=153)
+
+CR 122: IF senergy < 4,150.00 AND goimpuls < 96.50 AND gimpuls < 2,674.50 AND goenergy < 112.00 AND genergy < 1,482,055.00 THEN class = 0 (p=1645, n=65, P=2172, N=153)
+
+CR 123: IF nbumps < 2.50 AND gimpuls < 2,068.50 AND senergy < 5,750.00 AND goimpuls < 96.50 AND nbumps2 < 1.50 THEN class = 0 (p=1670, n=58, P=2172, N=153)
+
+CR 124: IF gimpuls < 943.00 AND nbumps3 < 2.50 AND goenergy < 104.50 AND nbumps2 < 2.50 AND goenergy >= -72.50 THEN class = 0 (p=1589, n=56, P=2172, N=153)
+
+CR 125: IF senergy < 5,750.00 AND senergy >= 5,050.00 THEN class = 0 (p=20, n=0, P=2172, N=153)
+
+CR 126: IF senergy < 5,750.00 AND genergy < 544,010.00 AND goenergy < 68.50 AND gimpuls < 2,868.00 AND nbumps3 < 2.50 THEN class = 0 (p=1547, n=54, P=2172, N=153)
+
+CR 127: IF gimpuls < 1,142.50 AND goenergy < 68.50 AND senergy < 85,450.00 AND goimpuls < 89.50 AND goenergy >= -72.50 THEN class = 0 (p=1554, n=63, P=2172, N=153)
+
+CR 128: IF seismic = {a} AND genergy < 535,175.00 AND goimpuls < 311.50 AND goenergy >= -84.50 THEN class = 0 (p=1371, n=62, P=2172, N=153)
+
+CR 129: IF genergy < 189,505.00 AND goenergy < 68.50 AND nbumps3 < 2.50 AND nbumps2 < 2.50 AND goenergy >= -72.50 THEN class = 0 (p=1492, n=54, P=2172, N=153)
+
+CR 130: IF nbumps2 < 1.50 AND gimpuls < 2,092.00 AND goenergy < 68.50 AND genergy < 1,004,565.00 AND maxenergy < 55,000.00 THEN class = 0 (p=1630, n=74, P=2172, N=153)
+
+CR 131: IF senergy < 18,500.00 AND goenergy < 87.50 AND nbumps3 < 4.50 AND genergy < 1,713,980.00 AND goimpuls < 89.50 THEN class = 0 (p=1774, n=103, P=2172, N=153)
+
+CR 132: IF goenergy < 25.50 AND nbumps2 < 2.50 AND nbumps3 < 3.50 AND senergy < 32,250.00 AND gimpuls < 3,146.00 THEN class = 0 (p=1435, n=79, P=2172, N=153)
+
+CR 133: IF nbumps3 >= 3.50 AND goenergy >= 22.50 AND genergy < 144,410.00 THEN class = 1 (p=5, n=1, P=153, N=2172)
+
+CR 134: IF nbumps3 >= 3.50 AND gimpuls >= 356.00 AND goimpuls < 21.50 AND senergy >= 10,150.00 THEN class = 1 (p=6, n=1, P=153, N=2172)
+
+CR 135: IF gimpuls >= 2,208.50 AND gimpuls < 2,361.50 AND nbumps2 >= 0.50 AND genergy >= 493,095.00 THEN class = 1 (p=5, n=0, P=153, N=2172)
+
+CR 136: IF genergy < 1,005,720.00 AND gimpuls >= 3,011.00 AND nbumps2 >= 0.50 THEN class = 1 (p=5, n=0, P=153, N=2172)
+
+CR 137: IF gimpuls >= 2,208.50 AND genergy >= 241,910.00 AND gimpuls < 2,945.50 AND goenergy >= 4.50 AND nbumps4 < 1.50 THEN class = 1 (p=10, n=5, P=153, N=2172)
+
+CR 138: IF nbumps3 >= 2.50 AND goenergy < -12.00 AND nbumps4 < 0.50 AND goimpuls >= -51.50 AND gimpuls >= 186.50 THEN class = 1 (p=9, n=8, P=153, N=2172)
+
+CR 139: IF nbumps >= 2.50 AND goimpuls < -55.00 AND genergy >= 51,735.00 AND genergy < 109,630.00 AND gimpuls < 828.50 THEN class = 1 (p=5, n=1, P=153, N=2172)
+
+CR 140: IF nbumps >= 2.50 AND genergy >= 344,335.00 AND genergy < 420,470.00 AND senergy >= 7,850.00 THEN class = 1 (p=5, n=0, P=153, N=2172)
+
+CR 141: IF nbumps >= 2.50 AND genergy >= 188,060.00 AND goimpuls < 36.00 AND nbumps4 < 1.50 AND gimpuls >= 1,166.00 THEN class = 1 (p=16, n=16, P=153, N=2172)
+
+CR 142: IF nbumps >= 2.50 AND gimpuls >= 740.50 AND senergy >= 5,750.00 AND senergy < 38,850.00 AND genergy < 1,194,690.00 THEN class = 1 (p=25, n=26, P=153, N=2172)
+
+CR 143: IF nbumps >= 2.50 AND gimpuls >= 609.00 AND genergy < 130,270.00 AND senergy < 13,400.00 THEN class = 1 (p=11, n=12, P=153, N=2172)
+
+CR 144: IF nbumps >= 2.50 AND senergy >= 5,750.00 AND goimpuls < 22.50 AND nbumps2 < 2.50 AND nbumps3 >= 0.50 THEN class = 1 (p=31, n=51, P=153, N=2172)
+
+CR 145: IF nbumps >= 2.50 AND senergy < 40,900.00 AND nbumps2 < 4.50 AND genergy < 1,161,025.00 AND gimpuls >= 153.50 THEN class = 1 (p=49, n=133, P=153, N=2172)
+
+CR 146: IF gimpuls >= 1,328.00 AND goenergy < -34.50 AND goenergy >= -41.50 AND seismoacoustic = {a} THEN class = 1 (p=7, n=0, P=153, N=2172)
+
+CR 147: IF gimpuls >= 1,328.00 AND gimpuls < 1,445.00 AND ghazard = {a} AND goimpuls >= -1.00 AND nbumps2 < 1.50 THEN class = 1 (p=6, n=1, P=153, N=2172)
+
+CR 148: IF gimpuls >= 1,328.00 AND goimpuls < 20.50 AND genergy < 625,370.00 AND senergy < 9,350.00 AND senergy >= 2,100.00 THEN class = 1 (p=13, n=6, P=153, N=2172)
+
+CR 149: IF gimpuls >= 1,328.00 AND goimpuls < 20.50 AND nbumps4 < 0.50 AND genergy < 1,062,020.00 AND nbumps < 3.50 THEN class = 1 (p=25, n=29, P=153, N=2172)
+
+CR 150: IF nbumps >= 1.50 AND gimpuls >= 1,001.00 AND nbumps2 >= 0.50 AND genergy < 1,027,680.00 AND nbumps < 3.50 THEN class = 1 (p=27, n=35, P=153, N=2172)
+
+CR 151: IF nbumps >= 1.50 AND gimpuls >= 646.00 AND senergy < 38,250.00 AND genergy < 934,630.00 AND senergy >= 850.00 THEN class = 1 (p=50, n=107, P=153, N=2172)
+
+CR 152: IF nbumps >= 1.50 AND goimpuls < 8.50 AND goimpuls >= -11.50 AND senergy < 6,450.00 AND nbumps < 2.50 THEN class = 1 (p=12, n=17, P=153, N=2172)
+
+CR 153: IF nbumps >= 1.50 AND goimpuls < 8.50 AND nbumps2 >= 0.50 AND gimpuls >= 98.50 AND genergy < 618,990.00 THEN class = 1 (p=53, n=136, P=153, N=2172)
+
+CR 154: IF senergy >= 3,150.00 AND senergy < 37,550.00 AND genergy < 1,133,675.00 AND goenergy < 130.50 AND nbumps < 7.50 THEN class = 1 (p=70, n=318, P=153, N=2172)
+
+CR 155: IF nbumps2 >= 0.50 AND senergy >= 550.00 AND goenergy < 128.50 AND gimpuls >= 98.50 AND senergy < 40,650.00 THEN class = 1 (p=81, n=298, P=153, N=2172)
+
+CR 156: IF genergy >= 49,095.00 AND goenergy < 186.00 AND genergy < 1,133,675.00 AND senergy < 40,650.00 AND gimpuls >= 131.00 THEN class = 1 (p=81, n=426, P=153, N=2172)
+
+CR 157: IF gimpuls >= 725.50 AND senergy < 38,250.00 AND goenergy < 297.50 AND genergy < 1,133,675.00 AND genergy >= 16,655.00 THEN class = 1 (p=69, n=354, P=153, N=2172)
+
+CR 158: IF genergy >= 34,315.00 AND gimpuls >= 381.00 AND goenergy < 184.50 AND senergy < 37,550.00 AND shift = {W} THEN class = 1 (p=91, n=488, P=153, N=2172)
+
+CR 159: IF gimpuls >= 537.50 AND goenergy < 128.50 AND genergy >= 16,700.00 AND genergy < 1,133,675.00 AND shift = {W} THEN class = 1 (p=83, n=488, P=153, N=2172)
+
+CR 160: IF gimpuls >= 375.50 AND genergy >= 18,800.00 AND shift = {W} AND goenergy < 184.50 AND maxenergy < 35,000.00 THEN class = 1 (p=107, n=752, P=153, N=2172)
+
+CR 161: IF genergy >= 19,310.00 AND shift = {W} AND goenergy < 184.50 AND gimpuls >= 205.50 AND genergy < 1,133,675.00 THEN class = 1 (p=124, n=933, P=153, N=2172)
+
+CR 162: IF gimpuls >= 184.50 AND goimpuls < 8.50 AND genergy >= 7,265.00 AND goenergy >= -55.50 AND genergy < 1,062,020.00 THEN class = 1 (p=80, n=715, P=153, N=2172)
+
+CR 163: IF gimpuls >= 54.50 AND gimpuls < 60.50 AND genergy < 4,735.00 AND goimpuls < 33.00 THEN class = 1 (p=2, n=0, P=153, N=2172)

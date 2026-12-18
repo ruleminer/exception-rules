@@ -1,0 +1,26 @@
+
+CR 0: ALBUMIN <= 2.85 and ALK_PHOSPHATE <= 165.5 => class: DIE, samples: 10, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 1: ALBUMIN <= 2.85 and ALK_PHOSPHATE > 165.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 2: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME <= 44.5 => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 3: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME > 44.5 and BILIRUBIN <= 0.55 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 4: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME > 44.5 and BILIRUBIN > 0.55 and AGE <= 59 => class: LIVE, samples: 74, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 5: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME > 44.5 and BILIRUBIN > 0.55 and AGE > 59 => class: LIVE, samples: 7, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 6: ALBUMIN > 2.85 and SPIDERS = yes and AGE <= 39.5 and AGE <= 33 => class: LIVE, samples: 8, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 7: ALBUMIN > 2.85 and SPIDERS = yes and AGE <= 39.5 and AGE > 33 and HISTOLOGY != yes => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 8: ALBUMIN > 2.85 and SPIDERS = yes and AGE <= 39.5 and AGE > 33 and HISTOLOGY = yes => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 9: ALBUMIN > 2.85 and SPIDERS = yes and AGE > 39.5 and LIVER != FIRM_yes and MALAISE != no => class: DIE, samples: 6, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 10: ALBUMIN > 2.85 and SPIDERS = yes and AGE > 39.5 and LIVER != FIRM_yes and MALAISE = no => class: DIE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 11: ALBUMIN > 2.85 and SPIDERS = yes and AGE > 39.5 and LIVER = FIRM_yes and SGOT <= 118.5 => class: LIVE, samples: 8, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 12: ALBUMIN > 2.85 and SPIDERS = yes and AGE > 39.5 and LIVER = FIRM_yes and SGOT > 118.5 => class: DIE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}

@@ -1,0 +1,10 @@
+
+CR 0: pension != none and contribution-to-health-plan != none and wage-increase-second-year <= 2.75 => class: bad, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 1: pension != none and contribution-to-health-plan != none and wage-increase-second-year > 2.75 and shift-differential <= 2.5 => class: bad, samples: 4, class_counts: {'bad': 0, 'good': 0}
+
+CR 2: pension != none and contribution-to-health-plan != none and wage-increase-second-year > 2.75 and shift-differential > 2.5 => class: good, samples: 31, class_counts: {'bad': 0, 'good': 1}
+
+CR 3: pension != none and contribution-to-health-plan = none => class: bad, samples: 4, class_counts: {'bad': 1, 'good': 0}
+
+CR 4: pension = none => class: bad, samples: 10, class_counts: {'bad': 1, 'good': 0}

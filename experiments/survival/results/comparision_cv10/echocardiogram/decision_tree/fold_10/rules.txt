@@ -1,0 +1,22 @@
+
+CR 0: survival <= 8 and wall-motion-index <= 1.075 and fractional-shortening <= 0.1875 => class: 1, samples: 3, class_counts: {'0': 0, '1': 1}
+
+CR 1: survival <= 8 and wall-motion-index <= 1.075 and fractional-shortening > 0.1875 => class: 1, samples: 3, class_counts: {'0': 0, '1': 0}
+
+CR 2: survival <= 8 and wall-motion-index > 1.075 => class: 1, samples: 24, class_counts: {'0': 0, '1': 1}
+
+CR 3: survival > 8 and epss <= 15.8 and age-at-heart-attack <= 73.5 and survival <= 15.5 and age-at-heart-attack <= 62 => class: 0, samples: 3, class_counts: {'0': 0, '1': 0}
+
+CR 4: survival > 8 and epss <= 15.8 and age-at-heart-attack <= 73.5 and survival <= 15.5 and age-at-heart-attack > 62 => class: 0, samples: 4, class_counts: {'0': 1, '1': 0}
+
+CR 5: survival > 8 and epss <= 15.8 and age-at-heart-attack <= 73.5 and survival > 15.5 => class: 0, samples: 58, class_counts: {'0': 1, '1': 0}
+
+CR 6: survival > 8 and epss <= 15.8 and age-at-heart-attack > 73.5 => class: 0, samples: 4, class_counts: {'0': 0, '1': 0}
+
+CR 7: survival > 8 and epss > 15.8 and group <= 1.5 => class: 1, samples: 4, class_counts: {'0': 0, '1': 0}
+
+CR 8: survival > 8 and epss > 15.8 and group > 1.5 and mult <= 0.7855 => class: 0, samples: 8, class_counts: {'0': 1, '1': 0}
+
+CR 9: survival > 8 and epss > 15.8 and group > 1.5 and mult > 0.7855 and lvdd <= 5.205 => class: 0, samples: 4, class_counts: {'0': 1, '1': 0}
+
+CR 10: survival > 8 and epss > 15.8 and group > 1.5 and mult > 0.7855 and lvdd > 5.205 => class: 1, samples: 3, class_counts: {'0': 0, '1': 1}

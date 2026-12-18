@@ -1,0 +1,22 @@
+
+CR 0: BILIRUBIN <= 2.45 and PROTIME <= 43.5 and MALAISE != no and SGOT <= 89 => class: DIE, samples: 5, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 1: BILIRUBIN <= 2.45 and PROTIME <= 43.5 and MALAISE != no and SGOT > 89 => class: DIE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 2: BILIRUBIN <= 2.45 and PROTIME <= 43.5 and MALAISE = no => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 3: BILIRUBIN <= 2.45 and PROTIME > 43.5 and ALBUMIN <= 2.85 => class: DIE, samples: 4, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 4: BILIRUBIN <= 2.45 and PROTIME > 43.5 and ALBUMIN > 2.85 and SPIDERS != no and LIVER != FIRM_no => class: LIVE, samples: 17, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 5: BILIRUBIN <= 2.45 and PROTIME > 43.5 and ALBUMIN > 2.85 and SPIDERS != no and LIVER = FIRM_no => class: DIE, samples: 8, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 6: BILIRUBIN <= 2.45 and PROTIME > 43.5 and ALBUMIN > 2.85 and SPIDERS = no and ALK_PHOSPHATE <= 192.5 => class: LIVE, samples: 78, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 7: BILIRUBIN <= 2.45 and PROTIME > 43.5 and ALBUMIN > 2.85 and SPIDERS = no and ALK_PHOSPHATE > 192.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 8: BILIRUBIN > 2.45 and ALBUMIN <= 3.35 => class: DIE, samples: 8, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 9: BILIRUBIN > 2.45 and ALBUMIN > 3.35 and STEROID != no => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 10: BILIRUBIN > 2.45 and ALBUMIN > 3.35 and STEROID = no => class: DIE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}

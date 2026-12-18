@@ -1,0 +1,46 @@
+
+CR 0: roller_durometer <= 33.5 and press != type_woodhoe70 and ink_temperature <= 16.8 and viscosity <= 61.5 and caliper <= 0.2165 => class: noband, samples: 25, class_counts: {'band': 0, 'noband': 0}
+
+CR 1: roller_durometer <= 33.5 and press != type_woodhoe70 and ink_temperature <= 16.8 and viscosity <= 61.5 and caliper > 0.2165 => class: noband, samples: 68, class_counts: {'band': 0, 'noband': 0}
+
+CR 2: roller_durometer <= 33.5 and press != type_woodhoe70 and ink_temperature <= 16.8 and viscosity > 61.5 and varnish_pct <= 6.15 => class: noband, samples: 10, class_counts: {'band': 0, 'noband': 0}
+
+CR 3: roller_durometer <= 33.5 and press != type_woodhoe70 and ink_temperature <= 16.8 and viscosity > 61.5 and varnish_pct > 6.15 => class: band, samples: 3, class_counts: {'band': 1, 'noband': 0}
+
+CR 4: roller_durometer <= 33.5 and press != type_woodhoe70 and ink_temperature > 16.8 and wax <= 2.25 => class: noband, samples: 4, class_counts: {'band': 0, 'noband': 1}
+
+CR 5: roller_durometer <= 33.5 and press != type_woodhoe70 and ink_temperature > 16.8 and wax > 2.25 => class: band, samples: 5, class_counts: {'band': 1, 'noband': 0}
+
+CR 6: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity <= 73.5 => class: band, samples: 7, class_counts: {'band': 1, 'noband': 0}
+
+CR 7: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity > 73.5 and ink_pct <= 63.3 and wax <= 1.725 => class: band, samples: 4, class_counts: {'band': 1, 'noband': 0}
+
+CR 8: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity > 73.5 and ink_pct <= 63.3 and wax > 1.725 => class: noband, samples: 60, class_counts: {'band': 0, 'noband': 0}
+
+CR 9: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity > 73.5 and ink_pct > 63.3 => class: band, samples: 5, class_counts: {'band': 1, 'noband': 0}
+
+CR 10: roller_durometer > 33.5 and varnish_pct <= 4 and varnish_pct <= 3.5 and ink_temperature <= 15.25 and hardener <= 0.95 => class: noband, samples: 20, class_counts: {'band': 0, 'noband': 0}
+
+CR 11: roller_durometer > 33.5 and varnish_pct <= 4 and varnish_pct <= 3.5 and ink_temperature <= 15.25 and hardener > 0.95 => class: band, samples: 34, class_counts: {'band': 0, 'noband': 0}
+
+CR 12: roller_durometer > 33.5 and varnish_pct <= 4 and varnish_pct <= 3.5 and ink_temperature > 15.25 and humifity <= 81.5 => class: noband, samples: 29, class_counts: {'band': 0, 'noband': 0}
+
+CR 13: roller_durometer > 33.5 and varnish_pct <= 4 and varnish_pct <= 3.5 and ink_temperature > 15.25 and humifity > 81.5 => class: band, samples: 12, class_counts: {'band': 0, 'noband': 0}
+
+CR 14: roller_durometer > 33.5 and varnish_pct <= 4 and varnish_pct > 3.5 and grain != screened_yes => class: band, samples: 45, class_counts: {'band': 1, 'noband': 0}
+
+CR 15: roller_durometer > 33.5 and varnish_pct <= 4 and varnish_pct > 3.5 and grain = screened_yes and humifity <= 78 => class: noband, samples: 3, class_counts: {'band': 0, 'noband': 0}
+
+CR 16: roller_durometer > 33.5 and varnish_pct <= 4 and varnish_pct > 3.5 and grain = screened_yes and humifity > 78 => class: band, samples: 4, class_counts: {'band': 1, 'noband': 0}
+
+CR 17: roller_durometer > 33.5 and varnish_pct > 4 and ink_temperature <= 16.9 and press <= 814 and humifity <= 91 => class: noband, samples: 40, class_counts: {'band': 0, 'noband': 0}
+
+CR 18: roller_durometer > 33.5 and varnish_pct > 4 and ink_temperature <= 16.9 and press <= 814 and humifity > 91 => class: band, samples: 3, class_counts: {'band': 1, 'noband': 0}
+
+CR 19: roller_durometer > 33.5 and varnish_pct > 4 and ink_temperature <= 16.9 and press > 814 and viscosity <= 45.5 => class: noband, samples: 35, class_counts: {'band': 0, 'noband': 0}
+
+CR 20: roller_durometer > 33.5 and varnish_pct > 4 and ink_temperature <= 16.9 and press > 814 and viscosity > 45.5 => class: band, samples: 55, class_counts: {'band': 0, 'noband': 0}
+
+CR 21: roller_durometer > 33.5 and varnish_pct > 4 and ink_temperature > 16.9 and proof_cut <= 57.5 => class: band, samples: 11, class_counts: {'band': 1, 'noband': 0}
+
+CR 22: roller_durometer > 33.5 and varnish_pct > 4 and ink_temperature > 16.9 and proof_cut > 57.5 => class: noband, samples: 4, class_counts: {'band': 0, 'noband': 0}

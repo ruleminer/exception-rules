@@ -1,0 +1,18 @@
+
+CR 0: IF aquatic = {true} AND legs >= 3.00 AND toothed = {true} AND hair = {false} THEN class = amphibian (p=4, n=0, P=4, N=86)
+
+CR 1: IF feathers = {true} THEN class = bird (p=18, n=0, P=18, N=72)
+
+CR 2: IF fins = {true} AND eggs = {true} THEN class = fish (p=12, n=0, P=12, N=78)
+
+CR 3: IF legs >= 5.50 AND predator = {false} THEN class = insect (p=6, n=0, P=7, N=83)
+
+CR 4: IF legs >= 5.50 AND aquatic = {false} AND eggs = {true} THEN class = insect (p=7, n=0, P=7, N=83)
+
+CR 5: IF backbone = {false} AND breathes = {false} THEN class = invertebrate (p=6, n=0, P=9, N=81)
+
+CR 6: IF backbone = {false} AND airborne = {false} THEN class = invertebrate (p=9, n=2, P=9, N=81)
+
+CR 7: IF milk = {true} THEN class = mammal (p=36, n=0, P=36, N=54)
+
+CR 8: IF hair = {false} AND feathers = {false} AND tail = {true} AND fins = {false} AND backbone = {true} THEN class = reptile (p=4, n=1, P=4, N=86)

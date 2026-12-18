@@ -1,0 +1,12 @@
+
+CR 0: pension != none and wage-increase-first-year <= 2.9 and working-hours <= 37.5 => class: good, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 1: pension != none and wage-increase-first-year <= 2.9 and working-hours > 37.5 and wage-increase-first-year <= 2.25 => class: bad, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 2: pension != none and wage-increase-first-year <= 2.9 and working-hours > 37.5 and wage-increase-first-year > 2.25 => class: bad, samples: 3, class_counts: {'bad': 1, 'good': 0}
+
+CR 3: pension != none and wage-increase-first-year > 2.9 and shift-differential <= 3.5 => class: good, samples: 5, class_counts: {'bad': 0, 'good': 0}
+
+CR 4: pension != none and wage-increase-first-year > 2.9 and shift-differential > 3.5 => class: good, samples: 26, class_counts: {'bad': 0, 'good': 1}
+
+CR 5: pension = none => class: bad, samples: 11, class_counts: {'bad': 1, 'good': 0}

@@ -1,0 +1,130 @@
+
+CR 0: IF paper_type = {super} THEN class = band (p=20, n=0, P=205, N=281)
+
+CR 1: IF caliper = {0.300} THEN class = band (p=13, n=0, P=205, N=281)
+
+CR 2: IF hardener <= 0.35 THEN class = band (p=11, n=0, P=205, N=281)
+
+CR 3: IF ink_pct >= 64.55 AND proof_on_ctd_ink = {yes} THEN class = band (p=8, n=0, P=205, N=281)
+
+CR 4: IF ink_type = {cover} AND plating_tank = {1910} THEN class = band (p=11, n=0, P=205, N=281)
+
+CR 5: IF press_speed <= 1,250.00 AND anode_space_ratio >= 96.88 THEN class = band (p=11, n=0, P=205, N=281)
+
+CR 6: IF press_speed <= 1,300.00 AND humifity <= 86.50 AND current_density = {40} AND roughness <= 1.12 THEN class = band (p=13, n=0, P=205, N=281)
+
+CR 7: IF paper_mill_location = {southus} AND viscosity >= 39.50 THEN class = band (p=5, n=0, P=205, N=281)
+
+CR 8: IF ink_temperature >= 16.90 AND anode_space_ratio <= 98.48 THEN class = band (p=7, n=0, P=205, N=281)
+
+CR 9: IF ink_temperature >= 16.90 AND plating_tank = {1911} AND viscosity >= 37.50 THEN class = band (p=13, n=0, P=205, N=281)
+
+CR 10: IF ink_temperature >= 16.90 AND anode_space_ratio >= 105.45 AND hardener >= 0.95 THEN class = band (p=12, n=0, P=205, N=281)
+
+CR 11: IF ink_temperature >= 16.90 AND press_speed <= 2,000.00 AND press_speed >= 1,495.00 AND humifity <= 101.50 AND humifity >= 69.50 THEN class = band (p=25, n=2, P=205, N=281)
+
+CR 12: IF press = {815} AND press_speed <= 1,650.00 AND viscosity >= 46.50 THEN class = band (p=18, n=0, P=205, N=281)
+
+CR 13: IF press = {815} AND current_density = {40} AND wax <= 2.65 AND ink_temperature <= 15.40 THEN class = band (p=23, n=0, P=205, N=281)
+
+CR 14: IF press = {815} AND current_density = {40} AND viscosity >= 44.50 AND humifity <= 87.50 THEN class = band (p=23, n=0, P=205, N=281)
+
+CR 15: IF press = {815} AND ink_pct >= 54.90 AND wax <= 2.90 AND ink_temperature <= 16.25 AND press_speed <= 2,210.00 THEN class = band (p=31, n=7, P=205, N=281)
+
+CR 16: IF viscosity >= 64.50 AND grain_screened = {yes} THEN class = band (p=13, n=0, P=205, N=281)
+
+CR 17: IF ink_temperature >= 16.40 AND press_speed <= 1,951.50 AND press_speed >= 1,557.50 AND humifity >= 70.00 AND ink_temperature <= 17.75 THEN class = band (p=29, n=1, P=205, N=281)
+
+CR 18: IF press = {821} AND blade_pressure >= 26.50 THEN class = band (p=23, n=0, P=205, N=281)
+
+CR 19: IF press = {821} AND hardener >= 0.95 AND humifity <= 74.50 THEN class = band (p=11, n=0, P=205, N=281)
+
+CR 20: IF press = {821} AND unit_number >= 4.50 AND humifity >= 71.50 AND viscosity <= 57.50 AND current_density = {40} THEN class = band (p=22, n=2, P=205, N=281)
+
+CR 21: IF press_type = {woodhoe70} AND hardener >= 1.40 AND blade_pressure >= 26.50 THEN class = band (p=13, n=0, P=205, N=281)
+
+CR 22: IF press_type = {woodhoe70} AND humifity <= 75.00 AND anode_space_ratio <= 106.60 AND humifity >= 69.00 AND hardener <= 1.60 THEN class = band (p=18, n=0, P=205, N=281)
+
+CR 23: IF press_type = {woodhoe70} AND press_speed <= 2,000.00 AND blade_pressure <= 32.00 AND viscosity >= 44.50 AND anode_space_ratio >= 93.42 THEN class = band (p=44, n=13, P=205, N=281)
+
+CR 24: IF press_type = {woodhoe70} AND wax <= 2.50 AND roughness >= 0.34 AND current_density = {40} AND press_speed <= 2,389.00 THEN class = band (p=52, n=17, P=205, N=281)
+
+CR 25: IF viscosity >= 60.00 AND viscosity <= 68.00 AND anode_space_ratio >= 95.22 AND current_density = {40} AND press_speed >= 1,420.00 THEN class = band (p=33, n=20, P=205, N=281)
+
+CR 26: IF press_speed <= 2,000.00 AND blade_pressure <= 40.00 AND unit_number <= 7.00 AND blade_pressure >= 22.00 AND current_density = {40} THEN class = band (p=92, n=30, P=205, N=281)
+
+CR 27: IF press_speed <= 2,000.00 AND humifity >= 82.00 AND press_speed <= 1,650.00 AND varnish_pct <= 10.65 AND humifity >= 87.00 THEN class = band (p=21, n=4, P=205, N=281)
+
+CR 28: IF press_speed <= 2,000.00 AND blade_pressure >= 21.00 AND wax <= 2.90 AND anode_space_ratio <= 103.06 AND press_speed <= 1,845.00 THEN class = band (p=44, n=11, P=205, N=281)
+
+CR 29: IF press_speed <= 2,100.00 AND humifity >= 72.00 AND wax <= 2.70 AND roughness <= 1.00 AND viscosity >= 40.00 THEN class = band (p=127, n=79, P=205, N=281)
+
+CR 30: IF current_density = {45} THEN class = noband (p=5, n=0, P=281, N=205)
+
+CR 31: IF ESA_Voltage >= 5.00 AND grain_screened = {no} THEN class = noband (p=33, n=0, P=281, N=205)
+
+CR 32: IF ESA_Voltage >= 5.00 AND solvent_pct >= 35.60 AND viscosity <= 62.50 THEN class = noband (p=38, n=0, P=281, N=205)
+
+CR 33: IF press_speed >= 2,184.50 AND type_on_cylinder = {yes} AND ink_pct <= 63.85 AND wax <= 2.92 THEN class = noband (p=54, n=0, P=281, N=205)
+
+CR 34: IF press_speed >= 2,184.50 AND humifity >= 83.50 THEN class = noband (p=22, n=0, P=281, N=205)
+
+CR 35: IF press_speed >= 2,184.50 AND ink_pct <= 58.80 AND ink_temperature <= 16.00 AND cylinder_size = {tabloid} THEN class = noband (p=38, n=0, P=281, N=205)
+
+CR 36: IF press_speed >= 2,150.00 AND blade_pressure <= 32.00 AND varnish_pct >= 0.00 AND press_type = {motter94} THEN class = noband (p=48, n=0, P=281, N=205)
+
+CR 37: IF roller_durometer <= 28.00 AND cylinder_size = {catalog} THEN class = noband (p=10, n=0, P=281, N=205)
+
+CR 38: IF current_density = {35} AND varnish_pct >= 10.15 THEN class = noband (p=23, n=0, P=281, N=205)
+
+CR 39: IF current_density = {35} AND ink_type = {coated} AND hardener <= 1.45 THEN class = noband (p=26, n=0, P=281, N=205)
+
+CR 40: IF current_density = {35} AND humifity <= 92.50 AND hardener <= 1.45 AND viscosity <= 58.50 THEN class = noband (p=41, n=1, P=281, N=205)
+
+CR 41: IF press_speed >= 2,075.00 AND ink_pct <= 61.10 AND press_type = {motter94} AND type_on_cylinder = {yes} AND ink_temperature >= 14.55 THEN class = noband (p=46, n=0, P=281, N=205)
+
+CR 42: IF press_speed >= 2,050.00 AND humifity >= 83.50 AND hardener <= 1.15 THEN class = noband (p=27, n=0, P=281, N=205)
+
+CR 43: IF ESA_Voltage >= 4.00 AND plating_tank = {1910} AND viscosity <= 62.50 AND solvent_pct >= 29.45 THEN class = noband (p=46, n=0, P=281, N=205)
+
+CR 44: IF humifity <= 68.00 AND grain_screened = {no} THEN class = noband (p=18, n=0, P=281, N=205)
+
+CR 45: IF humifity <= 68.00 AND ink_pct <= 61.00 AND ESA_Voltage <= 1.00 THEN class = noband (p=22, n=0, P=281, N=205)
+
+CR 46: IF proof_cut <= 32.50 AND anode_space_ratio <= 104.65 AND wax >= 2.17 THEN class = noband (p=21, n=0, P=281, N=205)
+
+CR 47: IF roller_durometer <= 33.00 AND current_density = {33} THEN class = noband (p=9, n=0, P=281, N=205)
+
+CR 48: IF roller_durometer <= 33.00 AND proof_cut >= 48.75 AND anode_space_ratio >= 101.56 THEN class = noband (p=20, n=0, P=281, N=205)
+
+CR 49: IF roller_durometer <= 33.00 AND ink_pct <= 52.60 AND paper_mill_location = {canadian} THEN class = noband (p=19, n=0, P=281, N=205)
+
+CR 50: IF roller_durometer <= 33.00 AND press_type = {motter94} AND ink_pct <= 57.45 AND grain_screened = {no} THEN class = noband (p=40, n=0, P=281, N=205)
+
+CR 51: IF roller_durometer <= 33.00 AND unit_number >= 3.50 AND blade_pressure <= 50.00 AND wax >= 1.35 AND humifity >= 61.00 THEN class = noband (p=62, n=6, P=281, N=205)
+
+CR 52: IF ESA_Voltage >= 3.00 AND press_speed >= 1,746.00 AND blade_pressure <= 26.50 THEN class = noband (p=20, n=0, P=281, N=205)
+
+CR 53: IF paper_mill_location = {canadian} AND unit_number >= 1.50 AND press_speed >= 1,575.00 AND ink_pct <= 66.70 AND viscosity >= 43.00 THEN class = noband (p=84, n=15, P=281, N=205)
+
+CR 54: IF press_type = {motter70} AND anode_space_ratio <= 98.48 THEN class = noband (p=11, n=0, P=281, N=205)
+
+CR 55: IF press_type = {motter70} AND humifity <= 79.50 AND viscosity <= 60.00 THEN class = noband (p=28, n=0, P=281, N=205)
+
+CR 56: IF caliper = {0.333} AND roller_durometer <= 40.00 AND anode_space_ratio >= 101.56 AND hardener >= 0.50 AND anode_space_ratio <= 114.30 THEN class = noband (p=23, n=0, P=281, N=205)
+
+CR 57: IF grain_screened = {no} AND ink_pct <= 58.05 AND anode_space_ratio <= 103.13 AND ink_temperature <= 15.85 THEN class = noband (p=27, n=0, P=281, N=205)
+
+CR 58: IF grain_screened = {no} AND solvent_pct >= 34.95 AND ink_temperature <= 16.45 AND anode_space_ratio <= 109.69 AND ink_temperature >= 13.05 THEN class = noband (p=136, n=24, P=281, N=205)
+
+CR 59: IF humifity <= 70.00 AND hardener <= 0.90 AND ESA_Voltage <= 0.00 AND ink_temperature >= 12.75 THEN class = noband (p=24, n=0, P=281, N=205)
+
+CR 60: IF varnish_pct >= 1.05 AND proof_cut >= 56.25 AND anode_space_ratio >= 103.26 AND cylinder_size = {catalog} THEN class = noband (p=17, n=0, P=281, N=205)
+
+CR 61: IF varnish_pct >= 1.05 AND press_type = {albert70} AND viscosity <= 57.00 AND solvent_pct <= 40.65 THEN class = noband (p=21, n=0, P=281, N=205)
+
+CR 62: IF varnish_pct >= 1.05 AND proof_cut <= 47.25 AND ESA_Voltage <= 0.00 AND ink_temperature <= 16.30 AND viscosity <= 57.50 THEN class = noband (p=44, n=3, P=281, N=205)
+
+CR 63: IF varnish_pct >= 1.05 AND viscosity <= 45.00 AND anode_space_ratio >= 100.84 AND grain_screened = {yes} AND wax >= 1.55 THEN class = noband (p=21, n=0, P=281, N=205)
+
+CR 64: IF roller_durometer <= 35.00 AND type_on_cylinder = {yes} AND ink_temperature >= 14.75 AND viscosity <= 62.50 AND chrome_content = {100} THEN class = noband (p=122, n=27, P=281, N=205)

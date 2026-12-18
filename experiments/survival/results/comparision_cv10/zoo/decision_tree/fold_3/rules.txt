@@ -1,0 +1,14 @@
+
+CR 0: milk != false => class: mammal, samples: 37, class_counts: {'amphibian': 0, 'bird': 0, 'fish': 0, 'insect': 0, 'invertebrate': 0, 'mammal': 1, 'reptile': 0}
+
+CR 1: milk = false and feathers != true and fins != false => class: fish, samples: 11, class_counts: {'amphibian': 0, 'bird': 0, 'fish': 1, 'insect': 0, 'invertebrate': 0, 'mammal': 0, 'reptile': 0}
+
+CR 2: milk = false and feathers != true and fins = false and backbone != true and airborne != false => class: insect, samples: 6, class_counts: {'amphibian': 0, 'bird': 0, 'fish': 0, 'insect': 1, 'invertebrate': 0, 'mammal': 0, 'reptile': 0}
+
+CR 3: milk = false and feathers != true and fins = false and backbone != true and airborne = false => class: invertebrate, samples: 11, class_counts: {'amphibian': 0, 'bird': 0, 'fish': 0, 'insect': 0, 'invertebrate': 0, 'mammal': 0, 'reptile': 0}
+
+CR 4: milk = false and feathers != true and fins = false and backbone = true and tail != true => class: amphibian, samples: 3, class_counts: {'amphibian': 1, 'bird': 0, 'fish': 0, 'insect': 0, 'invertebrate': 0, 'mammal': 0, 'reptile': 0}
+
+CR 5: milk = false and feathers != true and fins = false and backbone = true and tail = true => class: reptile, samples: 5, class_counts: {'amphibian': 0, 'bird': 0, 'fish': 0, 'insect': 0, 'invertebrate': 0, 'mammal': 0, 'reptile': 1}
+
+CR 6: milk = false and feathers = true => class: bird, samples: 18, class_counts: {'amphibian': 0, 'bird': 1, 'fish': 0, 'insect': 0, 'invertebrate': 0, 'mammal': 0, 'reptile': 0}

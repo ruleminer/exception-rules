@@ -1,0 +1,28 @@
+
+CR 0: BILIRUBIN <= 1.65 and PROTIME <= 44 and HISTOLOGY != no and ALK_PHOSPHATE <= 147.5 and SGOT <= 61.5 => class: DIE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 1: BILIRUBIN <= 1.65 and PROTIME <= 44 and HISTOLOGY != no and ALK_PHOSPHATE <= 147.5 and SGOT > 61.5 => class: DIE, samples: 4, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 2: BILIRUBIN <= 1.65 and PROTIME <= 44 and HISTOLOGY != no and ALK_PHOSPHATE > 147.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 3: BILIRUBIN <= 1.65 and PROTIME <= 44 and HISTOLOGY = no => class: LIVE, samples: 4, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 4: BILIRUBIN <= 1.65 and PROTIME > 44 and STEROID != yes and AGE <= 60.5 and ALK_PHOSPHATE <= 109 => class: LIVE, samples: 37, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 5: BILIRUBIN <= 1.65 and PROTIME > 44 and STEROID != yes and AGE <= 60.5 and ALK_PHOSPHATE > 109 => class: LIVE, samples: 7, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 6: BILIRUBIN <= 1.65 and PROTIME > 44 and STEROID != yes and AGE > 60.5 => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 7: BILIRUBIN <= 1.65 and PROTIME > 44 and STEROID = yes => class: LIVE, samples: 48, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 8: BILIRUBIN > 1.65 and AGE <= 38.5 and BILIRUBIN <= 2.45 => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 9: BILIRUBIN > 1.65 and AGE <= 38.5 and BILIRUBIN > 2.45 => class: DIE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 10: BILIRUBIN > 1.65 and AGE > 38.5 and ALBUMIN <= 3.45 => class: DIE, samples: 10, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 11: BILIRUBIN > 1.65 and AGE > 38.5 and ALBUMIN > 3.45 and SGOT <= 211 and BILIRUBIN <= 2.95 => class: DIE, samples: 3, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 12: BILIRUBIN > 1.65 and AGE > 38.5 and ALBUMIN > 3.45 and SGOT <= 211 and BILIRUBIN > 2.95 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 13: BILIRUBIN > 1.65 and AGE > 38.5 and ALBUMIN > 3.45 and SGOT > 211 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 1}

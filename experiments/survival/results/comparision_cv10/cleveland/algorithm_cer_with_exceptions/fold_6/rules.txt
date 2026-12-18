@@ -1,0 +1,64 @@
+
+CR 0: IF thalach >= 177.50 THEN class = 0 (p=26, n=3, P=148, N=125)
+
+CR 1: IF thal = {3} AND ca <= 0.00 THEN class = 0 (p=89, n=13, P=148, N=125)
+
+CR 2: IF thal = {3} AND age <= 54.00 THEN class = 0 (p=71, n=8, P=148, N=125)
+
+CR 3: IF thal = {3} AND thalach >= 155.50 THEN class = 0 (p=78, n=11, P=148, N=125)
+
+CR 4: IF thal = {3} AND thalach >= 128.00 THEN class = 0 (p=105, n=22, P=148, N=125)
+
+CR 5: IF thalach >= 162.00 AND ca <= 0.00 THEN class = 0 (p=64, n=6, P=148, N=125)
+
+CR 6: IF trestbps <= 108.00 THEN class = 0 (p=14, n=2, P=148, N=125)
+
+CR 7: IF ca <= 0.00 AND exang = {0} THEN class = 0 (p=100, n=19, P=148, N=125)
+
+CR 8: IF oldpeak <= 0.40 AND trestbps <= 152.00 AND chol <= 280.00 THEN class = 0 (p=74, n=18, P=148, N=125)
+
+CR 9: IF thalach <= 108.00 AND chol >= 227.50 AND oldpeak <= 1.95 AND oldpeak >= 0.60 THEN class = 2 (p=5, n=2, P=32, N=241)
+
+CR 10: IF thal = {6} AND trestbps >= 119.00 AND thalach <= 146.00 AND thalach >= 116.00 AND age >= 41.50 THEN class = 2 (p=5, n=2, P=32, N=241)
+
+CR 11: IF oldpeak >= 2.80 AND thalach <= 144.50 AND thalach >= 134.50 AND oldpeak <= 4.20 THEN class = 2 (p=6, n=1, P=32, N=241)
+
+CR 12: IF ca >= 0.50 AND age >= 59.00 AND age <= 61.00 AND thalach >= 144.50 AND sex = {1} THEN class = 2 (p=5, n=1, P=32, N=241)
+
+CR 13: IF ca >= 0.50 AND age >= 59.00 AND sex = {1} AND chol <= 261.50 AND chol >= 171.50 THEN class = 2 (p=14, n=12, P=32, N=241)
+
+CR 14: IF ca >= 0.50 AND thalach <= 156.50 AND chol >= 185.50 AND trestbps <= 144.50 AND ca <= 2.00 THEN class = 2 (p=17, n=31, P=32, N=241)
+
+CR 15: IF thalach <= 110.00 AND oldpeak >= 1.70 AND thalach >= 97.50 AND sex = {1} THEN class = 1 (p=5, n=0, P=50, N=223)
+
+CR 16: IF exang = {1} AND chol >= 240.50 AND chol <= 255.50 AND chol >= 246.50 THEN class = 1 (p=5, n=0, P=50, N=223)
+
+CR 17: IF exang = {1} AND chol >= 240.50 AND chol <= 282.00 AND cp = {4} AND thalach >= 111.50 THEN class = 1 (p=11, n=5, P=50, N=223)
+
+CR 18: IF exang = {1} AND cp = {4} AND chol <= 282.00 AND trestbps >= 120.00 AND chol >= 180.50 THEN class = 1 (p=19, n=19, P=50, N=223)
+
+CR 19: IF thal = {7} AND age <= 48.00 AND oldpeak <= 1.70 AND fbs = {0} AND chol <= 269.00 THEN class = 1 (p=6, n=4, P=50, N=223)
+
+CR 20: IF thal = {7} AND ca <= 1.00 AND trestbps >= 122.00 AND thalach >= 137.00 AND chol >= 201.00 THEN class = 1 (p=13, n=11, P=50, N=223)
+
+CR 21: IF cp = {4} AND restecg = {2} AND thalach >= 154.50 AND thalach <= 179.50 AND slope = {1} THEN class = 1 (p=7, n=4, P=50, N=223)
+
+CR 22: IF age >= 57.00 AND age <= 61.00 AND restecg = {2} AND ca <= 1.00 AND trestbps >= 116.00 THEN class = 1 (p=12, n=7, P=50, N=223)
+
+CR 23: IF thalach <= 158.00 AND sex = {1} AND cp = {3} AND fbs = {0} AND trestbps >= 106.50 THEN class = 1 (p=8, n=8, P=50, N=223)
+
+CR 24: IF oldpeak >= 3.15 AND ca >= 1.50 AND age <= 62.50 AND trestbps >= 118.00 THEN class = 3 (p=6, n=0, P=31, N=242)
+
+CR 25: IF ca >= 2.00 AND age <= 56.00 AND thal = {7} AND chol <= 310.00 AND trestbps >= 114.00 THEN class = 3 (p=7, n=0, P=31, N=242)
+
+CR 26: IF ca >= 2.00 AND thal = {7} AND thalach >= 129.50 AND age <= 67.50 AND trestbps >= 118.50 THEN class = 3 (p=12, n=8, P=31, N=242)
+
+CR 27: IF oldpeak >= 1.95 AND thalach <= 130.50 AND exang = {1} AND age <= 65.50 AND trestbps <= 160.00 THEN class = 3 (p=9, n=3, P=31, N=242)
+
+CR 28: IF thal = {7} AND thalach <= 140.00 AND age <= 58.00 AND oldpeak >= 0.50 AND fbs = {0} THEN class = 3 (p=13, n=8, P=31, N=242)
+
+CR 29: IF thalach <= 168.00 AND restecg = {2} AND age <= 68.00 AND chol <= 335.50 AND trestbps >= 109.00 THEN class = 3 (p=18, n=70, P=31, N=242)
+
+CR 30: IF ca >= 2.50 AND cp = {4} AND age >= 54.50 AND thalach >= 111.50 AND chol >= 220.50 THEN class = 4 (p=5, n=1, P=12, N=261)
+
+CR 31: IF oldpeak >= 2.35 AND chol <= 244.00 AND slope = {2} AND age <= 61.00 AND trestbps >= 111.00 THEN class = 4 (p=5, n=4, P=12, N=261)

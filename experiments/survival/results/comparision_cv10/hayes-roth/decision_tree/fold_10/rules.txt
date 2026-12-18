@@ -1,0 +1,14 @@
+
+CR 0: education_level <= 3.5 and marital_status <= 3.5 and age <= 3.5 and education_level <= 1.5 and age <= 1.5 => class: 1, samples: 10, class_counts: {'1': 1, '2': 0, '3': 0}
+
+CR 1: education_level <= 3.5 and marital_status <= 3.5 and age <= 3.5 and education_level <= 1.5 and age > 1.5 => class: 1, samples: 27, class_counts: {'1': 0, '2': 0, '3': 0}
+
+CR 2: education_level <= 3.5 and marital_status <= 3.5 and age <= 3.5 and education_level > 1.5 and age <= 1.5 => class: 1, samples: 31, class_counts: {'1': 0, '2': 0, '3': 0}
+
+CR 3: education_level <= 3.5 and marital_status <= 3.5 and age <= 3.5 and education_level > 1.5 and age > 1.5 => class: 2, samples: 24, class_counts: {'1': 0, '2': 0, '3': 0}
+
+CR 4: education_level <= 3.5 and marital_status <= 3.5 and age > 3.5 => class: 3, samples: 7, class_counts: {'1': 0, '2': 0, '3': 1}
+
+CR 5: education_level <= 3.5 and marital_status > 3.5 => class: 3, samples: 9, class_counts: {'1': 0, '2': 0, '3': 1}
+
+CR 6: education_level > 3.5 => class: 3, samples: 11, class_counts: {'1': 0, '2': 0, '3': 1}

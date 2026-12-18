@@ -1,0 +1,12 @@
+
+CR 0: IF contribution-to-dental-plan = {full} THEN class = good (p=12, n=0, P=33, N=18)
+
+CR 1: IF wage-increase-first-year >= 4.50 AND statutory-holidays >= 10.50 THEN class = good (p=14, n=0, P=33, N=18)
+
+CR 2: IF wage-increase-second-year >= 4.00 THEN class = good (p=26, n=3, P=33, N=18)
+
+CR 3: IF working-hours <= 38.00 THEN class = good (p=19, n=6, P=33, N=18)
+
+CR 4: IF pension = {none} THEN class = bad (p=10, n=0, P=18, N=33)
+
+CR 5: IF wage-increase-first-year <= 2.90 AND working-hours >= 35.00 THEN class = bad (p=13, n=1, P=18, N=33)

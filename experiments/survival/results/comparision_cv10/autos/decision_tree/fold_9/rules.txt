@@ -1,0 +1,42 @@
+
+CR 0: num-of-doors != two and wheel-base <= 95.1 and width <= 63.7 => class: 0, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 1, '1': 0, '2': 0, '3': 0}
+
+CR 1: num-of-doors != two and wheel-base <= 95.1 and width > 63.7 => class: 1, samples: 12, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 1, '2': 0, '3': 0}
+
+CR 2: num-of-doors != two and wheel-base > 95.1 and wheel-base <= 101.8 and height <= 55.6 and height <= 52.05 => class: 1, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 3: num-of-doors != two and wheel-base > 95.1 and wheel-base <= 101.8 and height <= 55.6 and height > 52.05 => class: 0, samples: 33, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 4: num-of-doors != two and wheel-base > 95.1 and wheel-base <= 101.8 and height > 55.6 and body-style != wagon => class: 2, samples: 8, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 1, '3': 0}
+
+CR 5: num-of-doors != two and wheel-base > 95.1 and wheel-base <= 101.8 and height > 55.6 and body-style = wagon => class: 0, samples: 5, class_counts: {'-1': 0, '-2': 0, '0': 1, '1': 0, '2': 0, '3': 0}
+
+CR 6: num-of-doors != two and wheel-base > 95.1 and wheel-base > 101.8 and normalized-losses <= 111.5 and normalized-losses <= 99 => class: -1, samples: 16, class_counts: {'-1': 1, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 7: num-of-doors != two and wheel-base > 95.1 and wheel-base > 101.8 and normalized-losses <= 111.5 and normalized-losses > 99 => class: -2, samples: 4, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 8: num-of-doors != two and wheel-base > 95.1 and wheel-base > 101.8 and normalized-losses > 111.5 and bore <= 3.37 => class: 1, samples: 5, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 9: num-of-doors != two and wheel-base > 95.1 and wheel-base > 101.8 and normalized-losses > 111.5 and bore > 3.37 => class: 0, samples: 16, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 10: num-of-doors = two and highway-mpg <= 29.5 and wheel-base <= 99.15 and price <= 10770 => class: 1, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 11: num-of-doors = two and highway-mpg <= 29.5 and wheel-base <= 99.15 and price > 10770 and bore <= 3.25 => class: 3, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 12: num-of-doors = two and highway-mpg <= 29.5 and wheel-base <= 99.15 and price > 10770 and bore > 3.25 => class: 3, samples: 19, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 1}
+
+CR 13: num-of-doors = two and highway-mpg <= 29.5 and wheel-base > 99.15 and width <= 67.8 => class: 2, samples: 5, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 14: num-of-doors = two and highway-mpg <= 29.5 and wheel-base > 99.15 and width > 67.8 and stroke <= 3.37 => class: 1, samples: 4, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 15: num-of-doors = two and highway-mpg <= 29.5 and wheel-base > 99.15 and width > 67.8 and stroke > 3.37 => class: 0, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 1, '1': 0, '2': 0, '3': 0}
+
+CR 16: num-of-doors = two and highway-mpg > 29.5 and bore <= 3.425 and width <= 64.3 and horsepower <= 60 => class: 2, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 17: num-of-doors = two and highway-mpg > 29.5 and bore <= 3.425 and width <= 64.3 and horsepower > 60 => class: 1, samples: 21, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 18: num-of-doors = two and highway-mpg > 29.5 and bore <= 3.425 and width > 64.3 and highway-mpg <= 33.5 => class: 0, samples: 5, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 19: num-of-doors = two and highway-mpg > 29.5 and bore <= 3.425 and width > 64.3 and highway-mpg > 33.5 => class: 2, samples: 5, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 1, '3': 0}
+
+CR 20: num-of-doors = two and highway-mpg > 29.5 and bore > 3.425 => class: 2, samples: 9, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 1, '3': 0}

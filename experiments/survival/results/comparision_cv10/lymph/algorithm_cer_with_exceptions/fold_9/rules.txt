@@ -1,0 +1,22 @@
+
+CR 0: IF changes_in_node = {lac_central} THEN class = malign_lymph (p=22, n=1, P=55, N=79)
+
+CR 1: IF lym_nodes_enlar >= 3.50 THEN class = malign_lymph (p=16, n=3, P=55, N=79)
+
+CR 2: IF no_of_nodes_in >= 4.00 AND lym_nodes_enlar >= 2.50 THEN class = malign_lymph (p=24, n=3, P=55, N=79)
+
+CR 3: IF block_of_affere = {no} AND special_forms = {vesicles} THEN class = malign_lymph (p=29, n=3, P=55, N=79)
+
+CR 4: IF block_of_affere = {no} AND lym_nodes_enlar >= 2.00 AND exclusion_of_no = {yes} THEN class = malign_lymph (p=32, n=7, P=55, N=79)
+
+CR 5: IF lym_nodes_dimin >= 2.50 THEN class = fibrosis (p=3, n=0, P=4, N=130)
+
+CR 6: IF lym_nodes_dimin >= 1.50 AND by_pass = {yes} THEN class = fibrosis (p=4, n=0, P=4, N=130)
+
+CR 7: IF changes_in_node = {lac_margin} THEN class = metastases (p=57, n=11, P=73, N=61)
+
+CR 8: IF special_forms = {chalices} THEN class = metastases (p=33, n=6, P=73, N=61)
+
+CR 9: IF no_of_nodes_in <= 1.00 THEN class = metastases (p=40, n=9, P=73, N=61)
+
+CR 10: IF lymphatics = {normal} THEN class = normal (p=2, n=0, P=2, N=132)

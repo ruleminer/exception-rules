@@ -1,0 +1,10 @@
+
+CR 0: pension != none and wage-increase-first-year <= 2.65 and education-allowance != no => class: good, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 1: pension != none and wage-increase-first-year <= 2.65 and education-allowance = no => class: bad, samples: 5, class_counts: {'bad': 1, 'good': 0}
+
+CR 2: pension != none and wage-increase-first-year > 2.65 and shift-differential <= 2.5 => class: bad, samples: 4, class_counts: {'bad': 0, 'good': 0}
+
+CR 3: pension != none and wage-increase-first-year > 2.65 and shift-differential > 2.5 => class: good, samples: 29, class_counts: {'bad': 0, 'good': 1}
+
+CR 4: pension = none => class: bad, samples: 10, class_counts: {'bad': 1, 'good': 0}

@@ -1,0 +1,48 @@
+
+CR 0: IF attribute_11 <= 0.11 THEN class = Rock (p=33, n=4, P=88, N=100)
+
+CR 1: IF attribute_30 <= 0.16 THEN class = Rock (p=5, n=0, P=88, N=100)
+
+CR 2: IF attribute_11 <= 0.16 THEN class = Rock (p=50, n=12, P=88, N=100)
+
+CR 3: IF attribute_12 <= 0.13 THEN class = Rock (p=38, n=8, P=88, N=100)
+
+CR 4: IF attribute_9 <= 0.12 AND attribute_4 <= 0.06 THEN class = Rock (p=46, n=4, P=88, N=100)
+
+CR 5: IF attribute_12 <= 0.23 AND attribute_21 <= 0.71 THEN class = Rock (p=51, n=5, P=88, N=100)
+
+CR 6: IF attribute_47 <= 0.06 AND attribute_29 >= 0.44 THEN class = Rock (p=30, n=1, P=88, N=100)
+
+CR 7: IF attribute_52 <= 0.01 AND attribute_23 <= 0.84 THEN class = Rock (p=31, n=1, P=88, N=100)
+
+CR 8: IF attribute_51 <= 0.02 AND attribute_23 <= 0.79 AND attribute_28 <= 0.92 THEN class = Rock (p=45, n=7, P=88, N=100)
+
+CR 9: IF attribute_58 >= 0.02 THEN class = Mine (p=9, n=0, P=100, N=88)
+
+CR 10: IF attribute_22 >= 0.99 THEN class = Mine (p=8, n=0, P=100, N=88)
+
+CR 11: IF attribute_55 >= 0.02 THEN class = Mine (p=8, n=0, P=100, N=88)
+
+CR 12: IF attribute_44 >= 0.43 THEN class = Mine (p=20, n=1, P=100, N=88)
+
+CR 13: IF attribute_54 >= 0.02 THEN class = Mine (p=18, n=1, P=100, N=88)
+
+CR 14: IF attribute_45 >= 0.32 THEN class = Mine (p=29, n=3, P=100, N=88)
+
+CR 15: IF attribute_28 >= 0.99 THEN class = Mine (p=14, n=1, P=100, N=88)
+RR 15: IF attribute_1 >= 0.07 THEN class = Mine (p=12, n=1, P=100, N=88)
+ER 15: IF attribute_28 >= 0.99 AND attribute_1 >= 0.07 THEN class = Rock (p=1, n=0, P=88, N=100)
+
+CR 16: IF attribute_1 >= 0.05 THEN class = Mine (p=20, n=2, P=100, N=88)
+
+CR 17: IF attribute_28 >= 0.96 THEN class = Mine (p=21, n=3, P=100, N=88)
+RR 17: IF attribute_1 >= 0.07 THEN class = Mine (p=12, n=1, P=100, N=88)
+ER 17: IF attribute_28 >= 0.96 AND attribute_1 >= 0.07 THEN class = Rock (p=1, n=0, P=88, N=100)
+
+CR 18: IF attribute_11 >= 0.33 THEN class = Mine (p=30, n=6, P=100, N=88)
+
+CR 19: IF attribute_11 >= 0.22 AND attribute_27 >= 0.82 THEN class = Mine (p=44, n=1, P=100, N=88)
+
+CR 20: IF attribute_11 >= 0.20 AND attribute_16 <= 0.68 THEN class = Mine (p=71, n=13, P=100, N=88)
+
+CR 21: IF attribute_4 >= 0.06 AND attribute_43 >= 0.25 THEN class = Mine (p=26, n=1, P=100, N=88)

@@ -1,0 +1,38 @@
+
+CR 0: IF T3 >= 1.15 THEN class = negative (p=2394, n=20, P=3187, N=208)
+
+CR 1: IF T3 >= 1.10 THEN class = negative (p=2408, n=47, P=3187, N=208)
+
+CR 2: IF referral_source = {other} THEN class = negative (p=1950, n=32, P=3187, N=208)
+
+CR 3: IF T3_measured = {f} THEN class = negative (p=695, n=3, P=3187, N=208)
+
+CR 4: IF T4U >= 0.97 THEN class = negative (p=1581, n=32, P=3187, N=208)
+
+CR 5: IF TT4 <= 18.50 THEN class = negative (p=28, n=0, P=3187, N=208)
+
+CR 6: IF age <= 60.00 THEN class = negative (p=2054, n=75, P=3187, N=208)
+
+CR 7: IF T4U >= 0.84 THEN class = negative (p=2450, n=102, P=3187, N=208)
+
+CR 8: IF age <= 71.00 THEN class = negative (p=2700, n=121, P=3187, N=208)
+
+CR 9: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 148.50 AND referral_source = {SVI} AND FTI >= 61.00 THEN class = sick (p=134, n=0, P=208, N=3187)
+
+CR 10: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 148.50 AND FTI >= 61.50 AND age >= 43.00 THEN class = sick (p=152, n=8, P=208, N=3187)
+
+CR 11: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 155.50 AND FTI >= 61.50 AND TT4 <= 144.00 THEN class = sick (p=167, n=17, P=208, N=3187)
+
+CR 12: IF T3 <= 1.10 AND TT4 >= 53.50 AND referral_source = {SVI} AND TT4 <= 127.00 AND TSH >= 0.03 THEN class = sick (p=136, n=3, P=208, N=3187)
+
+CR 13: IF T3 <= 1.10 AND TT4 >= 50.50 AND TT4 <= 148.00 AND TSH <= 30.50 AND age >= 17.50 THEN class = sick (p=174, n=30, P=208, N=3187)
+
+CR 14: IF T3 <= 1.10 AND TSH <= 19.00 AND FTI <= 148.50 AND age >= 43.00 AND T4U <= 1.26 THEN class = sick (p=154, n=15, P=208, N=3187)
+
+CR 15: IF T3 <= 1.50 AND TSH <= 14.60 AND on_thyroxine = {f} AND age >= 18.00 AND thyroid_surgery = {f} THEN class = sick (p=173, n=327, P=208, N=3187)
+
+CR 16: IF T3 <= 1.80 AND T4U <= 0.99 AND on_thyroxine = {f} AND TSH <= 14.60 AND age >= 22.00 THEN class = sick (p=153, n=486, P=208, N=3187)
+
+CR 17: IF referral_source = {SVI} AND T4U <= 1.02 AND age >= 44.00 AND TSH <= 18.00 AND age <= 87.00 THEN class = sick (p=126, n=393, P=208, N=3187)
+
+CR 18: IF T3 <= 2.10 AND T4U <= 1.13 AND on_thyroxine = {f} AND TSH <= 27.50 AND psych = {f} THEN class = sick (p=174, n=985, P=208, N=3187)

@@ -1,0 +1,38 @@
+
+CR 0: IF cp = {2} AND oldpeak <= 0.00 THEN class = 0 (p=77, n=1, P=169, N=95)
+
+CR 1: IF cp = {2} AND exang = {0} AND oldpeak <= 2.50 THEN class = 0 (p=83, n=2, P=169, N=95)
+
+CR 2: IF slope = {1} THEN class = 0 (p=12, n=0, P=169, N=95)
+
+CR 3: IF thal = {3} THEN class = 0 (p=7, n=0, P=169, N=95)
+
+CR 4: IF oldpeak <= 0.90 AND exang = {0} AND sex = {0} AND fbs = {0} THEN class = 0 (p=44, n=0, P=169, N=95)
+
+CR 5: IF oldpeak <= 0.90 AND exang = {0} AND age <= 57.50 AND trestbps >= 119.00 THEN class = 0 (p=107, n=9, P=169, N=95)
+
+CR 6: IF oldpeak <= 0.90 AND exang = {0} AND age <= 57.50 THEN class = 0 (p=128, n=16, P=169, N=95)
+
+CR 7: IF oldpeak <= 0.90 AND exang = {0} AND trestbps >= 119.00 AND age <= 62.50 AND thalach >= 95.00 THEN class = 0 (p=115, n=11, P=169, N=95)
+
+CR 8: IF oldpeak <= 0.90 AND thalach >= 97.00 AND trestbps >= 119.00 AND age <= 62.50 AND chol <= 451.50 THEN class = 0 (p=111, n=14, P=169, N=95)
+
+CR 9: IF sex = {0} AND trestbps <= 133.50 AND age >= 33.50 AND fbs = {0} THEN class = 0 (p=42, n=3, P=169, N=95)
+
+CR 10: IF slope = {2} AND sex = {1} AND trestbps >= 124.50 AND oldpeak >= 0.75 AND age <= 58.50 THEN class = 1 (p=39, n=0, P=95, N=169)
+
+CR 11: IF slope = {2} AND sex = {1} AND cp = {4} AND oldpeak >= 1.00 THEN class = 1 (p=48, n=3, P=95, N=169)
+
+CR 12: IF slope = {2} AND trestbps >= 132.50 AND oldpeak >= 0.90 THEN class = 1 (p=36, n=0, P=95, N=169)
+
+CR 13: IF slope = {2} AND oldpeak >= 1.00 AND thalach <= 179.50 AND chol >= 200.50 THEN class = 1 (p=55, n=8, P=95, N=169)
+
+CR 14: IF exang = {1} AND thalach <= 159.00 AND sex = {1} AND cp = {4} THEN class = 1 (p=50, n=6, P=95, N=169)
+
+CR 15: IF cp = {4} AND thalach <= 131.00 AND sex = {1} THEN class = 1 (p=46, n=7, P=95, N=169)
+
+CR 16: IF cp = {4} AND sex = {1} AND thalach <= 167.00 THEN class = 1 (p=66, n=22, P=95, N=169)
+
+CR 17: IF thalach <= 140.00 AND trestbps >= 124.50 AND chol >= 210.00 AND age >= 47.50 AND chol <= 307.00 THEN class = 1 (p=31, n=11, P=95, N=169)
+
+CR 18: IF sex = {1} AND chol >= 221.00 AND thalach <= 175.00 AND age >= 30.00 AND trestbps <= 180.00 THEN class = 1 (p=60, n=56, P=95, N=169)

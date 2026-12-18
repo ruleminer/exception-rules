@@ -1,0 +1,44 @@
+
+CR 0: IF TSH <= 6.05 THEN class = negative (p=2733, n=2, P=3133, N=262)
+
+CR 1: IF TSH <= 6.50 THEN class = negative (p=2739, n=21, P=3133, N=262)
+
+CR 2: IF TSH <= 7.00 THEN class = negative (p=2745, n=37, P=3133, N=262)
+
+CR 3: IF TSH <= 7.30 THEN class = negative (p=2750, n=45, P=3133, N=262)
+
+CR 4: IF TSH <= 7.80 THEN class = negative (p=2756, n=52, P=3133, N=262)
+
+CR 5: IF TSH <= 8.30 THEN class = negative (p=2761, n=67, P=3133, N=262)
+
+CR 6: IF TSH <= 9.60 THEN class = negative (p=2766, n=88, P=3133, N=262)
+
+CR 7: IF TSH_measured = {f} THEN class = negative (p=328, n=0, P=3133, N=262)
+
+CR 8: IF FTI >= 115.00 THEN class = negative (p=1107, n=18, P=3133, N=262)
+
+CR 9: IF FTI >= 104.00 THEN class = negative (p=1664, n=42, P=3133, N=262)
+
+CR 10: IF TT4 >= 90.00 THEN class = negative (p=2224, n=77, P=3133, N=262)
+
+CR 11: IF FTI >= 85.00 THEN class = negative (p=2499, n=98, P=3133, N=262)
+
+CR 12: IF on_thyroxine = {t} THEN class = negative (p=412, n=7, P=3133, N=262)
+
+CR 13: IF thyroid_surgery = {t} THEN class = negative (p=47, n=2, P=3133, N=262)
+
+CR 14: IF TSH >= 6.05 AND FTI >= 64.50 AND on_thyroxine = {f} AND TT4 <= 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=157, n=2, P=174, N=3221)
+
+CR 15: IF TSH >= 6.05 AND TT4 >= 63.50 AND on_thyroxine = {f} AND TT4 <= 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=164, n=8, P=174, N=3221)
+
+CR 16: IF FTI <= 53.50 THEN class = primary_hypothyroid (p=62, n=15, P=86, N=3309)
+
+CR 17: IF FTI <= 59.00 AND TSH >= 5.85 THEN class = primary_hypothyroid (p=72, n=4, P=86, N=3309)
+
+CR 18: IF TSH >= 41.50 THEN class = primary_hypothyroid (p=53, n=11, P=86, N=3309)
+
+CR 19: IF FTI <= 64.00 AND TSH >= 5.85 THEN class = primary_hypothyroid (p=80, n=5, P=86, N=3309)
+
+CR 20: IF TT4 <= 48.00 AND TSH <= 0.01 AND query_hypothyroid = {t} THEN class = secondary_hypothyroid (p=1, n=0, P=2, N=3393)
+
+CR 21: IF TT4 <= 48.00 AND TT4 >= 47.50 AND sex = {F} AND referral_source = {other} THEN class = secondary_hypothyroid (p=1, n=0, P=2, N=3393)
