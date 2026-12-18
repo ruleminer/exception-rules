@@ -1,0 +1,42 @@
+
+CR 0: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad != right-upper and deg-malig <= 2.5
+
+CR 1: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad != right-upper and deg-malig > 2.5
+
+CR 2: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad = right-upper and breast != right
+
+CR 3: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad = right-upper and breast = right
+
+CR 4: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age <= 42
+
+CR 5: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age > 42 and age <= 44.5
+
+CR 6: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age > 42 and age > 44.5
+
+CR 7: inv-nodes <= 0.5 and breast-quad = central and age <= 57 and deg-malig <= 1.5
+
+CR 8: inv-nodes <= 0.5 and breast-quad = central and age <= 57 and deg-malig > 1.5
+
+CR 9: inv-nodes <= 0.5 and breast-quad = central and age > 57
+
+CR 10: inv-nodes > 0.5 and breast-quad != right-upper and deg-malig <= 1.5 and age <= 44.5
+
+CR 11: inv-nodes > 0.5 and breast-quad != right-upper and deg-malig <= 1.5 and age > 44.5 and breast-quad != left-upper
+
+CR 12: inv-nodes > 0.5 and breast-quad != right-upper and deg-malig <= 1.5 and age > 44.5 and breast-quad = left-upper
+
+CR 13: inv-nodes > 0.5 and breast-quad != right-upper and deg-malig > 1.5 and age <= 44.5 and recurrence != r
+
+CR 14: inv-nodes > 0.5 and breast-quad != right-upper and deg-malig > 1.5 and age <= 44.5 and recurrence = r
+
+CR 15: inv-nodes > 0.5 and breast-quad != right-upper and deg-malig > 1.5 and age > 44.5 and age <= 45.5
+
+CR 16: inv-nodes > 0.5 and breast-quad != right-upper and deg-malig > 1.5 and age > 44.5 and age > 45.5
+
+CR 17: inv-nodes > 0.5 and breast-quad = right-upper and inv-nodes <= 1.5
+
+CR 18: inv-nodes > 0.5 and breast-quad = right-upper and inv-nodes > 1.5 and recurrence != r
+
+CR 19: inv-nodes > 0.5 and breast-quad = right-upper and inv-nodes > 1.5 and recurrence = r and inv-nodes <= 3.5
+
+CR 20: inv-nodes > 0.5 and breast-quad = right-upper and inv-nodes > 1.5 and recurrence = r and inv-nodes > 3.5

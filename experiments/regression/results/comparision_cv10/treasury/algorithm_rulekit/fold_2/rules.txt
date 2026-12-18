@@ -1,0 +1,138 @@
+
+CR 0: IF 30Y-CMortgageRate < 3.98 AND federalFunds >= 316.60 AND currency < 3,158.25 THEN class = {3.18} [3.01, 3.35] (p=65, n=4, P=65, N=879)
+
+CR 1: IF 30Y-CMortgageRate < 4.11 AND 5Y-CMaturityRate < 5.16 THEN class = {3.20} [2.92, 3.47] (p=67, n=2, P=68, N=876)
+
+CR 2: IF moneyStock < 3.48 AND federalFunds < 388.30 THEN class = {3.21} [3.01, 3.40] (p=66, n=8, P=67, N=877)
+
+CR 3: IF 30Y-CMortgageRate < 4.48 AND 1Y-CMaturityRate < 95.14 AND demandDeposits >= 272.05 THEN class = {3.42} [2.85, 3.99] (p=87, n=6, P=91, N=853)
+
+CR 4: IF 30Y-CMortgageRate < 4.48 AND demandDeposits >= 269.50 AND 3M-Rate-AuctionAverage >= 6.54 THEN class = {3.44} [2.87, 4.01] (p=88, n=9, P=92, N=852)
+
+CR 5: IF 30Y-CMortgageRate < 4.50 AND currency >= 2,861.95 THEN class = {3.53} [2.88, 4.17] (p=94, n=10, P=99, N=845)
+
+CR 6: IF 3Y-CMaturityRate < 4.03 AND 3M-Rate-AuctionAverage < 8.92 THEN class = {3.42} [2.96, 3.88] (p=88, n=14, P=88, N=856)
+
+CR 7: IF 3M-Rate-SecondaryMarket < 4.22 AND demandDeposits >= 274.50 THEN class = {3.41} [2.92, 3.89] (p=88, n=9, P=88, N=856)
+
+CR 8: IF 3Y-CMaturityRate < 4.27 AND federalFunds >= 309.75 AND checkableDeposits < 1,145.40 AND 1Y-CMaturityRate < 95.33 THEN class = {3.45} [2.93, 3.98] (p=91, n=11, P=91, N=853)
+
+CR 9: IF 3Y-CMaturityRate < 4.36 AND 5Y-CMaturityRate < 6.11 AND currency >= 2,865.25 AND 3M-Rate-AuctionAverage < 8.84 THEN class = {3.53} [2.92, 4.14] (p=96, n=12, P=98, N=846)
+
+CR 10: IF 3Y-CMaturityRate < 4.36 AND 3M-Rate-AuctionAverage >= 8.22 AND 1Y-CMaturityRate < 87.93 AND 30Y-CMortgageRate < 5.48 THEN class = {4.06} [3.68, 4.44] (p=34, n=5, P=37, N=907)
+
+CR 11: IF 3M-Rate-SecondaryMarket < 4.42 AND 1Y-CMaturityRate < 95.14 AND currency >= 2,865.25 AND 5Y-CMaturityRate < 6.52 AND 1Y-CMaturityRate >= 80.25 THEN class = {3.65} [2.99, 4.30] (p=105, n=18, P=106, N=838)
+
+CR 12: IF moneyStock < 4.63 AND demandDeposits >= 273.00 AND demandDeposits < 461.75 AND bankCredit < 6.97 AND checkableDeposits < 1,152.50 THEN class = {3.45} [2.97, 3.93] (p=90, n=14, P=90, N=854)
+
+CR 13: IF moneyStock < 4.71 AND 5Y-CMaturityRate < 6.53 THEN class = {3.66} [3.01, 4.30] (p=106, n=21, P=106, N=838)
+
+CR 14: IF moneyStock < 4.72 AND checkableDeposits < 1,149.85 AND currency >= 2,861.95 THEN class = {3.66} [2.98, 4.34] (p=107, n=18, P=107, N=837)
+
+CR 15: IF moneyStock < 4.74 AND 1Y-CMaturityRate < 95.96 AND demandDeposits >= 268.00 AND 3M-Rate-SecondaryMarket >= 2.70 THEN class = {3.72} [3.03, 4.41] (p=110, n=23, P=110, N=834)
+
+CR 16: IF 3M-Rate-SecondaryMarket < 4.47 AND currency < 4,521.80 AND bankCredit >= 4.38 AND tradeCurrencies < 1,669.35 THEN class = {3.67} [2.89, 4.45] (p=112, n=15, P=112, N=832)
+
+CR 17: IF moneyStock >= 16.13 AND 3M-Rate-AuctionAverage >= 14.90 AND moneyStock < 19.41 AND tradeCurrencies < 364.25 THEN class = {17.44} [16.84, 18.04] (p=20, n=2, P=24, N=920)
+
+CR 18: IF moneyStock >= 16.13 AND 3M-Rate-AuctionAverage >= 14.90 AND 3Y-CMaturityRate < 16.68 AND moneyStock < 19.41 AND 1Y-CMaturityRate < 108.35 THEN class = {17.21} [16.53, 17.88] (p=19, n=3, P=23, N=921)
+
+CR 19: IF moneyStock >= 16.13 AND demandDeposits >= 107.45 AND 3Y-CMaturityRate < 16.16 AND 30Y-CMortgageRate < 17.11 THEN class = {17.51} [16.75, 18.27] (p=25, n=6, P=27, N=917)
+
+CR 20: IF 3M-Rate-SecondaryMarket < 4.58 AND currency < 4,509.20 AND 3M-Rate-AuctionAverage >= 6.71 THEN class = {3.71} [2.92, 4.51] (p=115, n=17, P=115, N=829)
+
+CR 21: IF 3M-Rate-SecondaryMarket < 4.59 AND checkableDeposits < 1,152.60 AND federalFunds < 388.30 THEN class = {3.97} [3.06, 4.87] (p=130, n=24, P=140, N=804)
+
+CR 22: IF federalFunds >= 388.95 AND 3Y-CMaturityRate < 5.23 AND checkableDeposits < 1,137.20 AND moneyStock < 5.88 THEN class = {5.43} [5.18, 5.68] (p=98, n=4, P=160, N=784)
+
+CR 23: IF federalFunds >= 388.95 AND 3Y-CMaturityRate < 5.26 AND 30Y-CMortgageRate >= 4.16 THEN class = {5.45} [5.22, 5.68] (p=99, n=8, P=156, N=788)
+
+CR 24: IF federalFunds >= 388.95 AND tradeCurrencies >= 1,119.05 THEN class = {5.44} [5.13, 5.75] (p=106, n=7, P=182, N=762)
+
+CR 25: IF federalFunds >= 388.45 AND checkableDeposits < 1,143.70 THEN class = {5.46} [5.15, 5.76] (p=110, n=9, P=181, N=763)
+
+CR 26: IF moneyStock >= 15.50 AND 3Y-CMaturityRate < 16.16 AND 30Y-CMortgageRate >= 12.54 AND moneyStock < 19.41 AND 1Y-CMaturityRate < 108.35 THEN class = {16.98} [16.13, 17.83] (p=22, n=6, P=23, N=921)
+
+CR 27: IF tradeCurrencies >= 1,226.55 AND currency < 4,737.90 AND moneyStock >= 5.42 AND 30Y-CMortgageRate >= 4.69 AND 1Y-CMaturityRate >= 87.35 THEN class = {5.58} [5.50, 5.65] (p=61, n=4, P=80, N=864)
+
+CR 28: IF tradeCurrencies >= 1,226.55 AND currency < 4,737.90 AND 3M-Rate-SecondaryMarket >= 2.98 AND 3M-Rate-SecondaryMarket < 5.29 THEN class = {5.29} [4.82, 5.75] (p=150, n=9, P=215, N=729)
+
+CR 29: IF tradeCurrencies >= 1,226.55 AND currency < 4,797.35 AND loansLeases < 801.15 THEN class = {5.31} [4.82, 5.81] (p=153, n=13, P=235, N=709)
+
+CR 30: IF 3Y-CMaturityRate >= 6.61 AND bankCredit < 12.54 AND currency >= 1,145.30 AND 3M-Rate-SecondaryMarket >= 5.42 THEN class = {8.90} [7.44, 10.36] (p=281, n=19, P=292, N=652)
+
+CR 31: IF 3Y-CMaturityRate >= 6.61 AND bankCredit < 12.54 AND tradeCurrencies >= 175.75 THEN class = {8.96} [7.43, 10.49] (p=284, n=21, P=296, N=648)
+
+CR 32: IF 3Y-CMaturityRate >= 6.61 AND bankCredit < 12.66 AND currency >= 1,147.35 AND checkableDeposits >= 381.80 THEN class = {8.95} [7.41, 10.49] (p=285, n=20, P=296, N=648)
+
+CR 33: IF 3Y-CMaturityRate >= 6.61 AND 5Y-CMaturityRate < 12.92 AND tradeCurrencies >= 348.15 AND bankCredit < 13.13 THEN class = {8.85} [7.40, 10.29] (p=261, n=18, P=290, N=654)
+
+CR 34: IF 3Y-CMaturityRate >= 6.61 AND 3M-Rate-AuctionAverage < 15.39 AND 5Y-CMaturityRate < 13.32 AND currency >= 1,136.95 AND bankCredit < 13.44 THEN class = {9.11} [7.37, 10.85] (p=289, n=28, P=307, N=637)
+
+CR 35: IF 3M-Rate-AuctionAverage < 15.39 AND 1Y-CMaturityRate >= 81.72 AND 3Y-CMaturityRate >= 6.63 AND currency >= 1,145.30 THEN class = {9.29} [7.26, 11.32] (p=299, n=26, P=329, N=615)
+
+CR 36: IF 3Y-CMaturityRate >= 6.61 AND 5Y-CMaturityRate < 13.57 AND 3M-Rate-AuctionAverage < 16.92 AND currency >= 1,145.30 THEN class = {9.32} [7.31, 11.32] (p=307, n=29, P=326, N=618)
+
+CR 37: IF 3Y-CMaturityRate >= 6.61 AND 5Y-CMaturityRate < 13.61 AND currency >= 1,149.30 AND 1Y-CMaturityRate >= 82.37 THEN class = {9.38} [7.35, 11.41] (p=303, n=29, P=325, N=619)
+
+CR 38: IF 3Y-CMaturityRate >= 6.61 AND 5Y-CMaturityRate < 13.95 AND demandDeposits >= 108.50 AND 3M-Rate-AuctionAverage < 17.20 THEN class = {9.37} [7.32, 11.42] (p=311, n=29, P=330, N=614)
+
+CR 39: IF 3Y-CMaturityRate >= 6.61 AND 30Y-CMortgageRate < 14.00 AND 3M-Rate-AuctionAverage < 16.88 AND currency >= 1,135.15 THEN class = {9.35} [7.44, 11.25] (p=304, n=39, P=314, N=630)
+
+CR 40: IF 30Y-CMortgageRate < 14.00 AND currency >= 1,149.85 AND 3Y-CMaturityRate >= 6.63 AND 3M-Rate-AuctionAverage < 17.50 THEN class = {9.39} [7.45, 11.33] (p=301, n=41, P=316, N=628)
+
+CR 41: IF 3Y-CMaturityRate >= 6.61 AND loansLeases >= 304.25 AND tradeCurrencies >= 344.35 AND federalFunds >= 228.05 THEN class = {9.14} [7.42, 10.86] (p=274, n=32, P=304, N=640)
+
+CR 42: IF 3Y-CMaturityRate >= 6.61 AND loansLeases >= 304.25 AND tradeCurrencies >= 341.90 AND currency >= 1,248.80 THEN class = {9.43} [7.44, 11.41] (p=291, n=39, P=321, N=623)
+
+CR 43: IF 3Y-CMaturityRate >= 6.61 AND currency >= 1,261.70 AND moneyStock < 18.23 AND federalFunds >= 228.65 AND 30Y-CMortgageRate < 17.00 THEN class = {9.39} [7.37, 11.41] (p=286, n=35, P=325, N=619)
+
+CR 44: IF 3Y-CMaturityRate >= 6.42 AND bankCredit < 12.58 AND currency >= 1,147.35 AND 5Y-CMaturityRate >= 7.31 AND tradeCurrencies >= 175.75 THEN class = {8.88} [7.38, 10.38] (p=290, n=20, P=296, N=648)
+
+CR 45: IF 3Y-CMaturityRate >= 6.36 AND bankCredit < 12.58 AND currency >= 1,147.35 AND 5Y-CMaturityRate >= 7.22 AND federalFunds >= 229.65 THEN class = {8.85} [7.32, 10.37] (p=290, n=21, P=300, N=644)
+
+CR 46: IF 3M-Rate-SecondaryMarket >= 6.31 AND bankCredit < 12.58 AND currency >= 1,147.35 THEN class = {8.84} [7.32, 10.37] (p=293, n=26, P=301, N=643)
+
+CR 47: IF moneyStock >= 5.00 AND 1Y-CMaturityRate >= 82.70 AND demandDeposits >= 372.20 THEN class = {5.50} [5.28, 5.71] (p=126, n=24, P=151, N=793)
+
+CR 48: IF 30Y-CMortgageRate >= 7.24 AND bankCredit < 12.58 AND currency >= 1,147.35 AND tradeCurrencies >= 175.75 THEN class = {8.85} [7.33, 10.36] (p=290, n=23, P=300, N=644)
+
+CR 49: IF federalFunds >= 387.95 AND 1Y-CMaturityRate < 82.06 THEN class = {5.76} [5.74, 5.77] (p=11, n=1, P=16, N=928)
+
+CR 50: IF moneyStock >= 7.03 AND bankCredit < 12.58 AND currency >= 1,145.30 AND checkableDeposits >= 381.80 THEN class = {8.81} [7.29, 10.32] (p=295, n=30, P=301, N=643)
+
+CR 51: IF 30Y-CMortgageRate >= 7.18 AND bankCredit < 12.54 AND savingsDeposits >= 873.70 AND currency < 3,329.10 AND federalFunds >= 228.40 THEN class = {8.82} [7.32, 10.32] (p=289, n=28, P=300, N=644)
+
+CR 52: IF currency >= 3,117.25 AND 3M-Rate-AuctionAverage < 8.23 AND 3M-Rate-SecondaryMarket < 5.47 AND currency < 4,737.90 AND loansLeases < 800.70 THEN class = {5.32} [4.81, 5.83] (p=193, n=15, P=244, N=700)
+
+CR 53: IF currency >= 3,117.25 AND 3M-Rate-AuctionAverage < 8.23 AND moneyStock < 6.03 AND currency < 4,737.90 AND loansLeases < 800.70 THEN class = {5.34} [4.82, 5.85] (p=193, n=20, P=244, N=700)
+
+CR 54: IF moneyStock >= 5.92 AND federalFunds >= 378.05 THEN class = {5.98} [5.92, 6.03] (p=19, n=1, P=30, N=914)
+
+CR 55: IF 3Y-CMaturityRate >= 5.22 AND currency >= 3,329.70 AND demandDeposits < 523.90 AND federalFunds < 398.80 THEN class = {5.90} [5.74, 6.05] (p=48, n=3, P=83, N=861)
+
+CR 56: IF currency >= 3,117.25 AND 3M-Rate-SecondaryMarket < 5.47 AND loansLeases < 800.35 AND 1Y-CMaturityRate >= 78.19 AND demandDeposits < 531.70 THEN class = {5.27} [4.73, 5.81] (p=215, n=32, P=246, N=698)
+
+CR 57: IF savingsDeposits >= 2,117.70 AND moneyStock >= 5.09 AND checkableDeposits < 1,149.25 THEN class = {5.64} [5.27, 6.02] (p=180, n=18, P=232, N=712)
+
+CR 58: IF 3Y-CMaturityRate >= 6.13 AND bankCredit < 12.58 AND 5Y-CMaturityRate >= 7.27 AND currency >= 1,147.35 THEN class = {8.80} [7.26, 10.33] (p=295, n=32, P=303, N=641)
+
+CR 59: IF moneyStock >= 6.90 AND bankCredit < 12.58 AND currency >= 1,147.35 AND 3Y-CMaturityRate >= 5.66 AND demandDeposits < 250.85 THEN class = {8.79} [7.26, 10.33] (p=296, n=32, P=304, N=640)
+
+CR 60: IF 3Y-CMaturityRate >= 6.06 AND bankCredit < 12.54 AND 30Y-CMortgageRate >= 6.53 AND 5Y-CMaturityRate >= 7.05 AND currency >= 1,136.95 THEN class = {8.78} [7.25, 10.32] (p=297, n=38, P=304, N=640)
+
+CR 61: IF 30Y-CMortgageRate >= 7.01 AND bankCredit < 12.00 AND federalFunds < 299.10 AND federalFunds >= 230.60 AND 5Y-CMaturityRate >= 7.33 THEN class = {8.67} [7.42, 9.92] (p=272, n=35, P=278, N=666)
+
+CR 62: IF 3M-Rate-SecondaryMarket < 5.10 AND currency < 3,218.95 THEN class = {3.62} [2.84, 4.41] (p=108, n=11, P=111, N=833)
+
+CR 63: IF 3M-Rate-SecondaryMarket < 5.20 AND currency < 3,258.50 AND currency >= 2,058.50 THEN class = {3.74} [2.97, 4.51] (p=115, n=17, P=115, N=829)
+
+CR 64: IF moneyStock >= 5.08 AND federalFunds >= 274.20 AND currency < 4,737.90 AND 3M-Rate-AuctionAverage < 9.75 THEN class = {5.75} [5.16, 6.35] (p=236, n=14, P=273, N=671)
+
+CR 65: IF 3M-Rate-SecondaryMarket < 5.28 AND moneyStock >= 5.08 AND tradeCurrencies < 1,740.75 THEN class = {5.52} [5.16, 5.88] (p=151, n=3, P=213, N=731)
+
+CR 66: IF 30Y-CMortgageRate >= 6.94 AND bankCredit < 12.54 AND federalFunds < 299.60 AND 5Y-CMaturityRate >= 7.28 AND currency >= 1,136.95 THEN class = {8.78} [7.25, 10.31] (p=298, n=39, P=304, N=640)
+
+CR 67: IF 3M-Rate-SecondaryMarket >= 5.97 AND 30Y-CMortgageRate >= 6.49 AND currency >= 1,141.70 AND bankCredit < 12.61 THEN class = {8.75} [7.13, 10.37] (p=301, n=44, P=308, N=636)
+
+CR 68: IF 3M-Rate-AuctionAverage >= 9.52 AND bankCredit < 13.21 AND tradeCurrencies >= 343.80 AND 30Y-CMortgageRate >= 5.67 THEN class = {8.41} [6.54, 10.28] (p=346, n=51, P=364, N=580)

@@ -1,0 +1,48 @@
+
+CR 0: IF thal < 4.50 AND chest < 3.50 AND serum_cholestoral < 272.00 AND serum_cholestoral >= 154.50 AND resting_blood_pressure >= 109.00 THEN class = absent (p=56, n=0, P=135, N=108)
+
+CR 1: IF thal < 4.50 AND chest < 3.50 AND serum_cholestoral < 272.00 AND serum_cholestoral >= 154.50 THEN class = absent (p=61, n=1, P=135, N=108)
+
+CR 2: IF thal < 4.50 AND chest < 3.50 AND serum_cholestoral < 318.50 AND serum_cholestoral >= 154.50 AND chest >= 1.50 THEN class = absent (p=67, n=2, P=135, N=108)
+
+CR 3: IF thal < 4.50 AND chest < 3.50 AND number_of_major_vessels < 2.50 THEN class = absent (p=78, n=6, P=135, N=108)
+
+CR 4: IF thal < 4.50 AND number_of_major_vessels < 0.50 AND resting_blood_pressure < 157.00 AND serum_cholestoral < 325.50 AND maximum_heart_rate_achieved >= 83.50 THEN class = absent (p=77, n=2, P=135, N=108)
+
+CR 5: IF thal < 4.50 AND maximum_heart_rate_achieved >= 128.00 AND oldpeak < 1.70 AND age < 74.00 THEN class = absent (p=90, n=11, P=135, N=108)
+
+CR 6: IF chest < 3.50 AND age < 55.50 AND number_of_major_vessels < 2.50 AND resting_blood_pressure < 182.00 AND oldpeak < 3.65 THEN class = absent (p=64, n=3, P=135, N=108)
+
+CR 7: IF chest < 3.50 AND number_of_major_vessels < 0.50 AND resting_blood_pressure < 158.00 AND oldpeak < 3.65 AND maximum_heart_rate_achieved >= 131.50 THEN class = absent (p=67, n=5, P=135, N=108)
+
+CR 8: IF number_of_major_vessels < 0.50 AND exercise_induced_angina < 0.50 AND serum_cholestoral < 272.00 AND maximum_heart_rate_achieved >= 83.50 AND age >= 40.50 THEN class = absent (p=68, n=5, P=135, N=108)
+
+CR 9: IF slope < 1.50 AND serum_cholestoral < 279.50 AND oldpeak < 1.85 AND resting_blood_pressure < 151.00 AND resting_blood_pressure >= 102.50 THEN class = absent (p=59, n=12, P=135, N=108)
+
+CR 10: IF resting_electrocardiographic_results < 0.50 AND oldpeak < 2.10 AND maximum_heart_rate_achieved >= 102.00 AND serum_cholestoral < 304.00 AND resting_blood_pressure < 173.00 THEN class = absent (p=63, n=19, P=135, N=108)
+
+CR 11: IF thal >= 6.50 AND chest >= 3.50 AND oldpeak >= 0.65 THEN class = present (p=48, n=0, P=108, N=135)
+
+CR 12: IF thal >= 6.50 AND chest >= 3.50 AND resting_blood_pressure >= 109.00 AND age < 63.50 THEN class = present (p=51, n=3, P=108, N=135)
+
+CR 13: IF thal >= 6.50 AND oldpeak >= 1.95 AND chest >= 2.00 THEN class = present (p=28, n=0, P=108, N=135)
+
+CR 14: IF thal >= 6.50 AND oldpeak >= 0.70 AND chest >= 1.50 AND serum_cholestoral < 486.50 AND maximum_heart_rate_achieved < 183.50 THEN class = present (p=58, n=3, P=108, N=135)
+
+CR 15: IF thal >= 6.50 AND number_of_major_vessels >= 0.50 AND resting_blood_pressure >= 97.00 AND serum_cholestoral >= 145.00 AND age < 67.50 THEN class = present (p=46, n=3, P=108, N=135)
+
+CR 16: IF oldpeak >= 2.45 AND age >= 37.50 AND resting_blood_pressure >= 107.00 AND maximum_heart_rate_achieved >= 115.00 AND oldpeak < 4.10 THEN class = present (p=21, n=0, P=108, N=135)
+
+CR 17: IF thal >= 4.50 AND number_of_major_vessels >= 0.50 AND oldpeak >= 0.30 AND age < 67.50 THEN class = present (p=43, n=1, P=108, N=135)
+
+CR 18: IF oldpeak >= 1.70 AND chest >= 1.50 AND age >= 41.50 AND slope >= 1.50 AND resting_blood_pressure >= 106.00 THEN class = present (p=42, n=3, P=108, N=135)
+
+CR 19: IF number_of_major_vessels >= 1.50 AND resting_electrocardiographic_results >= 1.00 AND maximum_heart_rate_achieved < 172.00 THEN class = present (p=28, n=0, P=108, N=135)
+
+CR 20: IF exercise_induced_angina >= 0.50 AND maximum_heart_rate_achieved < 147.50 AND slope >= 1.50 AND resting_blood_pressure >= 105.00 THEN class = present (p=43, n=3, P=108, N=135)
+
+CR 21: IF chest >= 3.50 AND maximum_heart_rate_achieved < 177.50 AND resting_blood_pressure >= 109.00 AND serum_cholestoral >= 156.50 AND serum_cholestoral < 353.50 THEN class = present (p=76, n=21, P=108, N=135)
+
+CR 22: IF maximum_heart_rate_achieved < 159.50 AND sex >= 0.50 AND serum_cholestoral >= 236.00 AND slope < 2.50 AND resting_blood_pressure >= 106.50 THEN class = present (p=43, n=9, P=108, N=135)
+
+CR 23: IF number_of_major_vessels >= 0.50 AND slope >= 1.50 AND oldpeak >= 0.55 THEN class = present (p=50, n=2, P=108, N=135)

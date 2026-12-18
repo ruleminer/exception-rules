@@ -1,0 +1,38 @@
+
+CR 0: surgery != yes and outcome != lived and temp != extremities_normal and packed_cell_volume <= 71 and rectal_temperature <= 38.15 => class: yes, samples: 20, class_counts: {'no': 0, 'yes': 0}
+
+CR 1: surgery != yes and outcome != lived and temp != extremities_normal and packed_cell_volume <= 71 and rectal_temperature > 38.15 => class: yes, samples: 12, class_counts: {'no': 0, 'yes': 0}
+
+CR 2: surgery != yes and outcome != lived and temp != extremities_normal and packed_cell_volume > 71 => class: no, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 3: surgery != yes and outcome != lived and temp = extremities_normal => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 4: surgery != yes and outcome = lived and respiratory_rate <= 51.5 and total_protein <= 76.5 and peristalsis != normal => class: no, samples: 85, class_counts: {'no': 0, 'yes': 0}
+
+CR 5: surgery != yes and outcome = lived and respiratory_rate <= 51.5 and total_protein <= 76.5 and peristalsis = normal => class: no, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 6: surgery != yes and outcome = lived and respiratory_rate <= 51.5 and total_protein > 76.5 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 7: surgery != yes and outcome = lived and respiratory_rate > 51.5 => class: yes, samples: 4, class_counts: {'no': 0, 'yes': 0}
+
+CR 8: surgery = yes and total_protein <= 59 and peristalsis != normal and pulse <= 116 and abdomen != firm feces in large intestine => class: yes, samples: 121, class_counts: {'no': 0, 'yes': 0}
+
+CR 9: surgery = yes and total_protein <= 59 and peristalsis != normal and pulse <= 116 and abdomen = firm feces in large intestine => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 10: surgery = yes and total_protein <= 59 and peristalsis != normal and pulse > 116 and nasogastric != tube_significant => class: yes, samples: 16, class_counts: {'no': 0, 'yes': 0}
+
+CR 11: surgery = yes and total_protein <= 59 and peristalsis != normal and pulse > 116 and nasogastric = tube_significant => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 12: surgery = yes and total_protein <= 59 and peristalsis = normal and abdominal != distension_none => class: yes, samples: 4, class_counts: {'no': 0, 'yes': 1}
+
+CR 13: surgery = yes and total_protein <= 59 and peristalsis = normal and abdominal = distension_none and pulse <= 42 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}
+
+CR 14: surgery = yes and total_protein <= 59 and peristalsis = normal and abdominal = distension_none and pulse > 42 => class: no, samples: 4, class_counts: {'no': 1, 'yes': 0}
+
+CR 15: surgery = yes and total_protein > 59 and total_protein <= 64.5 => class: no, samples: 7, class_counts: {'no': 1, 'yes': 0}
+
+CR 16: surgery = yes and total_protein > 59 and total_protein > 64.5 and respiratory_rate <= 17 => class: no, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 17: surgery = yes and total_protein > 59 and total_protein > 64.5 and respiratory_rate > 17 and mucous != membranes_pale cyanotic => class: yes, samples: 21, class_counts: {'no': 0, 'yes': 1}
+
+CR 18: surgery = yes and total_protein > 59 and total_protein > 64.5 and respiratory_rate > 17 and mucous = membranes_pale cyanotic => class: yes, samples: 8, class_counts: {'no': 0, 'yes': 0}

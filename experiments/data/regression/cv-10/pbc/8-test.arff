@@ -1,0 +1,181 @@
+% 
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+% 
+% Case number deleted. X treated as the class attribute.
+% 
+% As used by Kilpatrick, D. & Cameron-Jones, M. (1998). Numeric prediction
+% using instance-based learning with encoding length selection. In Progress
+% in Connectionist-Based Information Systems. Singapore: Springer-Verlag.
+% 
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+% 
+% NAME:  PBC Data
+% SIZE:  418 observations, 20 variables
+% 
+% 
+% 
+% DESCRIPTIVE ABSTRACT:
+% 
+% Below is a description of the variables recorded from the Mayo Clinic trial 
+% in primary biliary cirrhosis (PBC) of the liver conducted between 1974 and 
+% 1984.  A total of 424 PBC patients, referred to Mayo Clinic during
+% that ten-year interval, met eligibility criteria for the randomized placebo 
+% controlled trial of the drug D-penicillamine. The first 312 cases in the data 
+% set participated in the randomized trial, and contain largely complete data. 
+% The additional 112 cases did not participate in the clinical trial, but 
+% consented to have basic measurements recorded and to be followed for survival.
+% Six of those cases were lost to follow-up shortly after diagnosis, so there 
+% are data here on an additional 106 cases as well as the 312 randomized 
+% participants. Missing data items are denoted by ".".  At least one space 
+% separates each variable in the .DAT file.  Censoring was due to liver 
+% transplantation for twenty-five subjects with the following case numbers: 
+% 5, 105, 111, 120, 125, 158, 183, 241, 246, 247, 254, 263, 264, 265, 274, 
+% 288, 291, 295, 297, 345, 361, 362, 375, 380, 383.
+% 
+% 
+% 
+% SOURCE:  Counting Processes and Survival Analysis by T. Fleming & 
+%          D. Harrington, (1991),  published by John Wiley & Sons.
+% 
+% 
+% 
+% VARIABLE DESCRIPTIONS:
+% 
+% The data are in free format.  That is, at least one blank space separates
+% each variable.  The variables contained in the .DAT are:
+% 
+% 
+% N:   Case number.
+% X:   The number of days between registration and the earlier of
+%      death, liver transplantation, or study analysis time in July, 1986.
+% D:   1 if X is time to death, 0 if time to censoring
+% Z1:  Treatment Code, 1 = D-penicillamine, 2 = placebo.
+% Z2:  Age in years. For the first 312 cases, age was calculated by
+%      dividing the number of days between birth and study registration by 365.
+% Z3:  Sex, 0 = male, 1 = female.
+% Z4:  Presence of ascites, 0 = no, 1 = yes.
+% Z5:  Presence of hepatomegaly, 0 = no, 1 = yes.
+% Z6:  Presence of spiders 0 = no, 1 = Yes.
+% Z7:  Presence of edema, 0 = no edema and no diuretic therapy for
+%      edema; 0.5 = edema present for which no diuretic therapy was given, or 
+%      edema resolved with diuretic therapy; 1 = edema despite diuretic therapy
+% Z8:  Serum bilirubin, in mg/dl.
+% Z9:  Serum cholesterol, in mg/dl.
+% Z10: Albumin, in gm/dl.
+% Z11: Urine copper, in mg/day.
+% Z12: Alkaline phosphatase, in U/liter.
+% Z13: SGOT, in U/ml.
+% Z14: Triglycerides, in mg/dl.
+% Z15: Platelet count; coded value is number of platelets
+%      per-cubic-milliliter of blood divided by 1000.
+% Z16: Prothrombin time, in seconds.
+% Z17: Histologic stage of disease, graded 1, 2, 3, or 4.
+% 
+% 
+% 
+% 
+% STORY BEHIND THE DATA:
+% 
+% Between January, 1974 and May, 1984, the Mayo Clinic conducted a
+% double-blinded randomized trial in primary biliary cirrhosis of the liver
+% (PBC), comparing the drug D-penicillamine (DPCA) with a placebo. There
+% were 424 patients who met the eligibility criteria seen at the Clinic while
+% the trial was open for patient registration. Both the treating physician and
+% the patient agreed to participate in the randomized trial in 312 of the 424
+% cases. The date of randomization and a large number of clinical, biochemical,
+% serologic, and histologic parameters were recorded for each of the 312
+% clinical trial patients. The data from the trial were analyzed in 1986 for
+% presentation in the clinical literature. For that analysis, disease and 
+% survival status as of July, 1986, were recorded for as many patients as 
+% possible.  By that date, 125 of the 312 patients had died, with only 11 
+% not attributable to PBC.  Eight patients had been lost to follow up, and 19 
+% had undergone liver transplantation. 
+% 
+% PBC is a rare but fatal chronic liver disease of unknown cause,
+% with a prevalence of about 50-cases-per-million population. The primary
+% pathologic event appears to be the destruction of interlobular bile ducts,
+% which may be mediated by immunologic mechanisms. The data discussed here are
+% important in two respects. First, controlled clinical trials are difficult to
+% complete in rare diseases, and this case series of patients uniformly
+% diagnosed, treated, and followed is the largest existing for PBC. The
+% treatment comparison in this trial is more precise than in similar trials
+% having fewer participants and avoids the bias that may arise in comparing
+% a case series to historical controls. Second, the data present an
+% opportunity to study the natural history of the disease. We will see that, 
+% despite the immunosuppressive properties of DPCA, there are no detectable
+% differences between the distributions of survival times for the DPCA and
+% placebo treatment groups. This suggests that these groups can be combined
+% in studying the association between survival time from randomization and
+% clinical and other measurements. In the early to mid 1980s, the rate of 
+% successful liver transplant increased substantially, and transplant has 
+% become an effective therapy for PBC. The Mayo Clinic data set is therefore 
+% one of the last allowing a study of the natural history of PBC in patients 
+% who were treated with only supportive care or its equivalent. The PBC data 
+% can be used to: estimate a survival distribution; test for differences 
+% between two groups; and estimate covariate effects via a regression
+% model.
+% 
+@relation 'pbc'
+@attribute D {1,0}
+@attribute Z1 {1.0,2.0}
+@attribute Z2 numeric
+@attribute Z3 {1.0,0.0}
+@attribute Z4 {1.0,0.0}
+@attribute Z5 {1.0,0.0}
+@attribute Z6 {1.0,0.0}
+@attribute Z7 {1.0,0.0,0.5}
+@attribute Z8 numeric
+@attribute Z9 numeric
+@attribute Z10 numeric
+@attribute Z11 numeric
+@attribute Z12 numeric
+@attribute Z13 numeric
+@attribute Z14 numeric
+@attribute Z15 numeric
+@attribute Z16 numeric
+@attribute Z17 {4.0,3.0,2.0,1.0}
+@attribute class numeric
+
+@data
+0,2.0,38,1.0,0.0,1.0,1.0,0.0,3.4,279.0,3.53,143.0,671.0,113.15,72.0,136,10.9,3.0,1504
+1,1.0,42,1.0,0.0,0.0,1.0,0.0,3.2,562.0,3.08,79.0,2276.0,144.15,88.0,251,11.0,2.0,2400
+1,1.0,64,1.0,0.0,0.0,0.0,0.0,0.8,231.0,3.87,173.0,9009.8,127.71,96.0,295,11.0,3.0,3584
+1,2.0,44,1.0,1.0,1.0,1.0,1.0,17.2,222.0,3.23,209.0,1975.0,189.1,195.0,144,13.0,4.0,549
+1,2.0,51,1.0,0.0,0.0,0.0,0.0,0.8,210.0,3.19,82.0,1592.0,218.55,113.0,180,12.0,3.0,3170
+1,1.0,33,1.0,0.0,1.0,0.0,0.0,6.8,?,3.26,96.0,1215.0,151.9,?,226,11.7,4.0,1350
+0,2.0,49,0.0,0.0,0.0,0.0,0.0,1.9,259.0,3.7,281.0,10396.8,188.34,178.0,214,11.0,3.0,4427
+1,2.0,60,1.0,1.0,0.0,0.0,0.0,1.3,302.0,2.75,58.0,1523.0,43.4,112.0,329,13.2,4.0,3090
+1,2.0,46,1.0,0.0,0.0,1.0,1.0,22.5,932.0,3.12,95.0,5396.0,244.9,133.0,165,11.6,3.0,859
+0,1.0,40,1.0,0.0,0.0,0.0,0.0,1.2,256.0,3.6,74.0,724.0,141.05,108.0,430,10.0,1.0,3992
+0,2.0,48,0.0,0.0,0.0,0.0,0.0,1.8,460.0,3.35,148.0,1472.0,108.5,118.0,172,10.2,2.0,3820
+0,2.0,44,1.0,0.0,0.0,0.0,0.0,0.9,400.0,3.6,31.0,1689.0,164.3,166.0,327,10.4,3.0,3581
+0,1.0,63,1.0,0.0,1.0,0.0,0.0,0.9,420.0,3.87,30.0,1009.0,57.35,232.0,-2147483648,9.7,3.0,3239
+0,1.0,55,1.0,0.0,0.0,0.0,0.0,0.8,263.0,3.35,27.0,1636.0,116.25,69.0,206,9.8,2.0,3098
+0,2.0,46,1.0,0.0,1.0,0.0,0.0,1.1,328.0,3.31,159.0,1260.0,94.55,134.0,142,11.6,4.0,2106
+0,2.0,48,1.0,0.0,0.0,0.0,0.0,0.6,286.0,3.42,34.0,1868.0,77.5,206.0,487,10.0,2.0,2835
+1,1.0,53,1.0,0.0,0.0,0.0,0.0,0.3,233.0,4.08,20.0,622.0,66.65,68.0,358,9.9,3.0,2055
+0,2.0,49,1.0,0.0,0.0,1.0,0.0,1.3,205.0,3.34,65.0,1031.0,91.45,126.0,217,9.8,3.0,2301
+0,2.0,41,1.0,0.0,1.0,0.0,0.0,0.6,235.0,3.2,26.0,1758.0,106.95,67.0,228,10.8,4.0,2294
+1,1.0,61,1.0,0.0,1.0,0.0,0.0,3.9,396.0,3.2,58.0,1440.0,153.45,131.0,156,10.0,4.0,904
+1,2.0,69,1.0,0.0,1.0,0.0,0.0,0.9,404.0,3.43,34.0,1866.0,79.05,224.0,236,9.9,3.0,1786
+0,1.0,59,1.0,0.0,0.0,0.0,0.0,0.5,?,3.68,20.0,856.0,55.8,?,146,10.4,3.0,2168
+1,2.0,36,1.0,0.0,1.0,0.0,0.0,11.4,608.0,3.31,65.0,1790.0,151.9,210.0,298,10.8,4.0,790
+1,1.0,58,0.0,0.0,0.0,0.0,0.0,2.3,316.0,3.35,172.0,1601.0,179.8,63.0,394,9.7,2.0,999
+1,2.0,58,1.0,0.0,1.0,1.0,0.0,3.4,518.0,1.96,115.0,2250.0,203.05,90.0,190,10.7,4.0,1165
+0,1.0,59,1.0,0.0,1.0,0.0,0.0,1.6,442.0,2.95,105.0,820.0,85.25,108.0,181,10.1,3.0,1882
+0,1.0,58,1.0,0.0,0.0,0.0,0.0,0.5,280.0,4.23,36.0,377.0,56.0,146.0,227,10.6,2.0,1614
+0,2.0,52,1.0,0.0,1.0,1.0,0.0,3.2,375.0,3.14,129.0,857.0,89.0,?,375,9.5,3.0,1677
+1,1.0,55,1.0,1.0,1.0,0.0,0.5,6.4,344.0,2.75,16.0,834.0,82.0,179.0,149,11.0,4.0,1191
+0,1.0,46,1.0,0.0,0.0,0.0,0.0,1.6,325.0,3.69,69.0,2583.0,142.0,140.0,284,9.6,3.0,1412
+1,1.0,67,0.0,0.0,1.0,0.0,0.5,4.0,416.0,3.99,177.0,960.0,86.0,242.0,269,9.8,2.0,799
+0,2.0,57,1.0,0.0,1.0,1.0,1.0,8.5,194.0,2.98,196.0,815.0,163.0,78.0,122,12.3,4.0,1320
+0,2.0,45,1.0,0.0,0.0,0.0,0.0,1.0,393.0,3.57,50.0,1307.0,74.0,103.0,295,10.5,4.0,1295
+0,?,52,?,?,?,?,0.0,0.9,?,3.14,?,?,?,?,191,12.3,?,2834
+1,?,67,?,?,?,?,0.5,2.2,?,3.26,?,?,?,?,171,11.1,?,1616
+0,?,64,?,?,?,?,0.0,0.8,?,3.49,?,?,?,?,314,10.3,?,2537
+0,?,41,?,?,?,?,0.0,5.5,?,2.31,?,?,?,?,517,10.4,?,617
+0,?,49,?,?,?,?,0.0,18.0,?,3.04,?,?,?,?,432,9.7,?,2267
+1,?,51,?,?,?,?,0.5,7.3,?,3.52,?,?,?,?,265,11.1,?,489
+0,?,52,?,?,?,?,0.0,1.7,?,3.24,?,?,?,?,231,10.5,?,1347
+0,?,59,?,?,?,?,0.0,1.3,?,3.4,?,?,?,?,243,9.7,?,1639
+1,?,46,?,?,?,?,0.0,4.5,?,2.68,?,?,?,?,219,11.5,?,703

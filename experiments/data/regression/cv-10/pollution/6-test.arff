@@ -1,0 +1,48 @@
+% Data from StatLib (ftp stat.cmu.edu/datasets)
+% 
+% This is the pollution data so loved by writers of papers on ridge regression.
+% Source: McDonald, G.C. and Schwing, R.C. (1973) 'Instabilities of regression
+% estimates relating air pollution to mortality', Technometrics, vol.15, 463-
+% 482.
+% Variables in order:
+% PREC   Average annual precipitation in inches
+% JANT   Average January temperature in degrees F
+% JULT   Same for July
+% OVR65  % of 1960 SMSA population aged 65 or older
+% POPN   Average household size
+% EDUC   Median school years completed by those over 22
+% HOUS   % of housing units which are sound & with all facilities
+% DENS   Population per sq. mile in urbanized areas, 1960
+% NONW   % non-white population in urbanized areas, 1960
+% WWDRK  % employed in white collar occupations
+% POOR   % of families with income < $3000
+% HC     Relative hydrocarbon pollution potential
+% NOX    Same for nitric oxides
+% SO@    Same for sulphur dioxide
+% HUMID  Annual average % relative humidity at 1pm
+% MORT   Total age-adjusted mortality rate per 100,000 (CLASS)
+@relation pollution
+@attribute PREC numeric
+@attribute JANT numeric
+@attribute JULT numeric
+@attribute OVR65 numeric
+@attribute POPN numeric
+@attribute EDUC numeric
+@attribute HOUS numeric
+@attribute DENS numeric
+@attribute NONW numeric
+@attribute WWDRK numeric
+@attribute POOR numeric
+@attribute HC numeric
+@attribute NOX numeric
+@attribute SO numeric
+@attribute HUMID numeric
+@attribute class numeric
+
+@data
+33.0,26.0,76.0,8.6,3.2,10.9,83.4,6122.0,16.3,44.9,10.7,88.0,63.0,278.0,58.0,1024.885
+36.0,30.0,75.0,7.5,3.35,11.4,81.9,4029.0,12.4,44.0,12.0,6.0,4.0,16.0,58.0,936.234
+46.0,55.0,84.0,5.6,3.35,11.4,79.7,2647.0,21.0,46.9,17.9,6.0,5.0,1.0,59.0,952.529
+35.0,31.0,81.0,9.2,3.1,12.0,78.3,3262.0,12.6,48.6,13.9,7.0,4.0,4.0,55.0,919.729
+30.0,20.0,69.0,8.8,3.26,11.1,85.4,2934.0,5.8,44.0,9.4,33.0,23.0,125.0,64.0,929.15
+28.0,32.0,81.0,7.0,3.27,12.1,81.0,3665.0,7.5,51.6,13.2,4.0,2.0,1.0,54.0,823.764

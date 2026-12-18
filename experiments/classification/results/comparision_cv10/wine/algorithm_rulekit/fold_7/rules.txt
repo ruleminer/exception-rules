@@ -1,0 +1,22 @@
+
+CR 0: IF Proline >= 1,000.00 THEN class = 1 (p=40, n=0, P=53, N=107)
+
+CR 1: IF Proline >= 842.50 AND Alcohol >= 13.02 THEN class = 1 (p=45, n=0, P=53, N=107)
+
+CR 2: IF Proline >= 755.00 AND Flavanoids >= 2.30 AND Alcalinity_of_ash < 27.50 THEN class = 1 (p=50, n=0, P=53, N=107)
+
+CR 3: IF Flavanoids >= 2.31 AND Alcohol >= 13.13 AND Alcalinity_of_ash < 23.75 THEN class = 1 (p=47, n=0, P=53, N=107)
+
+CR 4: IF Color_intensity < 3.46 THEN class = 2 (p=51, n=0, P=64, N=96)
+
+CR 5: IF Color_intensity < 3.92 AND Proline < 717.00 THEN class = 2 (p=50, n=0, P=64, N=96)
+
+CR 6: IF Alcohol < 12.75 AND Flavanoids >= 1.23 THEN class = 2 (p=51, n=0, P=64, N=96)
+
+CR 7: IF Proline < 517.50 AND OD280/OD315_of_diluted_wines >= 1.92 THEN class = 2 (p=36, n=0, P=64, N=96)
+
+CR 8: IF Flavanoids < 0.97 AND Malic_acid >= 1.09 THEN class = 3 (p=34, n=0, P=43, N=117)
+
+CR 9: IF OD280/OD315_of_diluted_wines < 1.92 AND Hue < 0.88 THEN class = 3 (p=36, n=0, P=43, N=117)
+
+CR 10: IF OD280/OD315_of_diluted_wines < 1.98 AND Hue < 0.88 THEN class = 3 (p=37, n=0, P=43, N=117)

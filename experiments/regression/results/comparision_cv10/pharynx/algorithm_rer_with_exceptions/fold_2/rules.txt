@@ -1,0 +1,32 @@
+
+CR 0: IF Status = {0} AND Age >= 49.50 AND Age >= 52.00 AND Age >= 54.50 AND Age <= 76.00 THEN class = {1,044.55} [693.05, 1,396.05] (p=20, n=9, P=40, N=135)
+
+CR 1: IF Status = {0} AND Age >= 43.50 AND Age >= 48.50 AND Condition = {1.0} AND sex = {1} THEN class = {1,093.13} [752.98, 1,433.28] (p=14, n=9, P=33, N=142)
+
+CR 2: IF Status = {0} AND Age >= 43.50 AND Condition = {1.0} AND Age <= 57.50 THEN class = {1,018.00} [644.66, 1,391.34] (p=12, n=3, P=44, N=131)
+RR 2: IF Inst = {3} THEN class = {747.31} [257.17, 1,237.46] (p=21, n=14, P=107, N=68)
+ER 2: IF Status = {0} AND Age >= 43.50 AND Condition = {1.0} AND Age <= 57.50 AND Inst = {3} THEN class = {1,420.00} [1,125.77, 1,714.23] (p=2, n=2, P=18, N=157)
+
+CR 3: IF Condition = {2.0} AND Age <= 70.50 AND Age >= 39.00 AND Age >= 45.50 AND Age >= 49.00 THEN class = {249.11} [-11.61, 509.83] (p=26, n=2, P=99, N=76)
+
+CR 4: IF Condition = {2.0} AND Status = {1} AND Age <= 73.00 AND Age >= 46.50 AND Age >= 51.00 THEN class = {234.63} [57.47, 411.80] (p=24, n=6, P=82, N=93)
+
+CR 5: IF Condition = {2.0} AND Status = {1} AND Age >= 39.00 THEN class = {235.50} [66.61, 404.39] (p=29, n=7, P=80, N=95)
+
+CR 6: IF Status = {1} AND Age >= 72.50 AND Age <= 84.50 AND Age <= 83.50 AND Age <= 82.00 THEN class = {436.50} [211.59, 661.41] (p=11, n=1, P=85, N=90)
+
+CR 7: IF Status = {1} AND Age >= 72.50 AND Age >= 73.50 AND Age >= 74.50 AND Age >= 78.00 THEN class = {400.50} [256.36, 544.64] (p=5, n=3, P=56, N=119)
+
+CR 8: IF Status = {1} AND Age <= 68.50 AND Age >= 41.00 AND T = {3} AND Site = {1} THEN class = {376.78} [66.10, 687.46] (p=17, n=1, P=121, N=54)
+
+CR 9: IF Status = {1} AND Age <= 68.50 AND Age >= 41.00 AND T = {3} AND Age >= 48.50 THEN class = {364.03} [85.78, 642.28] (p=30, n=3, P=115, N=60)
+
+CR 10: IF Status = {1} AND Age <= 68.50 AND Age >= 41.00 AND Age <= 57.50 AND Age >= 45.00 THEN class = {366.38} [114.73, 618.03] (p=36, n=6, P=102, N=73)
+
+CR 11: IF Status = {1} AND Age <= 68.50 AND Age >= 41.00 AND Age <= 66.50 AND Age >= 48.50 THEN class = {352.54} [72.07, 633.01] (p=65, n=11, P=115, N=60)
+
+CR 12: IF Status = {1} AND Age <= 68.50 AND Age >= 37.00 AND Age <= 66.50 AND Age <= 59.50 THEN class = {358.92} [97.14, 620.69] (p=49, n=10, P=109, N=66)
+
+CR 13: IF Status = {1} AND Age <= 70.50 AND Age >= 41.00 AND Age <= 69.50 AND Condition = {1.0} THEN class = {443.66} [153.55, 733.76] (p=54, n=10, P=108, N=67)
+
+CR 14: IF Status = {1} AND Age >= 45.00 AND Condition = {1.0} AND Age <= 89.00 AND Age <= 86.00 THEN class = {450.55} [174.51, 726.59] (p=63, n=17, P=98, N=77)

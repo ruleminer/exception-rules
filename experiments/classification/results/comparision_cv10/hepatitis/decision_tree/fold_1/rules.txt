@@ -1,0 +1,28 @@
+
+CR 0: ALBUMIN <= 2.85 and ALK_PHOSPHATE <= 151.5 => class: DIE, samples: 8, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 1: ALBUMIN <= 2.85 and ALK_PHOSPHATE > 151.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 2: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME <= 43.5 and FATIGUE != no => class: DIE, samples: 3, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 3: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME <= 43.5 and FATIGUE = no => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 4: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME > 43.5 and ALK_PHOSPHATE <= 192.5 and AGE <= 61.5 => class: LIVE, samples: 72, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 5: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME > 43.5 and ALK_PHOSPHATE <= 192.5 and AGE > 61.5 => class: LIVE, samples: 6, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 6: ALBUMIN > 2.85 and SPIDERS != yes and PROTIME > 43.5 and ALK_PHOSPHATE > 192.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 7: ALBUMIN > 2.85 and SPIDERS = yes and LIVER != FIRM_no and BILIRUBIN <= 1.4 => class: LIVE, samples: 15, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 8: ALBUMIN > 2.85 and SPIDERS = yes and LIVER != FIRM_no and BILIRUBIN > 1.4 and ALK_PHOSPHATE <= 110.5 => class: DIE, samples: 3, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 9: ALBUMIN > 2.85 and SPIDERS = yes and LIVER != FIRM_no and BILIRUBIN > 1.4 and ALK_PHOSPHATE > 110.5 => class: LIVE, samples: 7, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 10: ALBUMIN > 2.85 and SPIDERS = yes and LIVER = FIRM_no and AGE <= 40 and HISTOLOGY != yes => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 11: ALBUMIN > 2.85 and SPIDERS = yes and LIVER = FIRM_no and AGE <= 40 and HISTOLOGY = yes => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 12: ALBUMIN > 2.85 and SPIDERS = yes and LIVER = FIRM_no and AGE > 40 and ALK_PHOSPHATE <= 83 => class: DIE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 13: ALBUMIN > 2.85 and SPIDERS = yes and LIVER = FIRM_no and AGE > 40 and ALK_PHOSPHATE > 83 => class: DIE, samples: 7, class_counts: {'DIE': 1, 'LIVE': 0}

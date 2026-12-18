@@ -1,0 +1,18 @@
+
+CR 0: persons != 2 and safety != low and maint != vhigh and buying != low and lug != boot_small => class: acc, samples: 261, class_counts: {'acc': 0, 'good': 0, 'unacc': 0, 'vgood': 0}
+
+CR 1: persons != 2 and safety != low and maint != vhigh and buying != low and lug = boot_small => class: unacc, samples: 128, class_counts: {'acc': 0, 'good': 0, 'unacc': 0, 'vgood': 0}
+
+CR 2: persons != 2 and safety != low and maint != vhigh and buying = low and safety != med => class: vgood, samples: 66, class_counts: {'acc': 0, 'good': 0, 'unacc': 0, 'vgood': 0}
+
+CR 3: persons != 2 and safety != low and maint != vhigh and buying = low and safety = med => class: acc, samples: 64, class_counts: {'acc': 0, 'good': 0, 'unacc': 0, 'vgood': 0}
+
+CR 4: persons != 2 and safety != low and maint = vhigh and buying != high and buying != vhigh => class: acc, samples: 86, class_counts: {'acc': 0, 'good': 0, 'unacc': 0, 'vgood': 0}
+
+CR 5: persons != 2 and safety != low and maint = vhigh and buying != high and buying = vhigh => class: unacc, samples: 40, class_counts: {'acc': 0, 'good': 0, 'unacc': 1, 'vgood': 0}
+
+CR 6: persons != 2 and safety != low and maint = vhigh and buying = high => class: unacc, samples: 45, class_counts: {'acc': 0, 'good': 0, 'unacc': 1, 'vgood': 0}
+
+CR 7: persons != 2 and safety = low => class: unacc, samples: 346, class_counts: {'acc': 0, 'good': 0, 'unacc': 1, 'vgood': 0}
+
+CR 8: persons = 2 => class: unacc, samples: 519, class_counts: {'acc': 0, 'good': 0, 'unacc': 1, 'vgood': 0}

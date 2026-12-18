@@ -1,0 +1,24 @@
+
+CR 0: TSH <= 6.05 and TT4 <= 35 => class: negative, samples: 4, class_counts: {'compensated_hypothyroid': 0, 'negative': 0, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 1: TSH <= 6.05 and TT4 > 35 and FTI <= 54.5 and TSH <= 1.85 => class: negative, samples: 8, class_counts: {'compensated_hypothyroid': 0, 'negative': 1, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 2: TSH <= 6.05 and TT4 > 35 and FTI <= 54.5 and TSH > 1.85 => class: negative, samples: 3, class_counts: {'compensated_hypothyroid': 0, 'negative': 0, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 3: TSH <= 6.05 and TT4 > 35 and FTI > 54.5 => class: negative, samples: 3050, class_counts: {'compensated_hypothyroid': 0, 'negative': 1, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 4: TSH > 6.05 and FTI <= 64.5 and T3 <= 2.45 and T3 <= 0.55 and T3 <= 0.45 => class: primary_hypothyroid, samples: 21, class_counts: {'compensated_hypothyroid': 0, 'negative': 0, 'primary_hypothyroid': 1, 'secondary_hypothyroid': 0}
+
+CR 5: TSH > 6.05 and FTI <= 64.5 and T3 <= 2.45 and T3 <= 0.55 and T3 > 0.45 => class: primary_hypothyroid, samples: 5, class_counts: {'compensated_hypothyroid': 0, 'negative': 0, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 6: TSH > 6.05 and FTI <= 64.5 and T3 <= 2.45 and T3 > 0.55 => class: primary_hypothyroid, samples: 52, class_counts: {'compensated_hypothyroid': 0, 'negative': 0, 'primary_hypothyroid': 1, 'secondary_hypothyroid': 0}
+
+CR 7: TSH > 6.05 and FTI <= 64.5 and T3 > 2.45 => class: primary_hypothyroid, samples: 3, class_counts: {'compensated_hypothyroid': 0, 'negative': 0, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 8: TSH > 6.05 and FTI > 64.5 and on != thyroxine_f => class: negative, samples: 50, class_counts: {'compensated_hypothyroid': 0, 'negative': 1, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 9: TSH > 6.05 and FTI > 64.5 and on = thyroxine_f and TT4 <= 150.5 and thyroid != surgery_f => class: negative, samples: 7, class_counts: {'compensated_hypothyroid': 0, 'negative': 1, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 10: TSH > 6.05 and FTI > 64.5 and on = thyroxine_f and TT4 <= 150.5 and thyroid = surgery_f => class: compensated_hypothyroid, samples: 183, class_counts: {'compensated_hypothyroid': 0, 'negative': 0, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}
+
+CR 11: TSH > 6.05 and FTI > 64.5 and on = thyroxine_f and TT4 > 150.5 => class: negative, samples: 9, class_counts: {'compensated_hypothyroid': 0, 'negative': 1, 'primary_hypothyroid': 0, 'secondary_hypothyroid': 0}

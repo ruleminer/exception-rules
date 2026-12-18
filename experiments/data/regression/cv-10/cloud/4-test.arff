@@ -1,0 +1,40 @@
+% Data from StatLib (ftp stat.cmu.edu/datasets)
+% 
+% These data are those collected in a cloud-seeding experiment in Tasmania
+% between mid-1964 and January 1971.   Their analysis, using regression
+% techniques and permutation tests, is discussed in:
+% 
+%       Miller, A.J., Shaw, D.E., Veitch, L.G. & Smith, E.J. (1979).
+%       `Analyzing the results of a cloud-seeding experiment in Tasmania',
+%       Communications in Statistics - Theory & Methods, vol.A8(10),
+%       1017-1047.
+% 
+% The rainfalls are period rainfalls in inches.   TE and TW are the east and
+% west target areas respectively, while NC, SC and NWC are the corresponding
+% rainfalls in the north, south and north-west control areas respectively.
+% S = seeded, U = unseeded.
+% 
+% Rain in eastern target region is being treated
+% as the class attribute. (Attribute for rain
+% in the western target region has been deleted.)
+@relation cloud
+@attribute period numeric
+@attribute seeded {S,U}
+@attribute season {AUTUMN,WINTER,SPRING,SUMMER}
+@attribute NC numeric
+@attribute SC numeric
+@attribute NWC numeric
+@attribute class numeric
+
+@data
+6,U,WINTER,2.76,0.87,4.17,0.84
+45,S,SUMMER,0.13,0.27,0.35,0.17
+57,U,WINTER,1.03,0.22,1.88,0.3
+62,S,WINTER,1.46,1.48,0.4,1.11
+64,U,SPRING,0.66,0.73,0.91,0.54
+68,S,SPRING,0.25,0.46,0.89,0.39
+69,S,SUMMER,0.69,0.49,0.69,0.86
+106,U,SUMMER,0.01,0.44,0.66,0.31
+108,U,SUMMER,1.27,1.39,1.2,1.04
+190,U,SPRING,1.38,1.86,2.91,1.36
+194,U,SPRING,0.61,0.87,1.35,0.92

@@ -1,0 +1,30 @@
+
+CR 0: Cell_Size_Uniformity <= 2.5 and Bare_Nuclei <= 5.5 and Clump_Thickness <= 6.5 and Normal_Nucleoli <= 4.5 => class: benign, samples: 369, class_counts: {'benign': 1, 'malignant': 0}
+
+CR 1: Cell_Size_Uniformity <= 2.5 and Bare_Nuclei <= 5.5 and Clump_Thickness <= 6.5 and Normal_Nucleoli > 4.5 => class: benign, samples: 3, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 2: Cell_Size_Uniformity <= 2.5 and Bare_Nuclei <= 5.5 and Clump_Thickness > 6.5 => class: malignant, samples: 5, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 3: Cell_Size_Uniformity <= 2.5 and Bare_Nuclei > 5.5 and Cell_Size_Uniformity <= 1.5 => class: malignant, samples: 3, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 4: Cell_Size_Uniformity <= 2.5 and Bare_Nuclei > 5.5 and Cell_Size_Uniformity > 1.5 => class: malignant, samples: 5, class_counts: {'benign': 0, 'malignant': 1}
+
+CR 5: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity <= 2.5 and Marginal_Adhesion <= 7 and Bland_Chromatin <= 3.5 => class: benign, samples: 16, class_counts: {'benign': 1, 'malignant': 0}
+
+CR 6: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity <= 2.5 and Marginal_Adhesion <= 7 and Bland_Chromatin > 3.5 => class: benign, samples: 3, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 7: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity <= 2.5 and Marginal_Adhesion > 7 => class: malignant, samples: 3, class_counts: {'benign': 0, 'malignant': 1}
+
+CR 8: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity > 2.5 and Bare_Nuclei <= 1.5 and Cell_Size_Uniformity <= 3.5 => class: benign, samples: 5, class_counts: {'benign': 1, 'malignant': 0}
+
+CR 9: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity > 2.5 and Bare_Nuclei <= 1.5 and Cell_Size_Uniformity > 3.5 and Cell_Size_Uniformity <= 6.5 => class: malignant, samples: 10, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 10: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity > 2.5 and Bare_Nuclei <= 1.5 and Cell_Size_Uniformity > 3.5 and Cell_Size_Uniformity > 6.5 => class: malignant, samples: 9, class_counts: {'benign': 0, 'malignant': 1}
+
+CR 11: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity > 2.5 and Bare_Nuclei > 1.5 and Cell_Size_Uniformity <= 4.5 and Bare_Nuclei <= 7.5 => class: malignant, samples: 20, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 12: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity > 2.5 and Bare_Nuclei > 1.5 and Cell_Size_Uniformity <= 4.5 and Bare_Nuclei > 7.5 => class: malignant, samples: 33, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 13: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity > 2.5 and Bare_Nuclei > 1.5 and Cell_Size_Uniformity > 4.5 and Marginal_Adhesion <= 1.5 => class: malignant, samples: 9, class_counts: {'benign': 0, 'malignant': 0}
+
+CR 14: Cell_Size_Uniformity > 2.5 and Cell_Shape_Uniformity > 2.5 and Bare_Nuclei > 1.5 and Cell_Size_Uniformity > 4.5 and Marginal_Adhesion > 1.5 => class: malignant, samples: 136, class_counts: {'benign': 0, 'malignant': 0}

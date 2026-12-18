@@ -1,0 +1,24 @@
+
+CR 0: ALBUMIN <= 2.85 and ALK_PHOSPHATE <= 165.5 => class: DIE, samples: 9, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 1: ALBUMIN <= 2.85 and ALK_PHOSPHATE > 165.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 2: ALBUMIN > 2.85 and PROTIME <= 44.5 and LIVER != BIG_yes => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 3: ALBUMIN > 2.85 and PROTIME <= 44.5 and LIVER = BIG_yes and PROTIME <= 29.5 => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 4: ALBUMIN > 2.85 and PROTIME <= 44.5 and LIVER = BIG_yes and PROTIME > 29.5 => class: DIE, samples: 7, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 5: ALBUMIN > 2.85 and PROTIME > 44.5 and SPIDERS != no and BILIRUBIN <= 1.8 and LIVER != FIRM_yes => class: DIE, samples: 6, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 6: ALBUMIN > 2.85 and PROTIME > 44.5 and SPIDERS != no and BILIRUBIN <= 1.8 and LIVER = FIRM_yes => class: LIVE, samples: 12, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 7: ALBUMIN > 2.85 and PROTIME > 44.5 and SPIDERS != no and BILIRUBIN > 1.8 and ALK_PHOSPHATE <= 102 => class: DIE, samples: 4, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 8: ALBUMIN > 2.85 and PROTIME > 44.5 and SPIDERS != no and BILIRUBIN > 1.8 and ALK_PHOSPHATE > 102 => class: LIVE, samples: 6, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 9: ALBUMIN > 2.85 and PROTIME > 44.5 and SPIDERS = no and AGE <= 61.5 => class: LIVE, samples: 77, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 10: ALBUMIN > 2.85 and PROTIME > 44.5 and SPIDERS = no and AGE > 61.5 and SGOT <= 56.5 => class: LIVE, samples: 4, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 11: ALBUMIN > 2.85 and PROTIME > 44.5 and SPIDERS = no and AGE > 61.5 and SGOT > 56.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}

@@ -1,0 +1,54 @@
+
+CR 0: A9 != t and A3 <= 0.1675 and A6 != c and A14 <= 180 => class: -, samples: 9, class_counts: {'+': 0, '-': 1}
+
+CR 1: A9 != t and A3 <= 0.1675 and A6 != c and A14 > 180 and A12 != t => class: +, samples: 5, class_counts: {'+': 0, '-': 0}
+
+CR 2: A9 != t and A3 <= 0.1675 and A6 != c and A14 > 180 and A12 = t => class: -, samples: 5, class_counts: {'+': 0, '-': 0}
+
+CR 3: A9 != t and A3 <= 0.1675 and A6 = c and A2 <= 21.92 => class: -, samples: 4, class_counts: {'+': 0, '-': 0}
+
+CR 4: A9 != t and A3 <= 0.1675 and A6 = c and A2 > 21.92 and A2 <= 30.08 => class: +, samples: 3, class_counts: {'+': 1, '-': 0}
+
+CR 5: A9 != t and A3 <= 0.1675 and A6 = c and A2 > 21.92 and A2 > 30.08 => class: +, samples: 4, class_counts: {'+': 0, '-': 0}
+
+CR 6: A9 != t and A3 > 0.1675 and A6 != x and A15 <= 2350 and A8 <= 9.145 => class: -, samples: 246, class_counts: {'+': 0, '-': 0}
+
+CR 7: A9 != t and A3 > 0.1675 and A6 != x and A15 <= 2350 and A8 > 9.145 => class: -, samples: 3, class_counts: {'+': 0, '-': 0}
+
+CR 8: A9 != t and A3 > 0.1675 and A6 != x and A15 > 2350 and A8 <= 0.0625 => class: +, samples: 3, class_counts: {'+': 0, '-': 0}
+
+CR 9: A9 != t and A3 > 0.1675 and A6 != x and A15 > 2350 and A8 > 0.0625 => class: -, samples: 7, class_counts: {'+': 0, '-': 1}
+
+CR 10: A9 != t and A3 > 0.1675 and A6 = x => class: -, samples: 5, class_counts: {'+': 0, '-': 0}
+
+CR 11: A9 = t and A10 != t and A14 <= 106 and A4 != u and A2 <= 28.145 => class: +, samples: 5, class_counts: {'+': 0, '-': 0}
+
+CR 12: A9 = t and A10 != t and A14 <= 106 and A4 != u and A2 > 28.145 => class: -, samples: 6, class_counts: {'+': 0, '-': 0}
+
+CR 13: A9 = t and A10 != t and A14 <= 106 and A4 = u and A8 <= 1.125 => class: +, samples: 19, class_counts: {'+': 0, '-': 0}
+
+CR 14: A9 = t and A10 != t and A14 <= 106 and A4 = u and A8 > 1.125 => class: +, samples: 17, class_counts: {'+': 1, '-': 0}
+
+CR 15: A9 = t and A10 != t and A14 > 106 and A15 <= 125 and A14 <= 212.5 => class: -, samples: 22, class_counts: {'+': 0, '-': 0}
+
+CR 16: A9 = t and A10 != t and A14 > 106 and A15 <= 125 and A14 > 212.5 => class: -, samples: 38, class_counts: {'+': 0, '-': 0}
+
+CR 17: A9 = t and A10 != t and A14 > 106 and A15 > 125 and A8 <= 1.02 => class: +, samples: 7, class_counts: {'+': 0, '-': 0}
+
+CR 18: A9 = t and A10 != t and A14 > 106 and A15 > 125 and A8 > 1.02 => class: +, samples: 8, class_counts: {'+': 1, '-': 0}
+
+CR 19: A9 = t and A10 = t and A15 <= 215.5 and A6 != k and A8 <= 1.4175 => class: +, samples: 34, class_counts: {'+': 0, '-': 0}
+
+CR 20: A9 = t and A10 = t and A15 <= 215.5 and A6 != k and A8 > 1.4175 => class: +, samples: 49, class_counts: {'+': 0, '-': 0}
+
+CR 21: A9 = t and A10 = t and A15 <= 215.5 and A6 = k and A15 <= 2.5 => class: +, samples: 3, class_counts: {'+': 0, '-': 0}
+
+CR 22: A9 = t and A10 = t and A15 <= 215.5 and A6 = k and A15 > 2.5 => class: -, samples: 3, class_counts: {'+': 0, '-': 1}
+
+CR 23: A9 = t and A10 = t and A15 > 215.5 and A6 != q and A3 <= 0.48 => class: +, samples: 9, class_counts: {'+': 0, '-': 0}
+
+CR 24: A9 = t and A10 = t and A15 > 215.5 and A6 != q and A3 > 0.48 => class: +, samples: 87, class_counts: {'+': 1, '-': 0}
+
+CR 25: A9 = t and A10 = t and A15 > 215.5 and A6 = q and A8 <= 1.7925 => class: +, samples: 6, class_counts: {'+': 0, '-': 0}
+
+CR 26: A9 = t and A10 = t and A15 > 215.5 and A6 = q and A8 > 1.7925 => class: +, samples: 14, class_counts: {'+': 1, '-': 0}

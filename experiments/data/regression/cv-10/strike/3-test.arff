@@ -1,0 +1,94 @@
+% Data from StatLib (ftp stat.cmu.edu/datasets)
+% 
+% The data consist of annual observations on the level of strike volume
+% (days lost due to industrial disputes per 1000 wage salary earners),
+% and their covariates in 18 OECD countries from 1951-1985. The average
+% level and variance of strike volume varies across countries. The data
+% distribution also features a long right tail and several large
+% outliers. The 7 data fields include the following variables: (1)
+% country code; (2) year; (3) strike volume; (4) unemployment; (5)
+% inflation; (6) parliamentary representation of social democratic and
+% labor parties; and (7) a time-invariant measure of union
+% centralization. 
+% 
+% These data were analyzed in the forthcoming paper by Bruce Western,
+% "Vague Theory and Model Uncertainty in Macrosociology," which is to
+% appear in Sociological Methodology.
+% 
+% Permission is given by the author to freely use and resdistribute
+% these data.
+% class-volume
+% Strike volume treated as the class attribute.
+@relation strike
+@attribute country {1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18}
+@attribute year numeric
+@attribute unemployment numeric
+@attribute inflation numeric
+@attribute representation numeric
+@attribute centralization numeric
+@attribute class numeric
+
+@data
+1,1957,2.3,2.5,38,0,195
+1,1960,2.5,3.8,36,0,208
+1,1962,2.6,-0.3,49,0,142
+1,1966,1.7,3.0,33,0,183
+1,1974,2.6,15.1,52,0,1252
+2,1958,3.6,2.0,46,1,22
+2,1982,3.1,5.4,51,1,0
+2,1984,3.9,5.7,49,1,0
+3,1954,5.2,1.3,42,0,182
+3,1956,2.9,2.8,42,0,372
+3,1960,3.4,0.3,40,0,129
+3,1964,1.5,4.2,42,0,157
+3,1965,1.7,4.1,33,0,25
+3,1973,2.3,7.0,31,0,282
+4,1955,4.3,0.2,73,0,454
+4,1965,3.6,2.5,57,0,408
+5,1953,9.2,0.9,45,0,2
+5,1969,1.1,3.5,44,0,31
+5,1981,10.3,11.7,48,0,319
+6,1957,0.3,11.3,27,0,174
+6,1958,0.4,6.6,27,0,35
+6,1980,4.6,11.6,26,0,836
+6,1985,4.8,5.9,28,0,84
+7,1959,1.3,5.7,16,0,151
+7,1984,9.7,7.4,68,0,75
+8,1955,3.9,1.7,31,0,50
+8,1958,2.7,2.1,34,0,43
+8,1979,3.3,4.1,43,0,22
+9,1966,4.7,3.1,15,0,1129
+9,1967,5.0,3.2,15,0,262
+9,1975,7.3,20.9,13,0,390
+9,1980,7.3,18.2,11,0,480
+9,1981,9.9,20.4,9,0,503
+10,1953,10.0,1.4,40,0,545
+10,1961,3.4,2.0,41,0,803
+10,1962,4.4,5.0,41,0,1799
+10,1973,6.2,10.8,42,0,1698
+10,1977,7.0,18.5,48,0,1149
+11,1969,1.1,5.2,27,0,114
+12,1951,2.4,11.9,35,0,24
+12,1961,0.8,1.3,35,0,7
+12,1970,1.0,3.7,30,0,66
+12,1974,2.7,9.6,34,0,2
+12,1978,5.3,4.1,37,0,1
+12,1979,5.4,4.2,37,0,68
+13,1951,0.0,11.1,37,0,2462
+13,1964,0.1,3.4,43,0,93
+13,1980,2.2,17.2,43,0,362
+14,1970,0.8,10.6,49,0,39
+14,1974,1.5,9.4,52,0,227
+14,1978,1.8,8.2,52,0,39
+15,1960,1.8,4.1,50,0,7
+15,1962,1.5,4.8,51,0,2
+15,1972,2.7,6.0,51,0,3
+16,1972,0.0,6.7,25,0,1
+16,1976,0.7,1.7,29,0,8
+16,1979,0.3,3.7,29,0,1
+17,1954,1.0,1.9,47,0,114
+17,1959,1.7,0.7,41,0,239
+17,1964,1.4,3.2,50,0,100
+18,1967,3.7,2.8,64,0,636
+18,1971,5.8,4.3,54,0,668
+18,1977,6.9,6.5,61,0,255

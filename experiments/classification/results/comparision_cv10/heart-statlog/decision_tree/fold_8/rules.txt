@@ -1,0 +1,46 @@
+
+CR 0: thal <= 6.5 and number_of_major_vessels <= 0.5 and resting_blood_pressure <= 157 and serum_cholestoral <= 311.5 and oldpeak <= 2.8 => class: absent, samples: 88, class_counts: {'absent': 0, 'present': 0}
+
+CR 1: thal <= 6.5 and number_of_major_vessels <= 0.5 and resting_blood_pressure <= 157 and serum_cholestoral <= 311.5 and oldpeak > 2.8 => class: absent, samples: 4, class_counts: {'absent': 0, 'present': 0}
+
+CR 2: thal <= 6.5 and number_of_major_vessels <= 0.5 and resting_blood_pressure <= 157 and serum_cholestoral > 311.5 and resting_blood_pressure <= 125 => class: absent, samples: 3, class_counts: {'absent': 1, 'present': 0}
+
+CR 3: thal <= 6.5 and number_of_major_vessels <= 0.5 and resting_blood_pressure <= 157 and serum_cholestoral > 311.5 and resting_blood_pressure > 125 => class: present, samples: 5, class_counts: {'absent': 0, 'present': 0}
+
+CR 4: thal <= 6.5 and number_of_major_vessels <= 0.5 and resting_blood_pressure > 157 and age <= 62 => class: present, samples: 4, class_counts: {'absent': 0, 'present': 1}
+
+CR 5: thal <= 6.5 and number_of_major_vessels <= 0.5 and resting_blood_pressure > 157 and age > 62 => class: absent, samples: 3, class_counts: {'absent': 1, 'present': 0}
+
+CR 6: thal <= 6.5 and number_of_major_vessels > 0.5 and chest <= 3.5 and number_of_major_vessels <= 1.5 and slope <= 1.5 => class: absent, samples: 11, class_counts: {'absent': 1, 'present': 0}
+
+CR 7: thal <= 6.5 and number_of_major_vessels > 0.5 and chest <= 3.5 and number_of_major_vessels <= 1.5 and slope > 1.5 => class: absent, samples: 4, class_counts: {'absent': 0, 'present': 0}
+
+CR 8: thal <= 6.5 and number_of_major_vessels > 0.5 and chest <= 3.5 and number_of_major_vessels > 1.5 and maximum_heart_rate_achieved <= 148 => class: present, samples: 3, class_counts: {'absent': 0, 'present': 1}
+
+CR 9: thal <= 6.5 and number_of_major_vessels > 0.5 and chest <= 3.5 and number_of_major_vessels > 1.5 and maximum_heart_rate_achieved > 148 => class: absent, samples: 5, class_counts: {'absent': 0, 'present': 0}
+
+CR 10: thal <= 6.5 and number_of_major_vessels > 0.5 and chest > 3.5 and sex <= 0.5 and oldpeak <= 1.85 => class: absent, samples: 3, class_counts: {'absent': 0, 'present': 0}
+
+CR 11: thal <= 6.5 and number_of_major_vessels > 0.5 and chest > 3.5 and sex <= 0.5 and oldpeak > 1.85 => class: present, samples: 3, class_counts: {'absent': 0, 'present': 0}
+
+CR 12: thal <= 6.5 and number_of_major_vessels > 0.5 and chest > 3.5 and sex > 0.5 => class: present, samples: 14, class_counts: {'absent': 0, 'present': 1}
+
+CR 13: thal > 6.5 and chest <= 3.5 and number_of_major_vessels <= 0.5 and fasting_blood_sugar <= 0.5 and resting_electrocardiographic_results <= 1 => class: present, samples: 7, class_counts: {'absent': 0, 'present': 0}
+
+CR 14: thal > 6.5 and chest <= 3.5 and number_of_major_vessels <= 0.5 and fasting_blood_sugar <= 0.5 and resting_electrocardiographic_results > 1 => class: absent, samples: 5, class_counts: {'absent': 0, 'present': 0}
+
+CR 15: thal > 6.5 and chest <= 3.5 and number_of_major_vessels <= 0.5 and fasting_blood_sugar > 0.5 => class: absent, samples: 4, class_counts: {'absent': 1, 'present': 0}
+
+CR 16: thal > 6.5 and chest <= 3.5 and number_of_major_vessels > 0.5 and resting_blood_pressure <= 119 => class: absent, samples: 3, class_counts: {'absent': 0, 'present': 0}
+
+CR 17: thal > 6.5 and chest <= 3.5 and number_of_major_vessels > 0.5 and resting_blood_pressure > 119 and number_of_major_vessels <= 2.5 => class: present, samples: 7, class_counts: {'absent': 0, 'present': 1}
+
+CR 18: thal > 6.5 and chest <= 3.5 and number_of_major_vessels > 0.5 and resting_blood_pressure > 119 and number_of_major_vessels > 2.5 => class: present, samples: 3, class_counts: {'absent': 0, 'present': 0}
+
+CR 19: thal > 6.5 and chest > 3.5 and oldpeak <= 0.45 and maximum_heart_rate_achieved <= 151.5 => class: absent, samples: 4, class_counts: {'absent': 0, 'present': 0}
+
+CR 20: thal > 6.5 and chest > 3.5 and oldpeak <= 0.45 and maximum_heart_rate_achieved > 151.5 and serum_cholestoral <= 217 => class: absent, samples: 4, class_counts: {'absent': 0, 'present': 0}
+
+CR 21: thal > 6.5 and chest > 3.5 and oldpeak <= 0.45 and maximum_heart_rate_achieved > 151.5 and serum_cholestoral > 217 => class: present, samples: 6, class_counts: {'absent': 0, 'present': 1}
+
+CR 22: thal > 6.5 and chest > 3.5 and oldpeak > 0.45 => class: present, samples: 50, class_counts: {'absent': 0, 'present': 1}

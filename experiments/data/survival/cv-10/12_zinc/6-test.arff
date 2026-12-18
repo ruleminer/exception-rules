@@ -1,0 +1,181 @@
+% zinc {NestedCohort}
+%
+% The first six rows:
+%
+%        id8    sex agepill      agestr smoke drink anyhist       basehist dysp1 dysp2
+% 1 10100012 Female      53 51<=Age<=60 Never Never    <NA>         Normal     1     0
+% 2 10100123 Female      54 51<=Age<=60 Never Never    <NA>         Normal     1     0
+% 3 10300066   Male      54 51<=Age<=60 Never  Ever    <NA>         Normal     1     0
+% 4 10400038   Male      44     Age<=50 Never  Ever    <NA>         Normal     1     0
+% 5 10400106   Male      44     Age<=50 Never Never    <NA> Mild Dysplasia     3     1
+% 6 10400245 Female      43     Age<=50 Never Never    <NA>    Esophagitis     2     0
+%            mildysp              moddysp            sevdysp ec01 futime01
+% 1 Worst isn't mild Worst isn't moderate Worst isn't severe    0     5980
+% 2 Worst isn't mild Worst isn't moderate Worst isn't severe    0     5980
+% 3 Worst isn't mild Worst isn't moderate Worst isn't severe    0     5980
+% 4 Worst isn't mild Worst isn't moderate Worst isn't severe    0     5980
+% 5   Mild Dysplasia Worst isn't moderate Worst isn't severe    0     5980
+% 6 Worst isn't mild Worst isn't moderate Worst isn't severe    0     3404
+%               zincset pcent scent cacent fecent nicent cucent zncent pqt sqt caqt feqt
+% 1 Unobserved Elements    NA    NA     NA     NA     NA     NA     NA  NA  NA   NA   NA
+% 2 Unobserved Elements    NA    NA     NA     NA     NA     NA     NA  NA  NA   NA   NA
+% 3 Unobserved Elements    NA    NA     NA     NA     NA     NA     NA  NA  NA   NA   NA
+% 4 Unobserved Elements    NA    NA     NA     NA     NA     NA     NA  NA  NA   NA   NA
+% 5 Unobserved Elements    NA    NA     NA     NA     NA     NA     NA  NA  NA   NA   NA
+% 6 Unobserved Elements    NA    NA     NA     NA     NA     NA     NA  NA  NA   NA   NA
+%   niqt cuqt znqt pq1 pq2 pq3 pq4 sq1 sq2 sq3 sq4 caq1 caq2 caq3 caq4 feq1 feq2 feq3 feq4
+% 1   NA   NA   NA  NA  NA  NA  NA  NA  NA  NA  NA   NA   NA   NA   NA   NA   NA   NA   NA
+% 2   NA   NA   NA  NA  NA  NA  NA  NA  NA  NA  NA   NA   NA   NA   NA   NA   NA   NA   NA
+% 3   NA   NA   NA  NA  NA  NA  NA  NA  NA  NA  NA   NA   NA   NA   NA   NA   NA   NA   NA
+% 4   NA   NA   NA  NA  NA  NA  NA  NA  NA  NA  NA   NA   NA   NA   NA   NA   NA   NA   NA
+% 5   NA   NA   NA  NA  NA  NA  NA  NA  NA  NA  NA   NA   NA   NA   NA   NA   NA   NA   NA
+% 6   NA   NA   NA  NA  NA  NA  NA  NA  NA  NA  NA   NA   NA   NA   NA   NA   NA   NA   NA
+%   niq1 niq2 niq3 niq4 cuq1 cuq2 cuq3 cuq4 znq1 znq2 znq3 znq4 stdagepill znquartiles
+% 1   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA -0.1818182        <NA>
+% 2   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA  0.0000000        <NA>
+% 3   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA  0.0000000        <NA>
+% 4   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA -1.8181818        <NA>
+% 5   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA -1.8181818        <NA>
+% 6   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA   NA -2.0000000        <NA>
+%   observed
+% 1        0
+% 2        0
+% 3        0
+% 4        0
+% 5        0
+% 6        0
+%
+% Description:
+% 
+%      �zinc� is a data frame, with some variables observed on all
+%      subjects, and some variables not.  The outcome variable is ec01 (renamed to survival_status),
+%      indicating esophageal cancer or not at time futime01 (renamed to survival_time).  The zinc
+%      variables are in zncent (continuous), znqt (ordinal zinc
+%      quartiles), or znquartiles (factor variable notating quartiles of
+%      zinc)
+% 
+%      attributes: 'id8', 'agestr', 'zincset' and 'observed' has been removed
+% Usage:
+% 
+%       data(zinc) 
+%      
+% Format:
+% 
+%      See nested.coxph for example of using this dataset.
+% 
+% Source:
+% 
+%      Steven D. Mark
+% 
+% References:
+% 
+%      Christian C. Abnet, Barry Lai, You-Lin Qiao, Stefan Vogt, Xian-Mao
+%      Luo, Philip R. Taylor, Zhi-Wei Dong, Steven D. Mark, Sanford M.
+%      Dawsey.  Zinc concentration in esophageal biopsies measured by
+%      X-ray fluorescence and cancer risk. Journal of the National Cancer
+%      Institute, 2005; 97(4) 301-306
+% 
+@relation zinc
+
+@attribute sex {Female,Male}
+@attribute agepill numeric
+@attribute smoke {Never,Ever}
+@attribute drink {Never,Ever}
+@attribute anyhist {'No Family History','Family History'}
+@attribute basehist {Normal,Esophagitis,'Mild Dysplasia','Moderate Dysplasia','Severe Dysplasia',NOS,CIS}
+@attribute dysp1 numeric
+@attribute dysp2 numeric
+@attribute mildysp {'Worst isn\'t mild','Mild Dysplasia'}
+@attribute moddysp {'Worst isn\'t moderate','Moderate Dysplasia'}
+@attribute sevdysp {'Worst isn\'t severe','Severe Dysplasia'}
+@attribute survival_status numeric
+@attribute survival_time numeric
+@attribute pcent numeric
+@attribute scent numeric
+@attribute cacent numeric
+@attribute fecent numeric
+@attribute nicent numeric
+@attribute cucent numeric
+@attribute zncent numeric
+@attribute pqt numeric
+@attribute sqt numeric
+@attribute caqt numeric
+@attribute feqt numeric
+@attribute niqt numeric
+@attribute cuqt numeric
+@attribute znqt numeric
+@attribute pq1 numeric
+@attribute pq2 numeric
+@attribute pq3 numeric
+@attribute pq4 numeric
+@attribute sq1 numeric
+@attribute sq2 numeric
+@attribute sq3 numeric
+@attribute sq4 numeric
+@attribute caq1 numeric
+@attribute caq2 numeric
+@attribute caq3 numeric
+@attribute caq4 numeric
+@attribute feq1 numeric
+@attribute feq2 numeric
+@attribute feq3 numeric
+@attribute feq4 numeric
+@attribute niq1 numeric
+@attribute niq2 numeric
+@attribute niq3 numeric
+@attribute niq4 numeric
+@attribute cuq1 numeric
+@attribute cuq2 numeric
+@attribute cuq3 numeric
+@attribute cuq4 numeric
+@attribute znq1 numeric
+@attribute znq2 numeric
+@attribute znq3 numeric
+@attribute znq4 numeric
+@attribute stdagepill numeric
+@attribute znquartiles {Q1,Q2,Q3,Q4}
+
+@data
+Male,61,Ever,Ever,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1.272727,?
+Female,58,Never,Never,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,4296,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0.727273,?
+Female,63,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,3565,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1.636364,?
+Female,53,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-0.181818,?
+Male,43,Ever,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-2,?
+Male,43,Ever,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,3404,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-2,?
+Male,55,Never,Ever,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0.181818,?
+Female,36,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-3.272727,?
+Female,48,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,2949,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-1.090909,?
+Male,46,Never,Ever,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-1.454545,?
+Male,58,Ever,Ever,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,3911,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0.727273,?
+Male,57,Ever,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,2157,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0.545455,?
+Male,56,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0.363636,?
+Female,64,Never,Never,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5514,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1.818182,?
+Female,52,Never,Ever,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-0.363636,?
+Male,47,Ever,Never,?,'Mild Dysplasia',3,1,'Mild Dysplasia','Worst isn\'t moderate','Worst isn\'t severe',1,2933,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-1.272727,?
+Female,60,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1.090909,?
+Female,47,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,1948,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-1.272727,?
+Female,49,Never,Never,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-0.909091,?
+Female,43,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-2,?
+Female,53,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,4022,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-0.181818,?
+Female,46,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-1.454545,?
+Female,68,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,2.545455,?
+Female,65,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,750,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,2,?
+Female,46,Never,Never,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-1.454545,?
+Male,43,Never,Ever,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-2,?
+Female,47,Never,Never,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-1.272727,?
+Female,53,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',1,5930,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-0.181818,?
+Female,49,Never,Never,?,Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,4309,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,-0.909091,?
+Female,56,Never,Ever,?,Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,3033,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0.363636,?
+Female,52,Never,Never,'No Family History','Mild Dysplasia',3,1,'Mild Dysplasia','Worst isn\'t moderate','Worst isn\'t severe',1,1046,-0.29489,-0.090562,0.73589,0.770953,0.141292,0.290144,1.301674,2,2,3,4,3,3,3,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,1,0,-0.363636,Q3
+Male,56,Never,Never,'Family History','Severe Dysplasia',3,1,'Worst isn\'t mild','Worst isn\'t moderate','Severe Dysplasia',0,1233,2.620473,0.11158,-0.011742,-0.041613,-1.03794,0.657721,0.522124,4,3,2,2,1,3,3,0,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0.363636,Q3
+Male,56,Never,Never,'No Family History',Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,1.530286,1.28936,3.507007,0.005975,0.456438,-0.855015,3.877521,4,4,4,3,3,1,4,0,0,0,1,0,0,0,1,0,0,0,1,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0.363636,Q4
+Male,55,Ever,Ever,'No Family History','Mild Dysplasia',3,1,'Mild Dysplasia','Worst isn\'t moderate','Worst isn\'t severe',0,5082,0.854311,0.321583,3.082788,-0.005972,-0.106184,1.540247,1.841679,3,4,4,2,2,4,3,0,0,1,0,0,0,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0.181818,Q3
+Female,60,Never,Never,'Family History',Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',1,1064,-1.093355,-0.590772,-1.621084,-0.41175,-0.897257,-0.08182,-0.864133,1,1,1,1,1,2,1,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,1.090909,Q1
+Female,55,Never,Never,'No Family History','Severe Dysplasia',3,1,'Worst isn\'t mild','Worst isn\'t moderate','Severe Dysplasia',1,4370,2.458326,-0.023732,2.344896,1.174591,-0.11467,-0.849379,-0.438587,4,2,4,4,2,1,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0.181818,Q1
+Female,56,Never,Never,'No Family History',Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',1,3313,-1.124907,-0.412281,-0.658949,-0.495917,-0.725711,-0.943437,-0.603997,1,1,2,1,2,1,1,1,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0.363636,Q1
+Male,53,Ever,Ever,'No Family History',Esophagitis,2,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,1.259546,0.631631,-0.939892,0.780568,17.798292,1.43383,2.071437,3,4,2,4,4,4,4,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,-0.181818,Q4
+Female,42,Never,Ever,'Family History',Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,-1.233719,-0.551778,-1.4326,-0.264379,-0.629036,-0.252865,-0.109922,1,1,1,2,2,2,2,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,-2.181818,Q2
+Female,59,Never,Never,'Family History','Mild Dysplasia',3,1,'Mild Dysplasia','Worst isn\'t moderate','Worst isn\'t severe',1,1067,0.018874,-0.024433,-0.877479,-0.244232,0.903981,-0.94953,-1.292843,3,2,2,2,3,1,1,0,0,1,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0.909091,Q1
+Female,50,Never,Never,'No Family History',Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,5980,0.063294,-0.021377,-0.708473,-0.364886,0.014195,-0.069696,0.726213,3,2,2,1,3,2,3,0,0,1,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,-0.727273,Q3
+Female,50,Never,Never,'No Family History',Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',1,5294,-0.51359,-0.103899,-1.132214,-0.413798,0.219053,0.282132,0.739306,2,2,1,1,3,3,3,0,1,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,-0.727273,Q3
+Female,63,Never,Never,'No Family History',Normal,1,0,'Worst isn\'t mild','Worst isn\'t moderate','Worst isn\'t severe',0,3919,-0.962105,-0.162885,-1.504462,-0.427422,0.281847,0.428028,-1.868662,1,2,1,1,3,3,1,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,1.636364,Q1

@@ -1,0 +1,28 @@
+
+CR 0: IF Normal_Nucleoli < 3.50 AND Marginal_Adhesion < 3.50 AND Mitoses < 1.50 AND Bare_Nuclei < 4.50 THEN class = benign (p=362, n=4, P=412, N=217)
+
+CR 1: IF Normal_Nucleoli < 3.50 AND Marginal_Adhesion < 3.50 AND Mitoses < 1.50 AND Bare_Nuclei < 7.50 THEN class = benign (p=368, n=5, P=412, N=217)
+
+CR 2: IF Cell_Size_Uniformity < 1.50 AND Normal_Nucleoli < 3.50 THEN class = benign (p=337, n=1, P=412, N=217)
+
+CR 3: IF Cell_Shape_Uniformity < 2.50 AND Clump_Thickness < 5.50 AND Bland_Chromatin < 7.50 THEN class = benign (p=354, n=1, P=412, N=217)
+
+CR 4: IF Bland_Chromatin < 3.50 AND Clump_Thickness < 6.50 AND Marginal_Adhesion < 5.50 AND Normal_Nucleoli < 8.00 THEN class = benign (p=386, n=6, P=412, N=217)
+
+CR 5: IF Clump_Thickness < 6.50 AND Mitoses < 1.50 AND Cell_Shape_Uniformity < 7.50 AND Normal_Nucleoli < 9.50 AND Marginal_Adhesion < 9.50 THEN class = benign (p=393, n=30, P=412, N=217)
+
+CR 6: IF Cell_Shape_Uniformity < 4.50 AND Bare_Nuclei < 7.50 AND Single_Epi_Cell_Size < 4.50 AND Clump_Thickness < 9.00 AND Cell_Size_Uniformity < 5.00 THEN class = benign (p=385, n=10, P=412, N=217)
+
+CR 7: IF Cell_Size_Uniformity >= 3.50 AND Bland_Chromatin >= 2.50 THEN class = malignant (p=178, n=9, P=217, N=412)
+
+CR 8: IF Cell_Size_Uniformity >= 3.50 AND Cell_Shape_Uniformity >= 2.50 THEN class = malignant (p=181, n=11, P=217, N=412)
+
+CR 9: IF Cell_Shape_Uniformity >= 4.50 AND Bland_Chromatin >= 1.50 THEN class = malignant (p=158, n=7, P=217, N=412)
+
+CR 10: IF Cell_Shape_Uniformity >= 3.50 AND Cell_Size_Uniformity >= 2.50 AND Bland_Chromatin >= 1.50 THEN class = malignant (p=183, n=12, P=217, N=412)
+
+CR 11: IF Bare_Nuclei >= 5.50 AND Cell_Shape_Uniformity >= 1.50 THEN class = malignant (p=148, n=5, P=217, N=412)
+
+CR 12: IF Bland_Chromatin >= 3.50 AND Cell_Shape_Uniformity >= 1.50 AND Clump_Thickness >= 1.50 AND Single_Epi_Cell_Size >= 1.50 THEN class = malignant (p=174, n=9, P=217, N=412)
+
+CR 13: IF Bare_Nuclei >= 2.50 AND Clump_Thickness >= 3.50 AND Bland_Chromatin >= 1.50 THEN class = malignant (p=174, n=11, P=217, N=412)

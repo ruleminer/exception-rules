@@ -1,0 +1,32 @@
+
+CR 0: IF ALBUMIN < 2.65 THEN class = DIE (p=7, n=0, P=29, N=110)
+
+CR 1: IF ASCITES = {yes} AND SGOT < 84.50 AND AGE < 61.00 THEN class = DIE (p=10, n=0, P=29, N=110)
+
+CR 2: IF VARICES = {yes} AND AGE < 50.50 AND AGE >= 39.50 THEN class = DIE (p=9, n=0, P=29, N=110)
+
+CR 3: IF PROTIME < 44.50 AND MALAISE = {yes} AND AGE >= 32.50 THEN class = DIE (p=10, n=0, P=29, N=110)
+
+CR 4: IF SPIDERS = {yes} AND SEX = {female} AND AGE >= 33.00 AND AGE < 63.00 AND ANTIVIRALS = {no} THEN class = DIE (p=18, n=10, P=29, N=110)
+
+CR 5: IF ALK_PHOSPHATE >= 236.50 AND AGE >= 22.50 THEN class = DIE (p=2, n=0, P=29, N=110)
+
+CR 6: IF ALBUMIN >= 3.85 AND SPIDERS = {no} THEN class = LIVE (p=56, n=0, P=110, N=29)
+
+CR 7: IF ALBUMIN >= 3.85 AND BILIRUBIN < 1.80 AND BILIRUBIN >= 0.65 THEN class = LIVE (p=61, n=0, P=110, N=29)
+
+CR 8: IF AGE < 29.00 THEN class = LIVE (p=22, n=0, P=110, N=29)
+
+CR 9: IF FATIGUE = {no} AND VARICES = {no} AND BILIRUBIN >= 0.45 THEN class = LIVE (p=41, n=0, P=110, N=29)
+
+CR 10: IF SEX = {male} THEN class = LIVE (p=13, n=0, P=110, N=29)
+
+CR 11: IF ALBUMIN >= 3.65 AND BILIRUBIN >= 0.65 AND VARICES = {no} AND ALK_PHOSPHATE < 268.00 THEN class = LIVE (p=55, n=1, P=110, N=29)
+
+CR 12: IF HISTOLOGY = {no} AND BILIRUBIN < 2.25 AND BILIRUBIN >= 0.65 THEN class = LIVE (p=59, n=0, P=110, N=29)
+
+CR 13: IF HISTOLOGY = {no} AND AGE < 50.50 THEN class = LIVE (p=57, n=3, P=110, N=29)
+
+CR 14: IF PROTIME >= 50.50 AND ALBUMIN >= 2.75 THEN class = LIVE (p=49, n=2, P=110, N=29)
+
+CR 15: IF ASCITES = {no} AND VARICES = {no} AND SGOT >= 28.50 THEN class = LIVE (p=79, n=8, P=110, N=29)

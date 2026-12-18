@@ -1,0 +1,40 @@
+@relation R_data_frame
+
+@attribute AGE numeric
+@attribute SEX {male,female}
+@attribute STEROID {no,yes}
+@attribute ANTIVIRALS {no,yes}
+@attribute FATIGUE {no,yes}
+@attribute MALAISE {no,yes}
+@attribute ANOREXIA {no,yes}
+@attribute LIVER_BIG {no,yes}
+@attribute LIVER_FIRM {no,yes}
+@attribute SPLEEN_PALPABLE {no,yes}
+@attribute SPIDERS {no,yes}
+@attribute ASCITES {no,yes}
+@attribute VARICES {no,yes}
+@attribute BILIRUBIN numeric
+@attribute ALK_PHOSPHATE numeric
+@attribute SGOT numeric
+@attribute ALBUMIN numeric
+@attribute PROTIME numeric
+@attribute HISTOLOGY {no,yes}
+@attribute class {DIE,LIVE}
+
+@data
+23,female,yes,no,no,no,no,yes,no,no,no,no,no,1,?,?,?,?,no,LIVE
+39,female,no,yes,no,no,no,no,yes,no,no,no,no,1.3,78,30,4.4,85,no,LIVE
+32,female,yes,yes,yes,no,no,yes,yes,no,yes,no,no,1,59,249,3.7,54,no,LIVE
+38,female,yes,no,no,no,no,yes,no,no,no,no,no,0.7,53,42,4.1,85,yes,LIVE
+28,female,no,no,yes,yes,yes,yes,yes,no,no,no,no,1.6,44,123,4,46,no,LIVE
+42,female,no,no,yes,yes,yes,yes,no,yes,yes,no,yes,4.6,?,55,3.3,?,yes,DIE
+59,female,no,no,yes,yes,no,yes,yes,yes,yes,no,no,1.5,107,157,3.6,38,yes,DIE
+40,female,no,yes,yes,yes,yes,no,yes,no,no,no,no,0.6,40,69,4.2,67,yes,LIVE
+48,female,no,no,yes,yes,no,yes,yes,no,yes,yes,yes,4.8,123,157,2.7,31,yes,DIE
+27,female,no,no,yes,no,no,yes,yes,no,no,no,no,2.4,168,227,3,66,yes,LIVE
+54,female,no,yes,no,no,no,no,yes,no,no,no,no,1,155,225,3.6,67,yes,LIVE
+36,female,no,no,no,no,no,yes,no,no,no,no,no,1.1,141,75,3.3,?,yes,LIVE
+37,female,no,no,yes,no,no,yes,no,no,yes,no,no,0.9,?,231,4.3,?,yes,LIVE
+38,female,no,no,no,no,no,yes,yes,no,no,no,no,0.4,243,49,3.8,90,yes,DIE
+51,female,yes,no,yes,no,no,yes,yes,yes,yes,no,yes,1,?,20,3,63,yes,LIVE
+61,female,no,no,yes,yes,no,no,yes,no,yes,no,no,0.8,75,20,4.1,?,yes,LIVE

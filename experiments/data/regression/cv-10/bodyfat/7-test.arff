@@ -1,0 +1,170 @@
+% 
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+% 
+% Bodyfat treated as the class attribute.
+% 
+% As used by Kilpatrick, D. & Cameron-Jones, M. (1998). Numeric prediction
+% using instance-based learning with encoding length selection. In Progress
+% in Connectionist-Based Information Systems. Singapore: Springer-Verlag.
+% 
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+% 
+% Short Summary:
+% Lists estimates of the percentage of body fat determined by underwater
+% weighing and various body circumference measurements for 252 men.
+% 
+% Classroom use of this data set:
+% This data set can be used to illustrate multiple regression techniques.
+% Accurate measurement of body fat is inconvenient/costly and it is 
+% desirable to have easy methods of estimating body fat that are not
+% inconvenient/costly.
+% 
+% More Details:
+% A variety of popular health books suggest that the readers assess their
+% health, at least in part, by estimating their percentage of body fat. In
+% Bailey (1994), for instance, the reader can estimate body fat from tables
+% using their age and various skin-fold measurements obtained by using a
+% caliper. Other texts give predictive equations for body fat using body 
+% circumference measurements (e.g. abdominal circumference) and/or skin-fold
+% measurements. See, for instance, Behnke and Wilmore (1974), pp. 66-67;
+% Wilmore (1976), p. 247; or Katch and McArdle (1977), pp. 120-132).
+% 
+% Percentage of body fat for an individual can be estimated once body density
+% has been determined. Folks (e.g. Siri (1956)) assume that the body consists
+% of two components - lean body tissue and fat tissue. Letting
+% 
+% D = Body Density (gm/cm^3)
+% A = proportion of lean body tissue
+% B = proportion of fat tissue (A+B=1)
+% a = density of lean body tissue (gm/cm^3)
+% b = density of fat tissue (gm/cm^3)
+% 
+% we have
+% 
+% D = 1/[(A/a) + (B/b)]
+% 
+% solving for B we find
+% 
+% B = (1/D)*[ab/(a-b)] - [b/(a-b)].
+% 
+% Using the estimates a=1.10 gm/cm^3 and b=0.90 gm/cm^3 (see Katch and McArdle
+% (1977), p. 111 or Wilmore (1976), p. 123) we come up with "Siri's equation":
+% 
+% Percentage of Body Fat (i.e. 100*B) = 495/D - 450.
+% 
+% Volume, and hence body density, can be accurately measured a variety of ways.
+% The technique of underwater weighing "computes body volume as the difference
+% between body weight measured in air and weight measured during water
+% submersion. In other words, body volume is equal to the loss of weight in
+% water with the appropriate temperature correction for the water's density"
+% (Katch and McArdle (1977), p. 113). Using this technique,
+% 
+% Body Density = WA/[(WA-WW)/c.f. - LV]
+% 
+% where
+% 
+% WA = Weight in air (kg)
+% WW = Weight in water (kg)
+% c.f. = Water correction factor (=1 at 39.2 deg F as one-gram of water
+%        occupies exactly one cm^3 at this temperature, =.997 at 76-78 deg F)
+% LV = Residual Lung Volume (liters)
+% 
+% (Katch and McArdle (1977), p. 115). Other methods of determining body volume
+% are given in Behnke and Wilmore (1974), p. 22 ff.
+% 
+% 
+% The variables listed below, from left to right, are:
+% 
+%  Density determined from underwater weighing
+%  Percent body fat from Siri's (1956) equation
+%  Age (years)
+%  Weight (lbs)
+%  Height (inches)
+%  Neck circumference (cm)
+%  Chest circumference (cm)
+%  Abdomen 2 circumference (cm)
+%  Hip circumference (cm)
+%  Thigh circumference (cm)
+%  Knee circumference (cm)
+%  Ankle circumference (cm)
+%  Biceps (extended) circumference (cm)
+%  Forearm circumference (cm)
+%  Wrist circumference (cm)
+% 
+% (Measurement standards are apparently those listed in Benhke and Wilmore
+% (1974), pp. 45-48 where, for instance, the abdomen 2 circumference is 
+% measured "laterally, at the level of the iliac crests, and anteriorly, at
+% the umbilicus".)
+% 
+% These data are used to produce the predictive equations for lean
+% body weight given in the abstract "Generalized body composition prediction
+% equation for men using simple measurement techniques", K.W. Penrose, A.G.
+% Nelson, A.G. Fisher, FACSM, Human Performance Research Center, Brigham Young
+% University, Provo, Utah  84602 as listed in _Medicine and Science in Sports
+% and Exercise_, vol. 17, no. 2, April 1985, p. 189. (The predictive equations
+% were obtained from the first 143 of the 252 cases that are listed below).
+% The data were generously supplied by Dr. A. Garth Fisher who gave permission to 
+% freely distribute the data and use for non-commercial purposes. 
+%     
+% 
+% References:
+% 
+% Bailey, Covert (1994). _Smart Exercise: Burning Fat, Getting Fit_,
+% Houghton-Mifflin Co., Boston, pp. 179-186.
+% 
+% Behnke, A.R. and Wilmore, J.H. (1974). _Evaluation and Regulation of Body
+% Build and Composition_, Prentice-Hall, Englewood Cliffs, N.J.
+% 
+% Siri, W.E. (1956), "Gross composition of the body", in _Advances in 
+% Biological and Medical Physics_, vol. IV, edited by J.H. Lawrence and C.A.
+% Tobias, Academic Press, Inc., New York.
+% 
+% Katch, Frank and McArdle, William (1977). _Nutrition, Weight Control, and
+% Exercise_, Houghton Mifflin Co., Boston.
+% 
+% Wilmore, Jack (1976). _Athletic Training and Physical Fitness: Physiological
+% Principles of the Conditioning Process_, Allyn and Bacon, Inc., Boston.
+% 
+@relation 'bodyfat.names'
+@attribute Density numeric
+@attribute Age numeric
+@attribute Weight numeric
+@attribute Height numeric
+@attribute Neck numeric
+@attribute Chest numeric
+@attribute Abdomen numeric
+@attribute Hip numeric
+@attribute Thigh numeric
+@attribute Knee numeric
+@attribute Ankle numeric
+@attribute Biceps numeric
+@attribute Forearm numeric
+@attribute Wrist numeric
+@attribute class numeric
+
+@data
+1.0751,26,184.75,72,37.4,101.8,86.4,101.2,60.1,37.3,22.8,32.4,29,18.2,10.4
+1.0584,32,148.75,70,35.5,86.7,80.0,93.4,54.9,36.2,22.1,29.8,26,17.1,17.7
+1.0258,50,203.0,67,40.2,114.8,108.1,102.5,61.3,41.1,24.7,34.1,31,18.3,32.6
+1.0217,45,262.75,68,43.2,128.3,126.2,125.6,72.5,39.6,26.6,36.4,32,21.4,34.5
+1.0269,41,212.0,71,41.5,106.6,104.3,106.0,65.0,40.2,23.0,35.8,31,18.8,32.0
+1.0814,39,125.25,68,31.5,85.1,76.0,88.2,50.0,34.7,21.0,26.1,23,16.1,7.7
+1.0665,39,148.5,71,34.6,89.8,79.5,92.7,52.7,37.5,21.9,28.8,26,17.9,5.6
+1.0848,49,152.75,73,35.1,93.3,79.6,91.6,52.6,37.6,22.6,38.5,27,18.5,6.3
+1.0264,57,205.5,70,40.1,105.3,105.5,108.3,65.0,41.2,24.7,35.3,31,18.4,32.3
+1.0382,64,150.25,67,38.1,97.1,89.0,96.9,54.8,38.0,22.0,29.9,25,17.7,26.8
+1.0785,47,184.25,74,37.3,99.6,88.8,101.4,57.4,39.6,24.6,30.3,27,17.8,9.0
+1.0578,43,165.5,68,31.1,93.1,87.3,96.6,54.7,39.0,24.8,31.0,29,18.8,18.0
+1.0623,47,151.5,66,36.9,94.0,86.1,95.2,58.1,36.5,22.1,30.6,27,17.6,16.0
+1.0398,50,157.0,66,37.8,100.4,89.4,92.3,56.1,35.6,20.5,33.6,29,17.3,26.1
+1.0664,24,156.0,70,35.7,92.7,81.9,95.3,56.4,36.5,22.0,33.5,28,17.3,14.2
+1.061,27,156.75,67,37.9,94.0,88.2,95.2,56.8,37.4,22.8,30.6,28,17.9,16.5
+1.0653,33,196.0,73,38.5,103.8,95.6,105.1,61.4,40.6,25.0,31.3,29,19.1,14.6
+1.0603,36,176.25,71,38.7,98.2,90.3,99.9,59.2,37.7,21.5,32.4,28,17.8,16.9
+1.0794,40,167.5,71,39.4,89.5,83.7,98.1,57.3,39.7,22.6,32.9,29,18.2,8.6
+1.0624,42,193.5,70,40.7,104.9,94.1,102.7,60.6,38.6,24.7,34.0,30,18.7,15.9
+1.0411,42,180.0,68,38.5,101.6,96.6,100.6,61.1,38.4,24.1,32.9,29,18.8,25.5
+1.0373,49,216.25,74,40.2,115.6,104.0,109.0,63.7,40.3,23.2,36.8,31,18.9,27.2
+1.0543,49,168.25,71,38.3,98.3,89.7,99.1,56.3,38.8,23.0,29.5,27,18.6,19.5
+1.0601,56,167.75,68,37.4,98.6,93.0,97.0,55.4,38.8,23.2,32.4,29,19.0,17.0
+1.0399,72,190.75,70,38.9,108.3,101.3,97.8,56.0,41.6,22.7,30.5,29,19.8,26.0

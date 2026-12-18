@@ -1,0 +1,112 @@
+
+CR 0: IF peritoneum = {yes} AND sex = {male} AND liver = {no} AND bone = {no} AND lung = {no} THEN class = bladder (p=2, n=7, P=2, N=303)
+
+CR 1: IF axillar = {yes} AND sex = {female} AND abdominal = {no} AND brain = {no} THEN class = breast (p=16, n=0, P=22, N=283)
+
+CR 2: IF sex = {female} AND age = {30-59} AND histologic-type = {adeno} AND brain = {no} THEN class = breast (p=17, n=53, P=22, N=283)
+
+CR 3: IF axillar = {yes} AND mediastinum = {no} AND abdominal = {no} AND histologic-type = {adeno} THEN class = breast (p=15, n=1, P=22, N=283)
+
+CR 4: IF abdominal = {yes} AND age = {30-59} AND peritoneum = {no} AND sex = {female} AND pleura = {no} THEN class = cervix uteri (p=2, n=6, P=2, N=303)
+
+CR 5: IF liver = {yes} AND histologic-type = {adeno} AND bone = {no} AND skin = {no} AND axillar = {no} THEN class = colon (p=8, n=48, P=12, N=293)
+
+CR 6: IF bone = {no} AND neck = {no} AND axillar = {no} AND mediastinum = {no} AND skin = {no} THEN class = colon (p=10, n=115, P=12, N=293)
+
+CR 7: IF sex = {female} AND histologic-type = {adeno} AND axillar = {no} AND supraclavicular = {no} AND brain = {no} THEN class = corpus uteri (p=5, n=86, P=5, N=300)
+
+CR 8: IF lung = {yes} AND age = {>=60} AND abdominal = {no} AND bone = {no} AND sex = {female} THEN class = duoden and sm.int (p=1, n=4, P=1, N=304)
+
+CR 9: IF sex = {male} AND peritoneum = {no} AND bone = {no} AND pleura = {no} AND brain = {no} THEN class = esophagus (p=5, n=53, P=8, N=297)
+
+CR 10: IF age = {30-59} AND peritoneum = {no} AND pleura = {no} AND mediastinum = {no} AND axillar = {no} THEN class = esophagus (p=6, n=59, P=8, N=297)
+
+CR 11: IF age = {>=60} AND sex = {female} AND liver = {yes} AND histologic-type = {adeno} AND bone = {no} THEN class = gallbladder (p=10, n=12, P=15, N=290)
+
+CR 12: IF sex = {female} AND supraclavicular = {no} AND axillar = {no} AND skin = {no} AND bone-marrow = {no} THEN class = gallbladder (p=15, n=98, P=15, N=290)
+
+CR 13: IF neck = {yes} AND supraclavicular = {no} AND bone = {no} AND peritoneum = {no} THEN class = head and neck (p=15, n=2, P=18, N=287)
+
+CR 14: IF neck = {yes} AND axillar = {no} AND mediastinum = {no} AND skin = {no} AND peritoneum = {no} THEN class = head and neck (p=18, n=6, P=18, N=287)
+
+CR 15: IF lung = {yes} AND bone = {yes} AND sex = {male} AND histologic-type = {adeno} AND brain = {no} THEN class = kidney (p=5, n=0, P=22, N=283)
+
+CR 16: IF lung = {yes} AND liver = {no} AND supraclavicular = {no} AND skin = {no} AND neck = {no} THEN class = kidney (p=10, n=20, P=22, N=283)
+
+CR 17: IF bone = {yes} AND sex = {male} AND liver = {no} AND neck = {no} AND skin = {no} THEN class = kidney (p=11, n=19, P=22, N=283)
+
+CR 18: IF liver = {no} AND neck = {no} AND axillar = {no} AND skin = {no} AND bone-marrow = {no} THEN class = kidney (p=20, n=121, P=22, N=283)
+
+CR 19: IF histologic-type = {adeno} AND axillar = {no} AND pleura = {no} AND neck = {no} AND bone-marrow = {no} THEN class = kidney (p=16, n=108, P=22, N=283)
+
+CR 20: IF liver = {no} AND histologic-type = {adeno} AND supraclavicular = {no} AND axillar = {no} AND brain = {no} THEN class = liver (p=5, n=83, P=6, N=299)
+
+CR 21: IF histologic-type = {anaplastic} AND age = {<30} THEN class = liver (p=1, n=0, P=6, N=299)
+
+CR 22: IF mediastinum = {yes} AND degree-of-diffe = {poorly} AND abdominal = {no} AND neck = {no} THEN class = lung (p=21, n=1, P=76, N=229)
+
+CR 23: IF mediastinum = {yes} AND degree-of-diffe = {poorly} AND lung = {no} AND liver = {no} AND neck = {no} THEN class = lung (p=17, n=0, P=76, N=229)
+
+CR 24: IF mediastinum = {yes} AND degree-of-diffe = {poorly} AND lung = {no} AND peritoneum = {no} THEN class = lung (p=25, n=3, P=76, N=229)
+
+CR 25: IF mediastinum = {yes} AND lung = {no} AND sex = {male} AND neck = {no} THEN class = lung (p=25, n=3, P=76, N=229)
+
+CR 26: IF mediastinum = {yes} AND neck = {no} THEN class = lung (p=44, n=30, P=76, N=229)
+
+CR 27: IF degree-of-diffe = {poorly} AND histologic-type = {epidermoid} AND neck = {no} THEN class = lung (p=10, n=0, P=76, N=229)
+
+CR 28: IF degree-of-diffe = {poorly} AND sex = {male} AND neck = {no} AND liver = {no} AND supraclavicular = {no} THEN class = lung (p=14, n=1, P=76, N=229)
+
+CR 29: IF histologic-type = {epidermoid} AND lung = {no} AND age = {30-59} AND peritoneum = {no} AND sex = {male} THEN class = lung (p=11, n=6, P=76, N=229)
+
+CR 30: IF sex = {male} AND age = {30-59} AND neck = {no} AND abdominal = {no} AND peritoneum = {no} THEN class = lung (p=26, n=24, P=76, N=229)
+
+CR 31: IF peritoneum = {no} AND abdominal = {no} AND neck = {no} AND lung = {no} AND axillar = {no} THEN class = lung (p=36, n=43, P=76, N=229)
+
+CR 32: IF axillar = {no} THEN class = lung (p=70, n=204, P=76, N=229)
+
+CR 33: IF peritoneum = {yes} AND sex = {female} AND abdominal = {no} AND age = {30-59} AND supraclavicular = {no} THEN class = ovary (p=16, n=4, P=26, N=279)
+
+CR 34: IF peritoneum = {yes} AND sex = {female} AND liver = {no} AND supraclavicular = {no} AND bone-marrow = {no} THEN class = ovary (p=19, n=9, P=26, N=279)
+
+CR 35: IF sex = {female} AND bone = {no} AND histologic-type = {adeno} AND axillar = {no} AND brain = {no} THEN class = ovary (p=25, n=56, P=26, N=279)
+
+CR 36: IF liver = {yes} AND histologic-type = {adeno} AND degree-of-diffe = {poorly} AND bone = {no} AND age = {30-59} THEN class = pancreas (p=5, n=2, P=25, N=280)
+
+CR 37: IF liver = {yes} AND histologic-type = {adeno} AND supraclavicular = {no} AND axillar = {no} AND age = {30-59} THEN class = pancreas (p=10, n=16, P=25, N=280)
+
+CR 38: IF liver = {yes} AND histologic-type = {adeno} AND supraclavicular = {no} AND axillar = {no} AND skin = {no} THEN class = pancreas (p=19, n=40, P=25, N=280)
+
+CR 39: IF bone = {no} AND supraclavicular = {no} AND neck = {no} AND brain = {no} AND axillar = {no} THEN class = pancreas (p=23, n=117, P=25, N=280)
+
+CR 40: IF peritoneum = {yes} AND degree-of-diffe = {poorly} AND age = {<30} THEN class = pancreas (p=1, n=0, P=25, N=280)
+
+CR 41: IF sex = {male} AND histologic-type = {adeno} AND bone = {yes} AND lung = {no} AND liver = {no} THEN class = prostate (p=5, n=10, P=9, N=296)
+
+CR 42: IF sex = {male} AND histologic-type = {adeno} AND peritoneum = {no} AND pleura = {no} AND brain = {no} THEN class = prostate (p=9, n=32, P=9, N=296)
+
+CR 43: IF bone = {no} AND mediastinum = {no} AND supraclavicular = {no} AND axillar = {no} AND bone-marrow = {no} THEN class = rectum (p=5, n=125, P=5, N=300)
+
+CR 44: IF histologic-type = {epidermoid} AND supraclavicular = {yes} AND bone = {yes} AND skin = {no} AND neck = {yes} THEN class = salivary glands (p=2, n=0, P=2, N=303)
+
+CR 45: IF age = {<30} AND histologic-type = {adeno} AND skin = {no} THEN class = stomach (p=5, n=4, P=35, N=270)
+
+CR 46: IF degree-of-diffe = {well} AND histologic-type = {adeno} AND bone = {no} AND peritoneum = {no} AND brain = {no} THEN class = stomach (p=5, n=5, P=35, N=270)
+
+CR 47: IF degree-of-diffe = {well} AND histologic-type = {adeno} AND bone = {no} AND skin = {no} AND brain = {no} THEN class = stomach (p=10, n=17, P=35, N=270)
+
+CR 48: IF abdominal = {yes} AND mediastinum = {no} AND liver = {no} AND age = {30-59} AND bone = {no} THEN class = stomach (p=5, n=7, P=35, N=270)
+
+CR 49: IF abdominal = {yes} AND mediastinum = {no} AND pleura = {no} AND bone-marrow = {no} AND skin = {no} THEN class = stomach (p=13, n=35, P=35, N=270)
+
+CR 50: IF histologic-type = {adeno} AND sex = {male} AND pleura = {no} AND neck = {no} AND skin = {no} THEN class = stomach (p=14, n=35, P=35, N=270)
+
+CR 51: IF supraclavicular = {yes} AND liver = {no} AND skin = {no} AND brain = {no} AND pleura = {no} THEN class = stomach (p=8, n=27, P=35, N=270)
+
+CR 52: IF degree-of-diffe = {fairly} AND lung = {yes} AND pleura = {yes} THEN class = testis (p=1, n=0, P=1, N=304)
+
+CR 53: IF bone = {yes} AND lung = {yes} AND pleura = {no} AND sex = {female} AND supraclavicular = {no} THEN class = thyroid (p=5, n=1, P=13, N=292)
+
+CR 54: IF bone = {yes} AND mediastinum = {no} AND supraclavicular = {no} AND pleura = {no} AND peritoneum = {no} THEN class = thyroid (p=9, n=30, P=13, N=292)
+
+CR 55: IF abdominal = {no} AND mediastinum = {yes} AND age = {30-59} AND brain = {no} AND peritoneum = {no} THEN class = thyroid (p=4, n=18, P=13, N=292)

@@ -1,0 +1,10 @@
+
+CR 0: IF wage-increase-first-year >= 4.15 THEN class = good (p=21, n=1, P=33, N=18)
+
+CR 1: IF statutory-holidays >= 12.00 AND wage-increase-first-year >= 2.40 THEN class = good (p=12, n=0, P=33, N=18)
+
+CR 2: IF wage-increase-second-year >= 2.50 THEN class = good (p=28, n=10, P=33, N=18)
+
+CR 3: IF pension = {none} THEN class = bad (p=10, n=0, P=18, N=33)
+
+CR 4: IF wage-increase-first-year <= 2.65 AND working-hours >= 35.00 THEN class = bad (p=11, n=1, P=18, N=33)

@@ -1,0 +1,44 @@
+
+CR 0: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad != right-upper and deg-malig <= 2.5
+
+CR 1: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad != right-upper and deg-malig > 2.5
+
+CR 2: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad = right-upper and age <= 55.5
+
+CR 3: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and breast-quad = right-upper and age > 55.5
+
+CR 4: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age <= 43.5
+
+CR 5: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age > 43.5 and breast != left
+
+CR 6: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age > 43.5 and breast = left
+
+CR 7: inv-nodes <= 0.5 and breast-quad = central and age <= 57 and age <= 47.5
+
+CR 8: inv-nodes <= 0.5 and breast-quad = central and age <= 57 and age > 47.5
+
+CR 9: inv-nodes <= 0.5 and breast-quad = central and age > 57
+
+CR 10: inv-nodes > 0.5 and node-caps != yes and breast-quad != right-upper and recurrence != r and age <= 37.5
+
+CR 11: inv-nodes > 0.5 and node-caps != yes and breast-quad != right-upper and recurrence != r and age > 37.5
+
+CR 12: inv-nodes > 0.5 and node-caps != yes and breast-quad != right-upper and recurrence = r and age <= 48
+
+CR 13: inv-nodes > 0.5 and node-caps != yes and breast-quad != right-upper and recurrence = r and age > 48
+
+CR 14: inv-nodes > 0.5 and node-caps != yes and breast-quad = right-upper
+
+CR 15: inv-nodes > 0.5 and node-caps = yes and age <= 44 and irradiation != no and breast-quad != left-lower
+
+CR 16: inv-nodes > 0.5 and node-caps = yes and age <= 44 and irradiation != no and breast-quad = left-lower
+
+CR 17: inv-nodes > 0.5 and node-caps = yes and age <= 44 and irradiation = no
+
+CR 18: inv-nodes > 0.5 and node-caps = yes and age > 44 and breast != right and age <= 50.5
+
+CR 19: inv-nodes > 0.5 and node-caps = yes and age > 44 and breast != right and age > 50.5
+
+CR 20: inv-nodes > 0.5 and node-caps = yes and age > 44 and breast = right and age <= 51.5
+
+CR 21: inv-nodes > 0.5 and node-caps = yes and age > 44 and breast = right and age > 51.5

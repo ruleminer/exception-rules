@@ -1,0 +1,82 @@
+
+CR 0: IF Wind <= 2.00 AND RH >= 62.00 THEN class = {0.00} [0.00, 0.00] (p=5, n=0, P=221, N=245)
+
+CR 1: IF Wind <= 2.00 AND ISI <= 8.55 AND DC >= 22.75 AND Wind >= 1.55 AND X <= 7.00 THEN class = {0.67} [-0.54, 1.88] (p=12, n=1, P=274, N=192)
+
+CR 2: IF Wind <= 2.00 AND ISI <= 8.55 AND DC >= 22.75 AND RH <= 49.50 AND RH >= 31.00 THEN class = {0.99} [-0.88, 2.86] (p=14, n=1, P=302, N=164)
+
+CR 3: IF Wind <= 2.00 AND ISI <= 8.55 AND Month >= 1.50 AND DC <= 785.55 AND Temp <= 26.15 THEN class = {2.45} [-3.69, 8.58] (p=22, n=1, P=370, N=96)
+
+CR 4: IF Wind <= 2.00 AND RH >= 46.50 AND DC >= 22.75 AND Month >= 1.50 AND DC <= 650.60 THEN class = {0.51} [-0.60, 1.61] (p=9, n=1, P=265, N=201)
+
+CR 5: IF Wind <= 2.00 AND X <= 8.50 AND FFMC <= 92.45 AND DC <= 754.80 AND Month >= 1.50 THEN class = {2.16} [-3.25, 7.57] (p=30, n=1, P=362, N=104)
+
+CR 6: IF Wind <= 2.00 AND X <= 8.50 AND Month >= 1.50 AND FFMC <= 95.15 AND FFMC >= 81.70 THEN class = {7.06} [-21.69, 35.82] (p=48, n=1, P=434, N=32)
+
+CR 7: IF ISI >= 11.05 AND DMC >= 14.80 AND Y <= 7.50 AND Temp <= 33.20 AND Wind <= 2.90 THEN class = {1.89} [-2.15, 5.93] (p=12, n=1, P=338, N=128)
+
+CR 8: IF ISI >= 11.05 AND DMC >= 14.80 AND Y <= 7.50 AND Temp <= 33.20 AND FFMC >= 89.15 THEN class = {13.99} [-58.76, 86.74] (p=105, n=1, P=455, N=11)
+
+CR 9: IF FFMC <= 84.30 AND DMC <= 8.35 AND Temp >= 5.15 AND Day <= 6.50 AND Day >= 1.50 THEN class = {0.00} [0.00, 0.00] (p=6, n=0, P=221, N=245)
+
+CR 10: IF FFMC <= 84.30 AND Month <= 11.50 AND X <= 8.50 AND X <= 7.50 AND Y <= 5.50 THEN class = {5.75} [-6.02, 17.52] (p=20, n=1, P=411, N=55)
+
+CR 11: IF DC <= 72.25 AND Temp >= 13.75 AND X <= 7.50 AND Y <= 5.50 AND Y >= 2.50 THEN class = {0.00} [0.00, 0.00] (p=11, n=0, P=221, N=245)
+
+CR 12: IF DC <= 72.25 AND DC >= 16.00 AND X <= 4.50 AND DMC >= 7.30 AND FFMC >= 83.95 THEN class = {0.40} [-1.03, 1.83] (p=13, n=1, P=274, N=192)
+
+CR 13: IF DC <= 72.25 AND DC >= 16.00 AND FFMC >= 78.30 AND DMC <= 26.80 AND DMC >= 3.90 THEN class = {3.76} [-6.82, 14.35] (p=33, n=1, P=404, N=62)
+
+CR 14: IF RH >= 78.50 AND ISI <= 13.60 AND X >= 3.50 AND X <= 8.50 AND Month <= 8.50 THEN class = {0.22} [-0.39, 0.83] (p=8, n=1, P=243, N=223)
+
+CR 15: IF FFMC <= 86.25 AND X >= 3.50 AND Month >= 1.50 AND FFMC <= 86.05 AND DC >= 16.00 THEN class = {7.78} [-10.00, 25.56] (p=35, n=1, P=420, N=46)
+
+CR 16: IF FFMC <= 90.05 AND Wind <= 3.80 AND Temp <= 28.55 AND FFMC >= 36.05 AND Month >= 1.50 THEN class = {4.23} [-12.11, 20.58] (p=40, n=1, P=415, N=51)
+
+CR 17: IF FFMC <= 90.05 AND FFMC >= 84.50 AND Wind <= 4.70 AND Y >= 2.50 AND Month <= 9.50 THEN class = {2.19} [-4.18, 8.55] (p=36, n=1, P=370, N=96)
+
+CR 18: IF FFMC <= 90.05 AND FFMC >= 84.50 AND Y >= 4.50 AND DC >= 39.25 AND FFMC >= 84.65 THEN class = {2.32} [-2.59, 7.23] (p=26, n=1, P=357, N=109)
+
+CR 19: IF FFMC <= 90.05 AND FFMC >= 84.50 AND DC >= 520.60 AND Month >= 7.50 AND DMC <= 289.25 THEN class = {2.38} [-3.77, 8.53] (p=23, n=1, P=370, N=96)
+
+CR 20: IF FFMC <= 90.05 AND FFMC >= 84.50 AND DMC <= 289.25 AND DMC <= 286.05 AND DMC <= 275.55 THEN class = {8.42} [-25.70, 42.54] (p=67, n=1, P=440, N=26)
+
+CR 21: IF ISI >= 9.30 AND ISI <= 10.50 AND Y <= 7.50 AND DMC <= 269.25 AND DMC <= 244.35 THEN class = {4.04} [-6.88, 14.96] (p=41, n=1, P=406, N=60)
+
+CR 22: IF ISI >= 9.30 AND Wind <= 5.15 AND ISI <= 10.90 AND DMC <= 269.25 AND DMC <= 244.35 THEN class = {3.91} [-6.93, 14.74] (p=42, n=1, P=406, N=60)
+
+CR 23: IF ISI >= 9.30 AND Wind <= 5.15 AND FFMC >= 88.75 AND ISI >= 9.45 AND DMC <= 269.25 THEN class = {12.65} [-57.23, 82.53] (p=114, n=1, P=453, N=13)
+
+CR 24: IF ISI >= 9.30 AND DC >= 434.25 AND ISI <= 11.05 AND Y <= 7.50 AND X <= 8.50 THEN class = {6.25} [-22.00, 34.51] (p=46, n=1, P=434, N=32)
+
+CR 25: IF FFMC <= 90.95 AND Day <= 5.50 AND X <= 7.50 AND DC >= 16.00 AND DC >= 17.45 THEN class = {8.08} [-23.18, 39.34] (p=82, n=1, P=438, N=28)
+
+CR 26: IF FFMC <= 90.95 AND ISI >= 5.05 AND Temp <= 23.20 AND FFMC >= 84.10 AND Month <= 11.00 THEN class = {7.80} [-23.26, 38.86] (p=83, n=1, P=438, N=28)
+
+CR 27: IF DC >= 809.15 AND Temp >= 10.40 AND Temp <= 19.65 AND DMC <= 288.60 AND DMC <= 286.05 THEN class = {2.29} [-1.05, 5.63] (p=8, n=1, P=334, N=132)
+
+CR 28: IF Day <= 5.50 AND Day >= 3.50 AND Month <= 11.00 AND Month <= 9.50 AND FFMC >= 72.50 THEN class = {10.34} [-54.36, 75.04] (p=132, n=1, P=453, N=13)
+
+CR 29: IF Day <= 5.50 AND FFMC <= 91.55 AND Temp <= 23.80 AND DMC >= 3.10 AND DMC >= 3.80 THEN class = {8.19} [-22.42, 38.81] (p=133, n=2, P=438, N=28)
+
+CR 30: IF Day <= 5.50 AND DC >= 693.70 AND Y <= 7.50 AND X <= 8.50 AND FFMC >= 87.70 THEN class = {14.43} [-60.79, 89.66] (p=98, n=1, P=456, N=10)
+
+CR 31: IF Day <= 5.50 AND X >= 1.50 AND Y <= 7.00 AND X <= 8.50 AND RH >= 21.50 THEN class = {9.11} [-41.38, 59.60] (p=252, n=3, P=449, N=17)
+
+CR 32: IF RH >= 50.50 AND X >= 5.50 AND Y <= 7.50 AND X <= 8.50 AND Month <= 11.00 THEN class = {9.38} [-25.64, 44.40] (p=63, n=1, P=442, N=24)
+
+CR 33: IF DMC <= 138.75 AND X <= 3.50 AND RH <= 45.50 AND Month <= 11.00 AND Month <= 9.50 THEN class = {6.05} [-19.06, 31.15] (p=71, n=1, P=430, N=36)
+
+CR 34: IF DMC <= 138.75 AND Wind <= 2.90 AND Day >= 3.50 AND Month >= 1.50 AND FFMC >= 60.80 THEN class = {6.52} [-18.16, 31.21] (p=66, n=1, P=430, N=36)
+
+CR 35: IF DMC <= 138.75 AND X <= 5.50 AND ISI >= 7.05 AND RH >= 21.50 AND Temp <= 31.85 THEN class = {7.10} [-17.45, 31.66] (p=107, n=2, P=430, N=36)
+
+CR 36: IF DMC <= 138.75 AND ISI <= 9.10 AND Temp <= 22.95 AND ISI >= 1.95 AND X >= 5.50 THEN class = {9.06} [-22.19, 40.31] (p=82, n=1, P=439, N=27)
+
+CR 37: IF ISI <= 8.05 AND DC <= 665.45 AND X >= 1.50 AND FFMC <= 92.75 AND FFMC <= 92.20 THEN class = {8.98} [-22.91, 40.88] (p=110, n=2, P=440, N=26)
+
+CR 38: IF Wind <= 3.80 AND X <= 8.50 AND RH >= 27.50 AND ISI <= 13.80 AND FFMC >= 36.05 THEN class = {7.11} [-19.20, 33.43] (p=168, n=4, P=433, N=33)
+
+CR 39: IF Temp <= 24.25 AND ISI <= 10.65 AND Y >= 3.50 AND X <= 8.50 AND ISI >= 1.95 THEN class = {7.92} [-18.26, 34.10] (p=217, n=7, P=433, N=33)
+
+CR 40: IF X <= 3.50 AND FFMC <= 95.70 AND FFMC >= 81.85 AND Temp >= 20.05 AND Month <= 9.50 THEN class = {7.94} [-15.79, 31.66] (p=74, n=3, P=430, N=36)

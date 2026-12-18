@@ -1,0 +1,192 @@
+% GBSG2 {ipred}
+%
+% The first six rows:
+%
+%   horTh age menostat tsize tgrade pnodes progrec estrec time cens
+% 1    no  70     Post    21     II      3      48     66 1814    1
+% 2   yes  56     Post    12     II      7      61     77 2018    1
+% 3   yes  58     Post    35     II      9      52    271  712    1
+% 4   yes  59     Post    17     II      4      60     29 1807    1
+% 5    no  73     Post    35     II      1      26     65  772    1
+% 6    no  32      Pre    57    III     24       0     13  448    1
+%
+% Description:
+% 
+%      A data frame containing the observations from the GBSG2 study.
+% 
+% Usage:
+% 
+%      data(GBSG2)
+%      
+% Format:
+% 
+%      This data frame contains the observations of 686 women:
+% 
+%      horTh hormonal therapy, a factor at two levels �no� and �yes�.
+% 
+%      age of the patients in years.
+% 
+%      menostat menopausal status, a factor at two levels �pre�
+%           (premenopausal) and �post� (postmenopausal).
+% 
+%      tsize tumor size (in mm).
+% 
+%      tgrade tumor grade, a ordered factor at levels �I < II < III�.
+% 
+%      pnodes number of positive nodes.
+% 
+%      progrec progesterone receptor (in fmol).
+% 
+%      estrec estrogen receptor (in fmol).
+% 
+%      survival_time (previosuly time) recurrence free survival time (in days).
+% 
+%      survival_status (previously cens) censoring indicator (0- censored, 1- event).
+% 
+% Source:
+% 
+%      <URL: http://www.blackwellpublishers.com/rss/Volumes/A162p1.htm>
+% 
+% References:
+% 
+%      M. Schumacher, G. Basert, H. Bojar, K. Huebner, M. Olschewski, W.
+%      Sauerbrei, C. Schmoor, C. Beyerle, R.L.A. Neumann and H.F.
+%      Rauschecker for the German Breast Cancer Study Group (1994),
+%      Randomized 2\times2 trial evaluating hormonal treatment and the
+%      duration of chemotherapy in node-positive breast cancer patients.
+%      _Journal of Clinical Oncology_, *12*, 2086-2093.
+% 
+%      W. Sauerbrei and P. Royston (1999). Building multivariable
+%      prognostic and diagnostic models: transformation of the predictors
+%      by using fractional polynomials. _Journal of the Royal Statistics
+%      Society Series A_, Volume *162*(1), 71-94.
+% 
+% Examples:
+% 
+%      data(GBSG2)
+%      
+%      thsum <- function(x) {
+%        ret <- c(median(x), quantile(x, 0.25), quantile(x,0.75))
+%        names(ret)[1] <- "Median"
+%        ret
+%      }
+%      
+%      t(apply(GBSG2[,c("age", "tsize", "pnodes", 
+%                       "progrec", "estrec")], 2, thsum))
+%      
+%      table(GBSG2$menostat)
+%      table(GBSG2$tgrade)
+%      table(GBSG2$horTh)
+%      
+%      # pooled Kaplan-Meier
+%      
+%      mod <- survfit(Surv(time, cens) ~ 1, data=GBSG2)
+%      # integrated Brier score
+%      sbrier(Surv(GBSG2$time, GBSG2$cens), mod)
+%      # Brier score at 5 years
+%      sbrier(Surv(GBSG2$time, GBSG2$cens), mod, btime=1825)
+%      
+%      # Nottingham prognostic index
+%      
+%      GBSG2 <- GBSG2[order(GBSG2$time),]
+%      
+%      NPI <- 0.2*GBSG2$tsize/10 + 1 + as.integer(GBSG2$tgrade)
+%      NPI[NPI < 3.4] <- 1
+%      NPI[NPI >= 3.4 & NPI <=5.4] <- 2
+%      NPI[NPI > 5.4] <- 3
+%      
+%      mod <- survfit(Surv(time, cens) ~ NPI, data=GBSG2)
+%      plot(mod)
+%      
+%      pred <- c()
+%      survs <- c()
+%      for (i in sort(unique(NPI)))
+%          survs <- c(survs, getsurv(mod[i], 1825))
+%      
+%      for (i in 1:nrow(GBSG2))
+%         pred <- c(pred, survs[NPI[i]])
+%      
+%      # Brier score of NPI at t=5 years
+%      sbrier(Surv(GBSG2$time, GBSG2$cens), pred, btime=1825)
+%      
+@relation GBSG2
+@attribute horTh {'no','yes'}
+@attribute age numeric
+@attribute menostat {'Pre','Post'}
+@attribute tsize numeric
+@attribute tgrade {'I','II','III'}
+@attribute pnodes numeric
+@attribute progrec numeric
+@attribute estrec numeric
+@attribute survival_time numeric
+@attribute survival_status numeric
+@data
+'yes',59,'Post',17,'II',4,60,29,1807,1
+'yes',71,'Post',21,'II',9,0,0,184,1
+'yes',57,'Post',35,'III',1,1490,209,1342,0
+'no',48,'Pre',30,'II',4,19,4,370,1
+'no',53,'Post',16,'III',1,1,1,420,1
+'yes',54,'Post',30,'II',6,15,81,1036,1
+'no',40,'Pre',22,'II',2,13,18,758,0
+'no',55,'Post',40,'I',2,64,81,1976,0
+'no',53,'Post',25,'II',2,54,58,1729,0
+'no',50,'Pre',30,'II',1,183,243,550,1
+'no',50,'Post',52,'II',1,0,0,350,1
+'no',39,'Pre',30,'III',1,0,0,1434,0
+'yes',47,'Pre',35,'III',17,14,3,357,1
+'yes',62,'Post',25,'II',1,35,185,229,0
+'no',52,'Pre',20,'I',1,78,14,1420,1
+'no',31,'Pre',28,'II',2,349,189,285,1
+'no',47,'Pre',30,'II',1,422,89,1279,1
+'yes',49,'Post',56,'I',3,356,64,1933,0
+'no',59,'Post',23,'II',2,88,38,838,1
+'no',43,'Pre',30,'II',3,45,11,2234,0
+'no',51,'Post',35,'III',1,6,1,1193,1
+'no',46,'Pre',11,'II',2,0,0,1820,0
+'no',46,'Pre',12,'II',1,6,49,2353,0
+'yes',58,'Post',56,'I',11,51,50,956,1
+'no',60,'Post',18,'III',2,12,8,2052,0
+'yes',63,'Post',23,'III',12,3,2,973,0
+'no',47,'Pre',25,'II',1,199,134,1666,0
+'no',47,'Pre',13,'II',3,242,14,1751,0
+'no',56,'Post',40,'III',1,0,3,1013,0
+'no',49,'Pre',45,'III',6,0,22,375,1
+'yes',50,'Post',23,'II',8,98,30,554,1
+'no',54,'Post',22,'II',2,211,129,1340,0
+'no',52,'Pre',30,'II',12,11,20,490,1
+'yes',62,'Post',30,'II',1,88,544,1355,0
+'no',61,'Post',50,'II',4,10,10,2456,1
+'no',61,'Post',38,'II',17,46,52,537,1
+'yes',47,'Pre',12,'II',1,110,14,2217,0
+'yes',61,'Post',25,'II',18,595,419,1283,0
+'yes',57,'Post',15,'II',3,44,78,1481,1
+'no',34,'Pre',50,'III',7,4,1,1441,0
+'yes',52,'Pre',50,'II',7,45,39,1277,0
+'no',36,'Pre',36,'II',1,76,14,545,1
+'yes',54,'Post',40,'III',4,3,2,498,1
+'no',54,'Post',27,'II',5,138,23,2138,0
+'no',50,'Pre',18,'III',1,1,4,17,0
+'no',47,'Pre',28,'III',7,16,92,1560,0
+'yes',65,'Post',25,'III',2,17,14,1483,0
+'yes',74,'Post',35,'II',11,10,472,855,1
+'yes',51,'Pre',21,'II',1,3,2,557,1
+'yes',48,'Post',35,'I',2,845,105,1578,0
+'no',54,'Post',23,'III',10,13,6,307,1
+'no',65,'Post',22,'I',6,386,31,637,1
+'yes',66,'Post',42,'III',11,412,339,394,1
+'yes',60,'Post',15,'I',7,14,8,429,0
+'yes',65,'Post',25,'III',18,0,0,180,1
+'no',65,'Post',10,'I',2,213,209,1938,0
+'no',54,'Post',50,'III',6,7,0,1675,0
+'no',50,'Post',40,'II',1,80,21,1264,0
+'yes',51,'Post',42,'II',7,58,75,1078,0
+'no',48,'Post',40,'II',1,10,72,918,0
+'no',37,'Pre',35,'III',1,242,67,205,1
+'no',41,'Pre',10,'I',2,241,214,1984,0
+'no',45,'Pre',60,'II',3,74,212,933,0
+'yes',32,'Pre',20,'II',6,8,3,2024,0
+'no',52,'Pre',37,'II',3,66,104,1714,0
+'yes',62,'Post',60,'II',1,56,17,1600,0
+'no',45,'Pre',10,'II',1,82,8,1475,0
+'yes',56,'Post',42,'I',5,113,700,662,1
+'no',49,'Pre',30,'III',3,1,84,721,0

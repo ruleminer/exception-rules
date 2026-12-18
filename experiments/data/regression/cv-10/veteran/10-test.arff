@@ -1,0 +1,41 @@
+% Data from StatLib (ftp stat.cmu.edu/datasets)
+% 
+% Veteran's Administration Lung Cancer Trial
+%   Taken from Kalbfleisch and Prentice, pages 223-224
+% 
+% 
+%  Variables
+%       Treatment  1=standard,  2=test
+%       Celltype   1=squamous,  2=smallcell,  3=adeno,  4=large
+%       Survival in days
+%       Status     1=dead, 0=censored
+%       Karnofsky score
+%       Months from Diagnosis
+%       Age in years
+%       Prior therapy  0=no, 10=yes
+% class - survival
+% Survival time treated as the class attribute.
+@relation veteran
+@attribute treatment {1,2}
+@attribute celltype {1,2,3,4}
+@attribute status {0,1}
+@attribute karnofsky numeric
+@attribute months numeric
+@attribute age numeric
+@attribute therapy {0,10}
+@attribute class numeric
+
+@data
+1,1,1,70,11,48,10,11
+1,2,0,40,3,55,0,123
+2,1,0,80,3,48,0,87
+2,1,1,70,7,50,10,991
+2,1,1,90,2,51,0,283
+2,2,1,30,2,62,0,13
+2,2,1,80,2,68,0,8
+2,2,1,70,2,70,0,25
+2,2,1,40,8,67,0,29
+2,3,1,70,8,61,0,36
+2,3,1,80,4,62,10,84
+2,4,1,60,12,66,0,53
+2,4,1,30,3,37,0,49

@@ -1,0 +1,120 @@
+
+CR 0: IF plas >= 165.50 THEN class = tested_positive (p=66, n=10, P=242, N=450)
+
+CR 1: IF plas >= 159.50 THEN class = tested_positive (p=79, n=16, P=242, N=450)
+
+CR 2: IF plas >= 157.50 THEN class = tested_positive (p=85, n=19, P=242, N=450)
+
+CR 3: IF plas >= 154.50 THEN class = tested_positive (p=91, n=22, P=242, N=450)
+
+CR 4: IF plas >= 151.00 AND pedi >= 0.34 THEN class = tested_positive (p=64, n=12, P=242, N=450)
+
+CR 5: IF plas >= 145.00 AND mass >= 29.95 AND insu <= 40.50 THEN class = tested_positive (p=48, n=4, P=242, N=450)
+
+CR 6: IF plas >= 145.00 AND pedi >= 0.33 THEN class = tested_positive (p=77, n=19, P=242, N=450)
+
+CR 7: IF mass >= 47.90 THEN class = tested_positive (p=13, n=2, P=242, N=450)
+
+CR 8: IF plas >= 142.50 AND mass >= 29.95 AND insu <= 329.00 THEN class = tested_positive (p=89, n=22, P=242, N=450)
+
+CR 9: IF plas >= 140.00 AND mass >= 29.95 AND insu <= 329.00 AND pedi >= 0.34 THEN class = tested_positive (p=64, n=10, P=242, N=450)
+
+CR 10: IF plas >= 137.50 AND mass >= 29.95 AND insu <= 329.00 AND pedi >= 0.20 THEN class = tested_positive (p=90, n=22, P=242, N=450)
+
+CR 11: IF plas >= 134.00 AND mass >= 29.95 AND age >= 23.50 AND insu <= 544.00 AND skin <= 49.00 THEN class = tested_positive (p=104, n=28, P=242, N=450)
+
+CR 12: IF plas >= 133.00 AND mass >= 27.45 AND pedi >= 0.22 AND insu <= 542.50 AND preg <= 12.00 THEN class = tested_positive (p=110, n=39, P=242, N=450)
+
+CR 13: IF plas >= 131.00 AND age <= 60.00 AND age >= 22.00 AND mass >= 23.10 AND insu <= 544.00 THEN class = tested_positive (p=133, n=59, P=242, N=450)
+
+CR 14: IF plas >= 128.00 AND mass >= 29.95 AND age >= 24.50 AND pedi >= 0.72 THEN class = tested_positive (p=37, n=3, P=242, N=450)
+RR 14: IF plas >= 197.00 THEN class = tested_positive (p=5, n=1, P=242, N=450)
+ER 14: IF plas >= 128.00 AND mass >= 29.95 AND age >= 24.50 AND pedi >= 0.72 AND plas >= 197.00 THEN class = tested_negative (p=1, n=0, P=450, N=242)
+
+CR 15: IF plas >= 128.00 AND mass >= 29.95 AND age >= 24.50 AND pedi >= 0.31 THEN class = tested_positive (p=88, n=18, P=242, N=450)
+
+CR 16: IF mass >= 45.35 AND plas >= 100.50 THEN class = tested_positive (p=21, n=5, P=242, N=450)
+
+CR 17: IF plas >= 124.50 AND mass >= 29.95 AND age >= 25.00 AND pedi >= 0.20 AND insu <= 542.50 THEN class = tested_positive (p=113, n=31, P=242, N=450)
+
+CR 18: IF plas >= 124.50 AND mass >= 27.55 AND age >= 24.00 AND age <= 62.50 AND insu <= 544.00 THEN class = tested_positive (p=134, n=56, P=242, N=450)
+
+CR 19: IF plas >= 123.50 AND age >= 25.00 AND mass >= 27.40 AND pedi >= 0.22 AND insu <= 672.00 THEN class = tested_positive (p=123, n=45, P=242, N=450)
+
+CR 20: IF plas >= 121.50 AND age >= 25.00 AND age <= 54.00 AND pedi >= 0.21 AND age >= 30.00 THEN class = tested_positive (p=94, n=33, P=242, N=450)
+
+CR 21: IF mass >= 40.80 AND preg >= 1.50 AND pedi >= 0.24 AND pres >= 55.00 THEN class = tested_positive (p=23, n=5, P=242, N=450)
+
+CR 22: IF plas >= 119.00 AND mass >= 27.05 AND age >= 24.00 AND age <= 62.50 AND pedi >= 0.11 THEN class = tested_positive (p=153, n=82, P=242, N=450)
+
+CR 23: IF plas >= 114.50 AND mass >= 29.95 AND age >= 31.00 AND insu <= 544.00 AND pedi >= 0.20 THEN class = tested_positive (p=95, n=26, P=242, N=450)
+
+CR 24: IF pedi >= 1.11 AND preg >= 2.50 AND plas <= 115.00 THEN class = tested_positive (p=6, n=0, P=242, N=450)
+
+CR 25: IF plas >= 114.00 AND age >= 30.00 AND age <= 54.00 AND pedi >= 0.21 AND insu <= 397.00 THEN class = tested_positive (p=105, n=41, P=242, N=450)
+
+CR 26: IF plas >= 112.00 AND mass >= 26.35 AND pedi >= 0.19 AND age <= 61.00 AND insu <= 640.00 THEN class = tested_positive (p=171, n=110, P=242, N=450)
+
+CR 27: IF preg >= 6.50 AND pedi >= 0.43 AND mass >= 30.00 THEN class = tested_positive (p=42, n=9, P=242, N=450)
+
+CR 28: IF preg >= 6.50 AND pedi >= 0.29 AND mass >= 27.25 AND plas >= 84.00 AND age <= 60.50 THEN class = tested_positive (p=56, n=14, P=242, N=450)
+
+CR 29: IF age >= 30.50 AND plas >= 106.50 AND mass >= 26.90 AND age <= 56.50 AND insu <= 544.00 THEN class = tested_positive (p=119, n=43, P=242, N=450)
+
+CR 30: IF age >= 28.50 AND mass >= 29.95 AND pedi >= 0.13 AND age <= 62.50 AND skin <= 51.50 THEN class = tested_positive (p=133, n=85, P=242, N=450)
+
+CR 31: IF plas >= 103.50 AND pedi >= 0.30 AND mass >= 22.50 AND age >= 22.00 AND pres >= 60.00 THEN class = tested_positive (p=132, n=91, P=242, N=450)
+
+CR 32: IF plas <= 101.00 THEN class = tested_negative (p=183, n=18, P=450, N=242)
+
+CR 33: IF plas <= 103.00 THEN class = tested_negative (p=200, n=23, P=450, N=242)
+
+CR 34: IF plas <= 106.00 THEN class = tested_negative (p=222, n=28, P=450, N=242)
+
+CR 35: IF plas <= 108.00 THEN class = tested_negative (p=238, n=33, P=450, N=242)
+
+CR 36: IF mass <= 23.25 THEN class = tested_negative (p=60, n=3, P=450, N=242)
+
+CR 37: IF mass <= 26.40 THEN class = tested_negative (p=142, n=14, P=450, N=242)
+
+CR 38: IF plas <= 111.00 THEN class = tested_negative (p=257, n=40, P=450, N=242)
+
+CR 39: IF plas <= 112.00 THEN class = tested_negative (p=265, n=43, P=450, N=242)
+
+CR 40: IF mass <= 26.95 THEN class = tested_negative (p=152, n=17, P=450, N=242)
+
+CR 41: IF plas <= 114.00 THEN class = tested_negative (p=277, n=47, P=450, N=242)
+
+CR 42: IF mass <= 27.40 THEN class = tested_negative (p=164, n=21, P=450, N=242)
+
+CR 43: IF plas <= 117.00 THEN class = tested_negative (p=294, n=56, P=450, N=242)
+
+CR 44: IF mass <= 27.85 THEN class = tested_negative (p=180, n=26, P=450, N=242)
+
+CR 45: IF plas <= 121.00 THEN class = tested_negative (p=316, n=65, P=450, N=242)
+
+CR 46: IF mass <= 28.70 THEN class = tested_negative (p=194, n=31, P=450, N=242)
+
+CR 47: IF plas <= 122.00 THEN class = tested_negative (p=323, n=68, P=450, N=242)
+
+CR 48: IF plas <= 123.00 THEN class = tested_negative (p=328, n=70, P=450, N=242)
+
+CR 49: IF age <= 24.00 THEN class = tested_negative (p=170, n=27, P=450, N=242)
+
+CR 50: IF mass <= 29.70 THEN class = tested_negative (p=216, n=41, P=450, N=242)
+
+CR 51: IF plas <= 126.00 THEN class = tested_negative (p=346, n=84, P=450, N=242)
+
+CR 52: IF plas <= 129.00 AND pedi <= 0.66 THEN class = tested_negative (p=303, n=60, P=450, N=242)
+
+CR 53: IF age <= 28.00 THEN class = tested_negative (p=268, n=65, P=450, N=242)
+
+CR 54: IF age <= 30.00 AND plas <= 158.00 THEN class = tested_negative (p=291, n=55, P=450, N=242)
+
+CR 55: IF mass <= 31.45 AND insu <= 142.00 THEN class = tested_negative (p=228, n=51, P=450, N=242)
+
+CR 56: IF plas <= 140.00 AND age <= 41.00 AND mass <= 40.80 THEN class = tested_negative (p=322, n=66, P=450, N=242)
+
+CR 57: IF pedi <= 0.22 AND insu <= 107.50 THEN class = tested_negative (p=91, n=19, P=450, N=242)
+
+CR 58: IF plas <= 165.00 AND preg <= 7.00 AND mass <= 40.80 AND pedi <= 0.73 THEN class = tested_negative (p=328, n=74, P=450, N=242)

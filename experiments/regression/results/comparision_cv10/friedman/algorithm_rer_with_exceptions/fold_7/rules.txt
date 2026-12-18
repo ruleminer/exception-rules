@@ -1,0 +1,260 @@
+
+CR 0: IF Input4 <= 0.13 THEN class = {8.65} [4.71, 12.59] (p=92, n=32, P=380, N=700)
+RR 0: IF Input1 <= 0.05 THEN class = {8.30} [4.75, 11.85] (p=47, n=20, P=322, N=758)
+ER 0: IF Input4 <= 0.13 AND Input1 <= 0.05 THEN class = {4.49} [2.22, 6.77] (p=9, n=7, P=69, N=1011)
+
+CR 1: IF Input1 <= 0.07 THEN class = {8.85} [5.23, 12.47] (p=65, n=22, P=363, N=717)
+RR 1: IF Input4 <= 0.10 THEN class = {8.57} [4.45, 12.68] (p=71, n=26, P=393, N=687)
+ER 1: IF Input1 <= 0.07 AND Input4 <= 0.10 THEN class = {4.43} [1.96, 6.89] (p=7, n=7, P=82, N=998)
+
+CR 2: IF Input1 >= 0.99 THEN class = {15.88} [12.06, 19.70] (p=16, n=3, P=525, N=555)
+RR 2: IF Input1 <= 0.99 THEN class = {14.48} [9.27, 19.70] (p=677, n=388, P=691, N=389)
+ER 2: IF Input1 >= 0.99 AND Input1 <= 0.99 THEN class = {20.24} [17.44, 23.05] (p=2, n=2, P=276, N=804)
+
+CR 3: IF Input1 <= 0.13 THEN class = {9.54} [5.83, 13.25] (p=107, n=41, P=397, N=683)
+RR 3: IF Input4 <= 0.05 THEN class = {8.60} [4.72, 12.48] (p=43, n=16, P=370, N=710)
+ER 3: IF Input1 <= 0.13 AND Input4 <= 0.05 THEN class = {4.71} [2.17, 7.25] (p=8, n=5, P=97, N=983)
+
+CR 4: IF Input4 <= 0.14 THEN class = {8.87} [4.82, 12.93] (p=94, n=36, P=396, N=684)
+RR 4: IF Input1 <= 0.05 THEN class = {8.30} [4.75, 11.85] (p=47, n=20, P=322, N=758)
+ER 4: IF Input4 <= 0.14 AND Input1 <= 0.05 THEN class = {4.49} [2.22, 6.77] (p=9, n=7, P=69, N=1011)
+
+CR 5: IF Input4 <= 0.17 THEN class = {9.36} [5.22, 13.50] (p=120, n=46, P=426, N=654)
+RR 5: IF Input1 <= 0.05 THEN class = {8.48} [4.88, 12.08] (p=51, n=19, P=333, N=747)
+ER 5: IF Input4 <= 0.17 AND Input1 <= 0.05 THEN class = {4.86} [2.44, 7.29] (p=12, n=6, P=94, N=986)
+
+CR 6: IF Input4 <= 0.18 THEN class = {9.39} [5.23, 13.55] (p=127, n=50, P=428, N=652)
+RR 6: IF Input1 <= 0.01 THEN class = {8.72} [4.90, 12.55] (p=7, n=3, P=373, N=707)
+ER 6: IF Input4 <= 0.18 AND Input1 <= 0.01 THEN class = {4.33} [1.64, 7.03] (p=1, n=2, P=89, N=991)
+
+CR 7: IF Input3 <= 0.01 AND Input1 >= 0.27 AND Input1 >= 0.47 THEN class = {24.11} [22.29, 25.93] (p=3, n=2, P=62, N=1018)
+
+CR 8: IF Input1 <= 0.14 THEN class = {9.71} [5.88, 13.53] (p=110, n=45, P=409, N=671)
+RR 8: IF Input4 <= 0.03 THEN class = {8.47} [4.33, 12.60] (p=27, n=10, P=386, N=694)
+ER 8: IF Input1 <= 0.14 AND Input4 <= 0.03 THEN class = {4.27} [1.03, 7.51] (p=4, n=3, P=110, N=970)
+
+CR 9: IF Input4 <= 0.19 THEN class = {9.44} [5.29, 13.59] (p=132, n=55, P=426, N=654)
+RR 9: IF Input1 <= 0.01 THEN class = {8.72} [4.90, 12.55] (p=7, n=3, P=373, N=707)
+ER 9: IF Input4 <= 0.19 AND Input1 <= 0.01 THEN class = {4.33} [1.64, 7.03] (p=1, n=2, P=89, N=991)
+
+CR 10: IF Input4 <= 0.20 THEN class = {9.58} [5.48, 13.68] (p=142, n=61, P=428, N=652)
+RR 10: IF Input1 <= 0.02 THEN class = {9.10} [5.39, 12.80] (p=21, n=10, P=377, N=703)
+ER 10: IF Input4 <= 0.20 AND Input1 <= 0.02 THEN class = {5.36} [2.62, 8.11] (p=5, n=3, P=121, N=959)
+
+CR 11: IF Input4 <= 0.21 THEN class = {9.66} [5.52, 13.81] (p=148, n=63, P=439, N=641)
+RR 11: IF Input1 <= 0.02 THEN class = {9.10} [5.39, 12.80] (p=21, n=10, P=377, N=703)
+ER 11: IF Input4 <= 0.21 AND Input1 <= 0.02 THEN class = {5.36} [2.62, 8.11] (p=5, n=3, P=121, N=959)
+
+CR 12: IF Input1 >= 0.98 AND Input2 <= 0.97 AND Input1 <= 1.00 AND Input5 >= 0.13 AND Input1 <= 1.00 THEN class = {16.80} [13.63, 19.98] (p=15, n=3, P=445, N=635)
+
+CR 13: IF Input1 <= 0.14 THEN class = {9.83} [5.95, 13.72] (p=113, n=49, P=416, N=664)
+RR 13: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 13: IF Input1 <= 0.14 AND Input4 <= 0.01 THEN class = {2.74} [0.93, 4.55] (p=2, n=2, P=19, N=1061)
+
+CR 14: IF Input1 <= 0.15 THEN class = {9.95} [6.04, 13.87] (p=123, n=54, P=426, N=654)
+RR 14: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 14: IF Input1 <= 0.15 AND Input4 <= 0.01 THEN class = {2.74} [0.93, 4.55] (p=2, n=2, P=19, N=1061)
+
+CR 15: IF Input1 <= 0.17 THEN class = {9.99} [6.08, 13.90] (p=128, n=60, P=426, N=654)
+RR 15: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 15: IF Input1 <= 0.17 AND Input4 <= 0.01 THEN class = {2.74} [0.93, 4.55] (p=2, n=2, P=19, N=1061)
+
+CR 16: IF Input4 <= 0.21 THEN class = {9.73} [5.58, 13.89] (p=147, n=70, P=437, N=643)
+RR 16: IF Input5 <= 0.03 THEN class = {9.86} [5.24, 14.49] (p=17, n=8, P=497, N=583)
+ER 16: IF Input4 <= 0.21 AND Input5 <= 0.03 THEN class = {4.98} [2.54, 7.42] (p=4, n=3, P=97, N=983)
+
+CR 17: IF Input4 <= 0.22 THEN class = {9.83} [5.68, 13.98] (p=151, n=72, P=441, N=639)
+RR 17: IF Input5 <= 0.03 THEN class = {9.86} [5.24, 14.49] (p=17, n=8, P=497, N=583)
+ER 17: IF Input4 <= 0.22 AND Input5 <= 0.03 THEN class = {4.98} [2.54, 7.42] (p=4, n=3, P=97, N=983)
+
+CR 18: IF Input1 <= 0.18 THEN class = {10.05} [6.11, 13.98] (p=132, n=63, P=429, N=651)
+RR 18: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 18: IF Input1 <= 0.18 AND Input4 <= 0.01 THEN class = {2.91} [1.26, 4.56] (p=3, n=2, P=17, N=1063)
+
+CR 19: IF Input1 <= 0.18 THEN class = {10.14} [6.21, 14.08] (p=137, n=66, P=436, N=644)
+RR 19: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 19: IF Input1 <= 0.18 AND Input4 <= 0.01 THEN class = {2.91} [1.26, 4.56] (p=3, n=2, P=17, N=1063)
+
+CR 20: IF Input2 <= 0.01 AND Input5 <= 0.66 AND Input1 <= 0.75 AND Input1 >= 0.14 AND Input3 <= 0.89 THEN class = {7.41} [5.18, 9.63] (p=5, n=1, P=178, N=902)
+
+CR 21: IF Input2 <= 0.01 AND Input1 >= 0.27 AND Input1 <= 0.77 AND Input2 >= 0.00 AND Input4 >= 0.21 THEN class = {10.31} [6.60, 14.02] (p=6, n=2, P=416, N=664)
+
+CR 22: IF Input4 <= 0.23 THEN class = {9.95} [5.77, 14.13] (p=154, n=75, P=448, N=632)
+RR 22: IF Input5 <= 0.03 THEN class = {9.99} [5.31, 14.67] (p=17, n=7, P=511, N=569)
+ER 22: IF Input4 <= 0.23 AND Input5 <= 0.03 THEN class = {4.98} [2.54, 7.42] (p=4, n=3, P=97, N=983)
+
+CR 23: IF Input1 <= 0.19 THEN class = {10.27} [6.31, 14.23] (p=142, n=69, P=446, N=634)
+RR 23: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 23: IF Input1 <= 0.19 AND Input4 <= 0.01 THEN class = {2.91} [1.26, 4.56] (p=3, n=2, P=17, N=1063)
+
+CR 24: IF Input1 <= 0.20 THEN class = {10.31} [6.37, 14.26] (p=147, n=72, P=448, N=632)
+RR 24: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 24: IF Input1 <= 0.20 AND Input4 <= 0.01 THEN class = {2.91} [1.26, 4.56] (p=3, n=2, P=17, N=1063)
+
+CR 25: IF Input4 <= 0.23 THEN class = {9.98} [5.79, 14.16] (p=159, n=79, P=451, N=629)
+RR 25: IF Input1 <= 0.01 THEN class = {9.08} [5.72, 12.45] (p=12, n=7, P=345, N=735)
+ER 25: IF Input4 <= 0.23 AND Input1 <= 0.01 THEN class = {5.60} [2.63, 8.56] (p=3, n=2, P=139, N=941)
+
+CR 26: IF Input1 >= 0.98 THEN class = {16.15} [12.23, 20.07] (p=24, n=7, P=536, N=544)
+RR 26: IF Input2 >= 0.95 THEN class = {16.31} [11.27, 21.36] (p=36, n=18, P=665, N=415)
+ER 26: IF Input1 >= 0.98 AND Input2 >= 0.95 THEN class = {11.19} [9.19, 13.19] (p=2, n=1, P=253, N=827)
+
+CR 27: IF Input4 <= 0.29 THEN class = {10.23} [6.03, 14.44] (p=194, n=97, P=474, N=606)
+RR 27: IF Input1 <= 0.02 THEN class = {9.19} [5.86, 12.52] (p=15, n=7, P=349, N=731)
+ER 27: IF Input4 <= 0.29 AND Input1 <= 0.02 THEN class = {5.73} [3.01, 8.45] (p=4, n=2, P=135, N=945)
+
+CR 28: IF Input4 <= 0.33 THEN class = {10.57} [6.28, 14.87] (p=226, n=109, P=504, N=576)
+RR 28: IF Input1 <= 0.02 THEN class = {9.19} [5.86, 12.52] (p=15, n=7, P=349, N=731)
+ER 28: IF Input4 <= 0.33 AND Input1 <= 0.02 THEN class = {5.73} [3.01, 8.45] (p=4, n=2, P=135, N=945)
+
+CR 29: IF Input4 <= 0.33 THEN class = {10.63} [6.33, 14.92] (p=233, n=113, P=507, N=573)
+RR 29: IF Input1 <= 0.02 THEN class = {9.19} [5.86, 12.52] (p=15, n=7, P=349, N=731)
+ER 29: IF Input4 <= 0.33 AND Input1 <= 0.02 THEN class = {5.73} [3.01, 8.45] (p=4, n=2, P=135, N=945)
+
+CR 30: IF Input4 >= 0.94 AND Input1 <= 0.31 AND Input1 >= 0.08 AND Input2 >= 0.11 AND Input3 >= 0.15 THEN class = {17.04} [14.21, 19.86] (p=8, n=1, P=388, N=692)
+
+CR 31: IF Input4 >= 0.94 AND Input1 <= 0.39 THEN class = {17.17} [14.20, 20.14] (p=15, n=3, P=408, N=672)
+RR 31: IF Input2 >= 0.84 THEN class = {15.67} [10.65, 20.69] (p=119, n=63, P=682, N=398)
+ER 31: IF Input4 >= 0.94 AND Input1 <= 0.39 AND Input2 >= 0.84 THEN class = {20.71} [17.66, 23.76] (p=2, n=2, P=273, N=807)
+
+CR 32: IF Input4 >= 0.94 AND Input1 >= 0.63 AND Input4 >= 0.96 AND Input3 <= 0.91 AND Input5 <= 0.43 THEN class = {20.14} [17.75, 22.54] (p=9, n=1, P=245, N=835)
+
+CR 33: IF Input4 >= 0.94 AND Input1 >= 0.63 AND Input4 >= 0.96 AND Input3 <= 0.91 AND Input1 <= 0.98 THEN class = {20.98} [18.53, 23.44] (p=13, n=2, P=224, N=856)
+
+CR 34: IF Input4 >= 0.94 AND Input1 >= 0.63 AND Input3 <= 0.62 AND Input3 <= 0.57 AND Input3 <= 0.52 THEN class = {20.38} [18.34, 22.43] (p=9, n=2, P=208, N=872)
+
+CR 35: IF Input4 >= 0.94 AND Input1 >= 0.63 AND Input2 <= 0.92 AND Input2 >= 0.03 AND Input1 <= 0.98 THEN class = {21.09} [18.26, 23.93] (p=18, n=5, P=245, N=835)
+
+CR 36: IF Input4 >= 0.94 AND Input5 >= 0.76 AND Input2 <= 0.96 AND Input1 >= 0.36 AND Input1 <= 0.70 THEN class = {22.63} [18.56, 26.70] (p=3, n=2, P=253, N=827)
+
+CR 37: IF Input4 >= 0.94 AND Input5 >= 0.44 AND Input2 >= 0.20 AND Input1 >= 0.31 AND Input4 <= 0.97 THEN class = {23.79} [21.91, 25.68] (p=9, n=2, P=74, N=1006)
+
+CR 38: IF Input4 >= 0.94 AND Input1 >= 0.31 AND Input5 <= 0.76 AND Input1 <= 0.87 AND Input1 <= 0.85 THEN class = {20.89} [18.30, 23.48] (p=25, n=8, P=239, N=841)
+
+CR 39: IF Input4 <= 0.35 THEN class = {10.68} [6.37, 14.99] (p=240, n=115, P=515, N=565)
+RR 39: IF Input1 <= 0.02 THEN class = {9.19} [5.86, 12.52] (p=15, n=7, P=349, N=731)
+ER 39: IF Input4 <= 0.35 AND Input1 <= 0.02 THEN class = {5.73} [3.01, 8.45] (p=4, n=2, P=135, N=945)
+
+CR 40: IF Input1 <= 0.22 AND Input4 <= 0.62 AND Input3 <= 0.93 AND Input1 <= 0.22 THEN class = {8.47} [5.10, 11.85] (p=116, n=35, P=318, N=762)
+RR 40: IF Input4 <= 0.01 THEN class = {7.31} [3.01, 11.61] (p=8, n=5, P=317, N=763)
+ER 40: IF Input1 <= 0.22 AND Input4 <= 0.62 AND Input3 <= 0.93 AND Input1 <= 0.22 AND Input4 <= 0.01 THEN class = {2.91} [1.26, 4.56] (p=3, n=2, P=17, N=1063)
+
+CR 41: IF Input1 <= 0.22 AND Input4 <= 0.87 AND Input3 >= 0.06 AND Input3 <= 0.93 AND Input4 >= 0.00 THEN class = {9.38} [5.89, 12.87] (p=137, n=55, P=368, N=712)
+
+CR 42: IF Input1 >= 0.97 THEN class = {16.32} [12.46, 20.19] (p=31, n=10, P=526, N=554)
+RR 42: IF Input2 >= 0.95 THEN class = {16.31} [11.27, 21.36] (p=36, n=18, P=665, N=415)
+ER 42: IF Input1 >= 0.97 AND Input2 >= 0.95 THEN class = {11.19} [9.19, 13.19] (p=2, n=1, P=253, N=827)
+
+CR 43: IF Input4 <= 0.35 THEN class = {10.74} [6.41, 15.08] (p=244, n=117, P=521, N=559)
+RR 43: IF Input1 <= 0.02 THEN class = {9.19} [5.86, 12.52] (p=15, n=7, P=349, N=731)
+ER 43: IF Input4 <= 0.35 AND Input1 <= 0.02 THEN class = {5.73} [3.01, 8.45] (p=4, n=2, P=135, N=945)
+
+CR 44: IF Input4 >= 0.72 THEN class = {18.25} [14.14, 22.36] (p=213, n=100, P=516, N=564)
+RR 44: IF Input3 >= 0.95 THEN class = {18.34} [13.88, 22.81] (p=44, n=20, P=550, N=530)
+ER 44: IF Input4 >= 0.72 AND Input3 >= 0.95 THEN class = {22.87} [19.18, 26.55] (p=4, n=8, P=214, N=866)
+
+CR 45: IF Input4 >= 0.71 THEN class = {18.26} [14.17, 22.35] (p=217, n=104, P=512, N=568)
+RR 45: IF Input3 >= 0.95 THEN class = {18.34} [13.88, 22.81] (p=44, n=20, P=550, N=530)
+ER 45: IF Input4 >= 0.71 AND Input3 >= 0.95 THEN class = {22.87} [19.18, 26.55] (p=4, n=8, P=214, N=866)
+
+CR 46: IF Input4 >= 0.71 THEN class = {18.18} [14.05, 22.30] (p=222, n=105, P=521, N=559)
+RR 46: IF Input3 >= 0.95 THEN class = {18.34} [13.88, 22.81] (p=44, n=20, P=550, N=530)
+ER 46: IF Input4 >= 0.71 AND Input3 >= 0.95 THEN class = {22.87} [19.18, 26.55] (p=4, n=8, P=214, N=866)
+
+CR 47: IF Input2 <= 0.25 AND Input4 <= 0.42 THEN class = {8.29} [5.22, 11.35] (p=86, n=33, P=281, N=799)
+RR 47: IF Input1 <= 0.02 THEN class = {8.89} [4.94, 12.84] (p=24, n=11, P=387, N=693)
+ER 47: IF Input2 <= 0.25 AND Input4 <= 0.42 AND Input1 <= 0.02 THEN class = {4.10} [1.78, 6.43] (p=4, n=1, P=61, N=1019)
+
+CR 48: IF Input2 <= 0.25 AND Input4 <= 0.45 THEN class = {8.44} [5.37, 11.52] (p=90, n=38, P=288, N=792)
+RR 48: IF Input1 <= 0.02 THEN class = {8.89} [4.94, 12.84] (p=24, n=11, P=387, N=693)
+ER 48: IF Input2 <= 0.25 AND Input4 <= 0.45 AND Input1 <= 0.02 THEN class = {4.10} [1.78, 6.43] (p=4, n=1, P=61, N=1019)
+
+CR 49: IF Input2 <= 0.25 AND Input4 <= 0.60 AND Input5 >= 0.24 AND Input2 >= 0.15 AND Input5 <= 0.91 THEN class = {10.07} [7.11, 13.02] (p=38, n=7, P=329, N=751)
+
+CR 50: IF Input2 <= 0.25 AND Input4 <= 0.60 AND Input5 >= 0.24 AND Input1 <= 0.81 AND Input4 >= 0.01 THEN class = {9.73} [6.80, 12.66] (p=82, n=23, P=331, N=749)
+
+CR 51: IF Input2 <= 0.25 AND Input4 <= 0.60 AND Input5 >= 0.24 AND Input1 <= 0.97 AND Input2 >= 0.01 THEN class = {9.92} [6.75, 13.10] (p=91, n=27, P=356, N=724)
+
+CR 52: IF Input2 <= 0.25 AND Input4 <= 0.60 AND Input5 <= 0.53 THEN class = {7.85} [4.64, 11.06] (p=60, n=21, P=273, N=807)
+RR 52: IF Input4 <= 0.07 THEN class = {8.54} [4.56, 12.52] (p=53, n=20, P=377, N=703)
+ER 52: IF Input2 <= 0.25 AND Input4 <= 0.60 AND Input5 <= 0.53 AND Input4 <= 0.07 THEN class = {4.33} [1.90, 6.76] (p=6, n=3, P=72, N=1008)
+
+CR 53: IF Input2 <= 0.25 AND Input4 <= 0.71 AND Input1 <= 0.81 AND Input3 >= 0.04 AND Input5 >= 0.15 THEN class = {9.73} [6.66, 12.79] (p=100, n=31, P=339, N=741)
+
+CR 54: IF Input2 <= 0.25 AND Input4 <= 0.71 AND Input3 >= 0.05 AND Input2 >= 0.02 AND Input3 <= 0.98 THEN class = {9.62} [6.26, 12.99] (p=126, n=44, P=365, N=715)
+
+CR 55: IF Input4 >= 0.64 AND Input4 <= 0.65 AND Input1 >= 0.46 THEN class = {19.47} [19.23, 19.70] (p=4, n=1, P=22, N=1058)
+
+CR 56: IF Input4 >= 0.64 AND Input4 <= 0.66 AND Input1 <= 0.78 AND Input2 <= 0.85 AND Input3 >= 0.02 THEN class = {16.42} [13.31, 19.52] (p=10, n=1, P=425, N=655)
+
+CR 57: IF Input4 >= 0.64 AND Input4 <= 0.67 AND Input5 >= 0.06 AND Input5 <= 0.94 AND Input1 >= 0.08 THEN class = {16.95} [13.60, 20.31] (p=27, n=5, P=466, N=614)
+
+CR 58: IF Input4 >= 0.64 AND Input1 >= 0.55 AND Input2 >= 0.33 AND Input5 >= 0.22 AND Input5 <= 0.94 THEN class = {21.08} [18.18, 23.99] (p=77, n=24, P=250, N=830)
+
+CR 59: IF Input4 >= 0.64 AND Input2 >= 0.25 AND Input1 >= 0.26 AND Input3 <= 0.98 AND Input2 <= 0.99 THEN class = {20.15} [16.97, 23.33] (p=158, n=68, P=307, N=773)
+
+CR 60: IF Input2 <= 0.26 AND Input4 <= 0.62 AND Input5 >= 0.15 AND Input1 <= 1.00 AND Input2 >= 0.00 THEN class = {9.88} [6.67, 13.08] (p=111, n=38, P=357, N=723)
+
+CR 61: IF Input1 <= 0.34 AND Input4 <= 0.47 AND Input5 <= 0.42 AND Input3 >= 0.10 AND Input2 >= 0.13 THEN class = {6.58} [4.10, 9.06] (p=49, n=13, P=158, N=922)
+
+CR 62: IF Input1 <= 0.34 AND Input4 <= 0.62 AND Input4 >= 0.00 AND Input3 >= 0.04 AND Input5 >= 0.08 THEN class = {9.48} [5.94, 13.02] (p=152, n=49, P=374, N=706)
+
+CR 63: IF Input1 <= 0.34 AND Input4 <= 0.64 AND Input4 <= 0.64 AND Input3 <= 0.98 AND Input5 >= 0.02 THEN class = {9.52} [5.89, 13.14] (p=168, n=61, P=385, N=695)
+
+CR 64: IF Input4 >= 0.64 AND Input2 >= 0.24 AND Input1 >= 0.22 AND Input5 >= 0.06 AND Input1 <= 0.98 THEN class = {20.09} [16.82, 23.35] (p=160, n=73, P=316, N=764)
+
+CR 65: IF Input4 <= 0.36 THEN class = {10.83} [6.47, 15.20] (p=244, n=124, P=526, N=554)
+RR 65: IF Input1 <= 0.02 THEN class = {9.19} [5.86, 12.52] (p=15, n=7, P=349, N=731)
+ER 65: IF Input4 <= 0.36 AND Input1 <= 0.02 THEN class = {5.73} [3.01, 8.45] (p=4, n=2, P=135, N=945)
+
+CR 66: IF Input4 >= 0.62 AND Input4 <= 0.63 AND Input1 <= 0.85 AND Input1 >= 0.19 THEN class = {18.81} [17.81, 19.81] (p=3, n=2, P=116, N=964)
+
+CR 67: IF Input4 >= 0.55 AND Input1 >= 0.39 AND Input2 >= 0.21 AND Input5 >= 0.01 AND Input5 <= 0.92 THEN class = {19.85} [16.80, 22.91] (p=166, n=68, P=312, N=768)
+
+CR 68: IF Input4 >= 0.55 AND Input2 >= 0.36 AND Input1 >= 0.27 AND Input3 >= 0.05 AND Input4 <= 0.94 THEN class = {19.88} [16.86, 22.89] (p=142, n=53, P=303, N=777)
+RR 68: IF Input4 >= 0.94 THEN class = {19.79} [16.13, 23.44] (p=42, n=25, P=369, N=711)
+ER 68: IF Input4 >= 0.55 AND Input2 >= 0.36 AND Input1 >= 0.27 AND Input3 >= 0.05 AND Input4 <= 0.94 AND Input4 >= 0.94 THEN class = {12.28} [12.28, 12.28] (p=1, n=0, P=1, N=1079)
+
+CR 69: IF Input4 <= 0.39 THEN class = {11.01} [6.60, 15.41] (p=266, n=133, P=545, N=535)
+RR 69: IF Input5 <= 0.02 THEN class = {10.00} [5.09, 14.91] (p=13, n=6, P=539, N=541)
+ER 69: IF Input4 <= 0.39 AND Input5 <= 0.02 THEN class = {4.48} [2.54, 6.42] (p=4, n=3, P=54, N=1026)
+
+CR 70: IF Input4 <= 0.39 THEN class = {11.04} [6.65, 15.43] (p=270, n=136, P=544, N=536)
+RR 70: IF Input5 <= 0.02 THEN class = {10.00} [5.09, 14.91] (p=13, n=6, P=539, N=541)
+ER 70: IF Input4 <= 0.39 AND Input5 <= 0.02 THEN class = {4.48} [2.54, 6.42] (p=4, n=3, P=54, N=1026)
+
+CR 71: IF Input2 <= 0.30 AND Input4 <= 0.58 AND Input1 <= 0.93 AND Input3 >= 0.02 AND Input2 >= 0.16 THEN class = {9.82} [6.49, 13.15] (p=64, n=16, P=365, N=715)
+
+CR 72: IF Input4 <= 0.48 AND Input1 <= 0.47 THEN class = {9.31} [5.65, 12.97] (p=169, n=72, P=381, N=699)
+RR 72: IF Input5 <= 0.02 THEN class = {10.00} [5.09, 14.91] (p=13, n=6, P=539, N=541)
+ER 72: IF Input4 <= 0.48 AND Input1 <= 0.47 AND Input5 <= 0.02 THEN class = {3.96} [1.84, 6.08] (p=2, n=1, P=52, N=1028)
+
+CR 73: IF Input4 <= 0.48 AND Input1 <= 0.53 THEN class = {9.76} [5.88, 13.65] (p=197, n=85, P=410, N=670)
+RR 73: IF Input5 <= 0.03 THEN class = {10.16} [5.46, 14.86] (p=15, n=8, P=526, N=554)
+ER 73: IF Input4 <= 0.48 AND Input1 <= 0.53 AND Input5 <= 0.03 THEN class = {5.46} [2.90, 8.03] (p=3, n=2, P=118, N=962)
+
+CR 74: IF Input4 <= 0.48 AND Input2 <= 0.51 AND Input1 <= 0.96 AND Input3 <= 0.98 AND Input2 >= 0.01 THEN class = {9.42} [5.89, 12.95] (p=170, n=77, P=372, N=708)
+
+CR 75: IF Input4 <= 0.48 AND Input1 <= 0.69 AND Input3 <= 0.88 AND Input4 >= 0.02 AND Input4 >= 0.03 THEN class = {10.33} [6.21, 14.46] (p=203, n=82, P=470, N=610)
+
+CR 76: IF Input4 <= 0.48 AND Input3 <= 0.87 AND Input1 <= 0.93 AND Input1 >= 0.86 AND Input2 >= 0.70 THEN class = {14.28} [12.05, 16.52] (p=7, n=2, P=339, N=741)
+
+CR 77: IF Input4 <= 0.48 AND Input3 <= 0.87 AND Input1 <= 0.89 AND Input5 <= 1.00 AND Input1 >= 0.00 THEN class = {10.61} [6.36, 14.86] (p=262, n=114, P=502, N=578)
+RR 77: IF Input1 <= 0.02 THEN class = {9.10} [5.82, 12.39] (p=15, n=8, P=337, N=743)
+ER 77: IF Input4 <= 0.48 AND Input3 <= 0.87 AND Input1 <= 0.89 AND Input5 <= 1.00 AND Input1 >= 0.00 AND Input1 <= 0.02 THEN class = {5.69} [3.44, 7.95] (p=6, n=1, P=110, N=970)
+
+CR 78: IF Input4 <= 0.49 AND Input4 >= 0.47 AND Input1 <= 0.94 AND Input2 >= 0.04 AND Input4 >= 0.48 THEN class = {15.73} [13.47, 18.00] (p=8, n=2, P=329, N=751)
+
+CR 79: IF Input4 <= 0.50 AND Input1 <= 0.82 AND Input5 <= 0.83 THEN class = {10.58} [6.28, 14.89] (p=243, n=113, P=505, N=575)
+RR 79: IF Input1 <= 0.01 THEN class = {9.12} [5.28, 12.97] (p=8, n=4, P=392, N=688)
+ER 79: IF Input4 <= 0.50 AND Input1 <= 0.82 AND Input5 <= 0.83 AND Input1 <= 0.01 THEN class = {5.20} [2.43, 7.98] (p=3, n=1, P=116, N=964)
+
+CR 80: IF Input4 >= 0.54 AND Input2 >= 0.40 AND Input1 >= 0.26 THEN class = {20.24} [17.07, 23.41] (p=167, n=73, P=303, N=777)
+RR 80: IF Input3 <= 0.01 THEN class = {20.93} [17.13, 24.72] (p=6, n=4, P=311, N=769)
+ER 80: IF Input4 >= 0.54 AND Input2 >= 0.40 AND Input1 >= 0.26 AND Input3 <= 0.01 THEN class = {24.78} [23.42, 26.15] (p=2, n=2, P=29, N=1051)
+
+CR 81: IF Input4 >= 0.50 AND Input1 >= 0.53 AND Input2 >= 0.13 AND Input3 <= 0.99 AND Input1 <= 0.98 THEN class = {19.59} [16.30, 22.89] (p=181, n=65, P=351, N=729)
+
+CR 82: IF Input4 >= 0.48 AND Input2 >= 0.38 AND Input1 >= 0.32 THEN class = {19.93} [16.69, 23.18] (p=190, n=76, P=325, N=755)
+RR 82: IF Input3 <= 0.01 THEN class = {20.93} [17.13, 24.72] (p=6, n=4, P=311, N=769)
+ER 82: IF Input4 >= 0.48 AND Input2 >= 0.38 AND Input1 >= 0.32 AND Input3 <= 0.01 THEN class = {24.78} [23.42, 26.15] (p=2, n=2, P=29, N=1051)

@@ -1,0 +1,20 @@
+
+CR 0: IF Cell_Size_Uniformity <= 1.00 THEN class = benign (p=341, n=3, P=412, N=217)
+
+CR 1: IF Cell_Shape_Uniformity <= 2.00 THEN class = benign (p=361, n=7, P=412, N=217)
+
+CR 2: IF Cell_Size_Uniformity <= 2.00 THEN class = benign (p=374, n=11, P=412, N=217)
+
+CR 3: IF Bare_Nuclei <= 1.00 THEN class = benign (p=352, n=14, P=412, N=217)
+
+CR 4: IF Bland_Chromatin <= 3.00 THEN class = benign (p=395, n=42, P=412, N=217)
+
+CR 5: IF Clump_Thickness <= 6.00 AND Cell_Size_Uniformity <= 6.00 AND Mitoses <= 1.00 THEN class = benign (p=394, n=31, P=412, N=217)
+
+CR 6: IF Cell_Size_Uniformity >= 4.00 THEN class = malignant (p=183, n=13, P=217, N=412)
+
+CR 7: IF Cell_Shape_Uniformity >= 5.00 THEN class = malignant (p=161, n=9, P=217, N=412)
+
+CR 8: IF Bare_Nuclei >= 5.00 THEN class = malignant (p=171, n=13, P=217, N=412)
+
+CR 9: IF Bare_Nuclei >= 2.50 THEN class = malignant (p=193, n=30, P=217, N=412)

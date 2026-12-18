@@ -1,0 +1,32 @@
+
+CR 0: IF surgery = {no} AND outcome = {lived} AND rectal_temperature <= 38.75 AND packed_cell_volume >= 33.50 AND packed_cell_volume <= 55.50 THEN class = no (p=68, n=2, P=123, N=208)
+
+CR 1: IF surgery = {no} AND outcome = {lived} AND rectal_temperature <= 38.75 THEN class = no (p=75, n=7, P=123, N=208)
+
+CR 2: IF surgery = {no} AND outcome = {lived} AND packed_cell_volume >= 32.50 AND total_protein <= 72.50 AND total_protein >= 5.75 THEN class = no (p=74, n=5, P=123, N=208)
+
+CR 3: IF surgery = {no} AND rectal_temperature <= 38.75 AND rectal_temperature >= 37.95 AND packed_cell_volume >= 33.50 AND packed_cell_volume <= 67.50 THEN class = no (p=50, n=1, P=123, N=208)
+
+CR 4: IF surgery = {no} AND rectal_temperature <= 38.75 AND rectal_temperature >= 36.75 THEN class = no (p=85, n=16, P=123, N=208)
+
+CR 5: IF surgery = {no} THEN class = no (p=99, n=40, P=123, N=208)
+
+CR 6: IF abdomen = {normal} AND packed_cell_volume <= 49.00 AND total_protein >= 5.60 THEN class = no (p=16, n=0, P=123, N=208)
+
+CR 7: IF pulse <= 56.00 AND mucous_membranes = {normal pink} AND respiratory_rate <= 50.00 AND rectal_temperature >= 37.10 AND rectal_temperature <= 38.75 THEN class = no (p=38, n=9, P=123, N=208)
+
+CR 8: IF total_protein >= 58.50 AND total_protein <= 64.00 AND packed_cell_volume <= 62.00 THEN class = no (p=16, n=1, P=123, N=208)
+
+CR 9: IF respiratory_rate <= 59.00 AND pulse >= 39.00 AND pulse <= 135.00 AND respiratory_rate >= 8.50 THEN class = no (p=100, n=125, P=123, N=208)
+
+CR 10: IF surgery = {yes} THEN class = yes (p=167, n=24, P=208, N=123)
+
+CR 11: IF abdomen = {distended small intestine} THEN class = yes (p=45, n=4, P=208, N=123)
+
+CR 12: IF outcome = {died} THEN class = yes (p=73, n=10, P=208, N=123)
+
+CR 13: IF abdominal_distension = {moderate} THEN class = yes (p=66, n=11, P=208, N=123)
+
+CR 14: IF pulse >= 58.00 AND packed_cell_volume <= 71.50 AND packed_cell_volume >= 38.00 THEN class = yes (p=108, n=25, P=208, N=123)
+
+CR 15: IF packed_cell_volume >= 38.00 AND packed_cell_volume <= 71.50 AND packed_cell_volume >= 39.00 AND pulse <= 106.00 THEN class = yes (p=119, n=52, P=208, N=123)

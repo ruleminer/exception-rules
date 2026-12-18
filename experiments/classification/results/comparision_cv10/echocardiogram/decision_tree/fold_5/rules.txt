@@ -1,0 +1,20 @@
+
+CR 0: survival <= 8.25 and wall-motion-index <= 1.075 and epss <= 9.6 => class: 1, samples: 3, class_counts: {'0': 0, '1': 0}
+
+CR 1: survival <= 8.25 and wall-motion-index <= 1.075 and epss > 9.6 => class: 1, samples: 3, class_counts: {'0': 0, '1': 1}
+
+CR 2: survival <= 8.25 and wall-motion-index > 1.075 => class: 1, samples: 25, class_counts: {'0': 0, '1': 1}
+
+CR 3: survival > 8.25 and epss <= 15.4 and age-at-heart-attack <= 73.5 and survival <= 24.5 and age-at-heart-attack <= 61.5 => class: 0, samples: 10, class_counts: {'0': 0, '1': 0}
+
+CR 4: survival > 8.25 and epss <= 15.4 and age-at-heart-attack <= 73.5 and survival <= 24.5 and age-at-heart-attack > 61.5 => class: 0, samples: 12, class_counts: {'0': 1, '1': 0}
+
+CR 5: survival > 8.25 and epss <= 15.4 and age-at-heart-attack <= 73.5 and survival > 24.5 => class: 0, samples: 45, class_counts: {'0': 1, '1': 0}
+
+CR 6: survival > 8.25 and epss <= 15.4 and age-at-heart-attack > 73.5 => class: 0, samples: 4, class_counts: {'0': 0, '1': 0}
+
+CR 7: survival > 8.25 and epss > 15.4 and group <= 1.5 => class: 1, samples: 4, class_counts: {'0': 0, '1': 0}
+
+CR 8: survival > 8.25 and epss > 15.4 and group > 1.5 and pericardial-effusion <= 0.5 => class: 0, samples: 9, class_counts: {'0': 1, '1': 0}
+
+CR 9: survival > 8.25 and epss > 15.4 and group > 1.5 and pericardial-effusion > 0.5 => class: 1, samples: 3, class_counts: {'0': 0, '1': 0}

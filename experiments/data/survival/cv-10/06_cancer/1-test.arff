@@ -1,0 +1,84 @@
+% cancer {survival}
+%
+% The first six rows:
+%
+%   inst time status age sex ph.ecog ph.karno pat.karno meal.cal wt.loss
+% 1    3  306      2  74   1       1       90       100     1175      NA
+% 2    3  455      2  68   1       0       90        90     1225      15
+% 3    3 1010      1  56   1       0       90        90       NA      15
+% 4    5  210      2  57   1       1       90        60     1150      11
+% 5    1  883      2  60   1       0      100        90       NA       0
+% 6   12 1022      1  74   1       1       50        80      513       0
+%
+% Description:
+% 
+%      Survival in patients with advanced lung cancer from the North
+%      Central Cancer Treatment Group.  Performance scores rate how well
+%      the patient can perform usual daily activities.
+% 
+% Usage:
+% 
+%      lung
+%      cancer
+%      
+% Format:
+% 
+%        inst (deleted):       Institution code                                                
+%        survival_time (previosuly time):       Survival time in days                                           
+%        survival_status (previosuly status):     censoring status 1=censored, 2=dead                             
+%        age:        Age in years                                                    
+%        sex:        Male=1 Female=2                                                 
+%        ph.ecog:    ECOG performance score (0=good 5=dead)                          
+%        ph.karno:   Karnofsky performance score (bad=0-good=100) rated by physician 
+%        pat.karno:  Karnofsky performance score as rated by patient                 
+%        meal.cal:   Calories consumed at meals                                      
+%        wt.loss:    Weight loss in last six months                                  
+%       
+% Source:
+% 
+%      Terry Therneau
+% 
+% References:
+% 
+%      Loprinzi CL. Laurie JA. Wieand HS. Krook JE. Novotny PJ.  Kugler
+%      JW. Bartel J. Law M. Bateman M. Klatt NE. et al.  Prospective
+%      evaluation of prognostic variables from patient-completed
+%      questionnaires. North Central Cancer Treatment Group.  Journal of
+%      Clinical Oncology. 12(3):601-7, 1994.
+% 
+@relation cancer
+
+@attribute survival_time numeric
+@attribute survival_status numeric
+@attribute age numeric
+@attribute sex numeric
+@attribute ph.ecog numeric
+@attribute ph.karno numeric
+@attribute pat.karno numeric
+@attribute meal.cal numeric
+@attribute wt.loss numeric
+
+@data
+567,1,57,1,1,80,70,2600,60
+81,1,49,2,0,100,70,1175,-8
+394,1,72,1,0,90,80,?,0
+520,1,70,2,1,90,80,825,6
+814,1,65,1,2,70,60,513,28
+689,1,59,1,1,90,80,1300,15
+132,1,57,1,2,70,60,?,18
+60,1,65,2,1,90,80,1025,0
+305,1,48,2,1,80,90,538,29
+226,1,53,2,1,90,80,825,3
+529,0,54,2,1,80,100,975,-3
+283,1,80,1,1,80,100,1030,6
+550,1,69,2,1,70,80,910,0
+371,1,58,2,1,80,70,?,0
+337,1,56,1,0,100,100,1500,15
+62,1,65,2,1,80,90,1075,0
+301,0,61,1,1,90,100,825,2
+296,0,59,2,1,80,100,1025,0
+186,1,55,2,1,80,70,?,?
+224,0,55,2,0,80,90,?,23
+221,0,67,1,1,80,70,413,23
+13,1,65,1,1,80,90,?,10
+177,0,58,2,1,80,90,1060,0

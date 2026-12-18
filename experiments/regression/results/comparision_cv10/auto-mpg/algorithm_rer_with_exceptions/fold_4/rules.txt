@@ -1,0 +1,46 @@
+
+CR 0: IF horsepower >= 127.00 AND acceleration <= 14.95 AND horsepower <= 227.50 AND weight <= 5,047.50 AND weight <= 4,953.50 THEN class = {14.88} [11.98, 17.78] (p=68, n=12, P=92, N=266)
+
+CR 1: IF horsepower >= 127.00 AND acceleration <= 17.25 AND weight <= 4,953.50 AND displacement >= 165.50 AND horsepower <= 227.50 THEN class = {14.83} [11.94, 17.72] (p=72, n=14, P=92, N=266)
+
+CR 2: IF horsepower >= 127.00 AND displacement <= 447.50 AND acceleration >= 8.25 AND displacement <= 434.50 AND displacement <= 414.50 THEN class = {14.91} [11.93, 17.90] (p=68, n=14, P=92, N=266)
+
+CR 3: IF horsepower >= 117.50 AND displacement >= 159.50 AND horsepower <= 227.50 AND weight <= 5,047.50 AND horsepower <= 177.50 THEN class = {15.55} [12.58, 18.51] (p=67, n=8, P=108, N=250)
+
+CR 4: IF weight >= 3,013.50 AND horsepower <= 195.50 AND acceleration <= 22.05 AND displacement >= 125.00 AND horsepower >= 69.50 THEN class = {16.80} [12.99, 20.61] (p=117, n=17, P=142, N=216)
+
+CR 5: IF weight >= 3,013.50 AND weight <= 4,826.00 AND weight <= 4,715.50 AND weight <= 4,683.50 AND weight <= 4,662.50 THEN class = {17.03} [12.95, 21.12] (p=121, n=20, P=149, N=209)
+
+CR 6: IF weight >= 2,959.50 AND weight <= 4,826.00 AND horsepower >= 74.00 AND acceleration <= 22.05 AND displacement >= 125.00 THEN class = {16.79} [12.90, 20.69] (p=125, n=21, P=142, N=216)
+
+CR 7: IF displacement >= 159.50 AND weight >= 2,855.00 AND weight <= 4,826.00 AND horsepower >= 77.50 AND horsepower <= 227.50 THEN class = {16.80} [12.95, 20.65] (p=126, n=21, P=142, N=216)
+
+CR 8: IF displacement >= 159.50 AND horsepower >= 83.00 AND weight <= 4,928.50 AND acceleration <= 21.60 AND weight <= 4,826.00 THEN class = {16.98} [13.00, 20.95] (p=130, n=23, P=143, N=215)
+
+CR 9: IF weight >= 2,931.50 AND acceleration <= 20.00 AND weight <= 4,715.50 AND horsepower <= 227.50 AND weight <= 4,683.50 THEN class = {17.05} [12.97, 21.13] (p=124, n=19, P=149, N=209)
+
+CR 10: IF displacement >= 155.50 AND weight >= 2,735.00 AND acceleration <= 21.60 AND weight <= 4,953.50 AND acceleration <= 19.65 THEN class = {16.90} [12.95, 20.85] (p=130, n=27, P=143, N=215)
+
+CR 11: IF horsepower >= 111.00 AND acceleration <= 17.05 AND horsepower <= 227.50 AND weight <= 5,047.50 AND acceleration <= 16.35 THEN class = {15.79} [11.95, 19.63] (p=87, n=16, P=130, N=228)
+
+CR 12: IF weight >= 2,834.00 AND acceleration <= 19.10 AND displacement >= 120.50 AND weight >= 2,845.00 AND weight <= 4,953.50 THEN class = {17.02} [13.00, 21.04] (p=131, n=28, P=148, N=210)
+
+CR 13: IF horsepower >= 99.00 AND weight <= 4,928.50 AND weight >= 2,446.00 AND weight <= 4,826.00 AND horsepower <= 227.50 THEN class = {17.11} [12.99, 21.23] (p=120, n=28, P=149, N=209)
+
+CR 14: IF horsepower <= 70.50 AND horsepower >= 48.50 AND weight >= 1,764.00 AND displacement <= 133.50 AND origin = {3} THEN class = {34.85} [30.75, 38.95] (p=22, n=4, P=62, N=296)
+RR 14: IF model = {80} THEN class = {33.25} [26.15, 40.35] (p=16, n=10, P=116, N=242)
+ER 14: IF horsepower <= 70.50 AND horsepower >= 48.50 AND weight >= 1,764.00 AND displacement <= 133.50 AND origin = {3} AND model = {80} THEN class = {42.80} [38.76, 46.84] (p=2, n=1, P=11, N=347)
+
+CR 15: IF horsepower <= 70.50 AND horsepower >= 48.50 AND weight >= 1,764.00 AND displacement <= 133.50 AND cylinders = {4} THEN class = {33.47} [28.81, 38.14] (p=40, n=10, P=82, N=276)
+
+CR 16: IF horsepower <= 70.50 AND acceleration <= 21.60 AND cylinders = {4} AND displacement >= 69.50 AND displacement <= 106.50 THEN class = {33.51} [28.86, 38.15] (p=40, n=12, P=82, N=276)
+
+CR 17: IF horsepower <= 84.50 AND weight <= 3,481.00 AND acceleration <= 24.15 AND horsepower <= 71.50 AND horsepower >= 47.00 THEN class = {33.60} [28.75, 38.46] (p=47, n=14, P=83, N=275)
+
+CR 18: IF horsepower <= 84.50 AND weight <= 3,481.00 AND acceleration <= 24.15 AND acceleration <= 22.90 AND displacement >= 69.50 THEN class = {31.19} [25.94, 36.43] (p=82, n=29, P=116, N=242)
+
+CR 19: IF weight <= 2,742.50 AND horsepower <= 91.00 AND displacement <= 137.50 AND acceleration <= 21.90 AND cylinders = {4} THEN class = {31.04} [25.89, 36.18] (p=90, n=29, P=115, N=243)
+
+CR 20: IF weight <= 2,742.50 AND horsepower <= 91.00 AND weight <= 2,737.50 AND cylinders = {4} AND weight <= 2,715.50 THEN class = {30.75} [25.28, 36.21] (p=95, n=37, P=118, N=240)
+
+CR 21: IF weight <= 2,742.50 AND weight >= 1,829.50 AND acceleration >= 13.10 AND acceleration <= 22.90 AND weight >= 1,835.50 THEN class = {29.31} [23.85, 34.77] (p=107, n=38, P=136, N=222)

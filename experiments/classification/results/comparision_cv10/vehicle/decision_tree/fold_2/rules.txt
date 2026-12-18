@@ -1,0 +1,52 @@
+
+CR 0: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS <= 95.5 and PR.AXIS_ASPECT_RATIO <= 64.5 and SCATTER_RATIO <= 161.5 => class: saab, samples: 8, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 1: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS <= 95.5 and PR.AXIS_ASPECT_RATIO <= 64.5 and SCATTER_RATIO > 161.5 => class: opel, samples: 10, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 2: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS <= 95.5 and PR.AXIS_ASPECT_RATIO > 64.5 and PR.AXIS_ASPECT_RATIO <= 67.5 => class: bus, samples: 4, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 3: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS <= 95.5 and PR.AXIS_ASPECT_RATIO > 64.5 and PR.AXIS_ASPECT_RATIO > 67.5 => class: bus, samples: 18, class_counts: {'bus': 1, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 4: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS > 95.5 and SKEWNESS_ABOUT_MAJOR <= 69.5 and KURTOSIS_ABOUT_MINOR <= 199.5 => class: bus, samples: 3, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 5: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS > 95.5 and SKEWNESS_ABOUT_MAJOR <= 69.5 and KURTOSIS_ABOUT_MINOR > 199.5 => class: bus, samples: 5, class_counts: {'bus': 1, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 6: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS > 95.5 and SKEWNESS_ABOUT_MAJOR > 69.5 => class: bus, samples: 58, class_counts: {'bus': 1, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 7: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and MAX.LENGTH_RECTANGULARITY <= 173.5 and COMPACTNESS <= 103.5 and ELONGATEDNESS <= 31.5 => class: opel, samples: 21, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 8: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and MAX.LENGTH_RECTANGULARITY <= 173.5 and COMPACTNESS <= 103.5 and ELONGATEDNESS > 31.5 => class: saab, samples: 124, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 9: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and MAX.LENGTH_RECTANGULARITY <= 173.5 and COMPACTNESS > 103.5 and SCALED_RADIUS_OF_GYRATION <= 197.5 => class: opel, samples: 22, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 10: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and MAX.LENGTH_RECTANGULARITY <= 173.5 and COMPACTNESS > 103.5 and SCALED_RADIUS_OF_GYRATION > 197.5 => class: saab, samples: 61, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 11: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and MAX.LENGTH_RECTANGULARITY > 173.5 and COMPACTNESS <= 106 and HOLLOWS_RATIO <= 198.5 => class: opel, samples: 21, class_counts: {'bus': 0, 'opel': 1, 'saab': 0, 'van': 0}
+
+CR 12: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and MAX.LENGTH_RECTANGULARITY > 173.5 and COMPACTNESS <= 106 and HOLLOWS_RATIO > 198.5 => class: opel, samples: 6, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 13: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and MAX.LENGTH_RECTANGULARITY > 173.5 and COMPACTNESS > 106 => class: saab, samples: 3, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 14: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY <= 128.5 and COMPACTNESS <= 81.5 => class: opel, samples: 10, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 15: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY <= 128.5 and COMPACTNESS > 81.5 => class: saab, samples: 40, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 16: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY > 128.5 and SCATTER_RATIO <= 140.5 => class: van, samples: 86, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 17: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY > 128.5 and SCATTER_RATIO > 140.5 => class: saab, samples: 14, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 18: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY <= 76.5 and SKEWNESS_ABOUT_MINOR <= 10.5 => class: bus, samples: 110, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 19: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY <= 76.5 and SKEWNESS_ABOUT_MINOR > 10.5 => class: opel, samples: 16, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 20: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY > 76.5 and PR.AXIS_ASPECT_RATIO <= 61.5 => class: opel, samples: 18, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 21: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY > 76.5 and PR.AXIS_ASPECT_RATIO > 61.5 => class: van, samples: 5, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 22: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO <= 189.5 => class: bus, samples: 4, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 23: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO > 189.5 and SCALED_RADIUS_OF_GYRATION <= 126 => class: opel, samples: 3, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 24: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO > 189.5 and SCALED_RADIUS_OF_GYRATION > 126 and DISTANCE_CIRCULARITY <= 67 => class: van, samples: 6, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 25: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO > 189.5 and SCALED_RADIUS_OF_GYRATION > 126 and DISTANCE_CIRCULARITY > 67 => class: van, samples: 85, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 1}

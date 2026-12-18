@@ -1,0 +1,52 @@
+
+CR 0: IF surgery = {no} AND outcome = {lived} AND total_protein < 72.50 AND packed_cell_volume >= 33.50 THEN class = no (p=76, n=5, P=122, N=209)
+
+CR 1: IF surgery = {no} AND outcome = {lived} THEN class = no (p=89, n=12, P=122, N=209)
+
+CR 2: IF surgery = {no} AND rectal_temperature < 38.75 AND rectal_temperature >= 37.95 THEN class = no (p=54, n=5, P=122, N=209)
+
+CR 3: IF pain = {alert no pain} AND rectal_temperature >= 37.65 THEN class = no (p=31, n=2, P=122, N=209)
+
+CR 4: IF pulse < 58.00 AND mucous_membranes = {normal pink} AND rectal_temperature >= 37.45 AND packed_cell_volume >= 18.70 AND rectal_temperature < 38.75 THEN class = no (p=39, n=9, P=122, N=209)
+
+CR 5: IF respiratory_rate < 20.50 AND rectal_temperature >= 37.15 AND pulse < 90.00 AND pulse >= 33.00 AND total_protein >= 6.10 THEN class = no (p=40, n=22, P=122, N=209)
+
+CR 6: IF total_protein >= 58.50 AND total_protein < 69.50 AND packed_cell_volume < 56.50 AND pulse >= 39.00 THEN class = no (p=24, n=12, P=122, N=209)
+
+CR 7: IF respiratory_rate < 43.00 AND total_protein < 85.50 AND pulse >= 35.00 AND pulse < 135.00 AND respiratory_rate >= 8.50 THEN class = no (p=90, n=110, P=122, N=209)
+
+CR 8: IF Age = {adult} THEN class = no (p=115, n=193, P=122, N=209)
+
+CR 9: IF surgery = {yes} AND total_protein < 59.00 AND Age = {adult} AND pulse >= 53.00 THEN class = yes (p=71, n=0, P=209, N=122)
+
+CR 10: IF surgery = {yes} AND total_protein < 59.00 AND pulse >= 48.50 AND Age = {adult} THEN class = yes (p=79, n=1, P=209, N=122)
+
+CR 11: IF surgery = {yes} AND total_protein < 59.00 AND pulse < 116.00 AND pulse >= 53.00 THEN class = yes (p=71, n=0, P=209, N=122)
+
+CR 12: IF surgery = {yes} AND total_protein < 59.00 AND pulse >= 48.50 THEN class = yes (p=90, n=3, P=209, N=122)
+
+CR 13: IF surgery = {yes} AND total_protein < 59.00 AND total_protein >= 5.95 AND packed_cell_volume >= 31.50 AND Age = {adult} THEN class = yes (p=92, n=1, P=209, N=122)
+
+CR 14: IF surgery = {yes} AND total_protein < 59.00 AND packed_cell_volume >= 31.50 THEN class = yes (p=113, n=7, P=209, N=122)
+
+CR 15: IF surgery = {yes} AND packed_cell_volume >= 31.50 AND pulse >= 58.00 AND pulse < 116.00 AND total_protein < 80.50 THEN class = yes (p=86, n=1, P=209, N=122)
+
+CR 16: IF surgery = {yes} AND packed_cell_volume >= 31.50 AND pulse >= 58.00 AND packed_cell_volume < 73.00 AND rectal_temperature < 38.85 THEN class = yes (p=73, n=1, P=209, N=122)
+
+CR 17: IF surgery = {yes} AND packed_cell_volume >= 31.50 AND packed_cell_volume < 73.00 AND total_protein < 83.00 AND total_protein >= 5.95 THEN class = yes (p=131, n=12, P=209, N=122)
+
+CR 18: IF surgery = {yes} AND pulse < 116.00 AND pulse >= 58.00 THEN class = yes (p=97, n=5, P=209, N=122)
+
+CR 19: IF surgery = {yes} THEN class = yes (p=170, n=24, P=209, N=122)
+
+CR 20: IF abdomen = {distended small intestine} AND pulse >= 62.00 THEN class = yes (p=28, n=0, P=209, N=122)
+
+CR 21: IF outcome = {died} AND packed_cell_volume < 71.00 AND pulse < 126.00 THEN class = yes (p=51, n=0, P=209, N=122)
+
+CR 22: IF abdominal_distension = {moderate} AND nasogastric_tube = {slight} AND respiratory_rate < 38.00 THEN class = yes (p=24, n=0, P=209, N=122)
+
+CR 23: IF peristalsis = {absent} THEN class = yes (p=67, n=14, P=209, N=122)
+
+CR 24: IF pulse >= 54.50 AND pulse < 87.00 THEN class = yes (p=85, n=24, P=209, N=122)
+
+CR 25: IF packed_cell_volume >= 38.50 AND packed_cell_volume < 71.50 THEN class = yes (p=146, n=61, P=209, N=122)

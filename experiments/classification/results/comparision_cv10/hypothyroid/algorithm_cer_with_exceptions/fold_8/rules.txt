@@ -1,0 +1,44 @@
+
+CR 0: IF TSH <= 6.05 THEN class = negative (p=2726, n=2, P=3133, N=262)
+
+CR 1: IF TSH <= 6.50 THEN class = negative (p=2732, n=21, P=3133, N=262)
+
+CR 2: IF TSH <= 6.90 THEN class = negative (p=2737, n=33, P=3133, N=262)
+
+CR 3: IF TSH <= 7.30 THEN class = negative (p=2743, n=43, P=3133, N=262)
+
+CR 4: IF TSH <= 7.80 THEN class = negative (p=2748, n=49, P=3133, N=262)
+
+CR 5: IF TSH <= 8.55 THEN class = negative (p=2756, n=64, P=3133, N=262)
+
+CR 6: IF TSH_measured = {f} THEN class = negative (p=334, n=0, P=3133, N=262)
+
+CR 7: IF FTI >= 134.00 THEN class = negative (p=515, n=3, P=3133, N=262)
+
+CR 8: IF FTI >= 113.00 THEN class = negative (p=1202, n=21, P=3133, N=262)
+
+CR 9: IF FTI >= 103.50 THEN class = negative (p=1657, n=39, P=3133, N=262)
+
+CR 10: IF TT4 >= 90.00 THEN class = negative (p=2221, n=74, P=3133, N=262)
+
+CR 11: IF FTI >= 84.00 THEN class = negative (p=2519, n=101, P=3133, N=262)
+
+CR 12: IF on_thyroxine = {t} THEN class = negative (p=410, n=9, P=3133, N=262)
+
+CR 13: IF thyroid_surgery = {t} THEN class = negative (p=47, n=2, P=3133, N=262)
+
+CR 14: IF TSH >= 6.05 AND FTI >= 64.50 AND on_thyroxine = {f} AND TT4 <= 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=159, n=2, P=175, N=3220)
+
+CR 15: IF TSH >= 6.05 AND TT4 >= 63.50 AND on_thyroxine = {f} AND TT4 <= 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=164, n=7, P=175, N=3220)
+
+CR 16: IF FTI <= 53.50 AND TSH >= 6.15 THEN class = primary_hypothyroid (p=60, n=3, P=85, N=3310)
+
+CR 17: IF TSH >= 41.50 THEN class = primary_hypothyroid (p=52, n=10, P=85, N=3310)
+
+CR 18: IF FTI <= 61.00 AND TSH >= 5.85 THEN class = primary_hypothyroid (p=74, n=5, P=85, N=3310)
+
+CR 19: IF TSH >= 6.70 AND on_thyroxine = {f} AND sick = {f} AND age <= 74.00 AND query_on_thyroxine = {f} THEN class = primary_hypothyroid (p=70, n=137, P=85, N=3310)
+
+CR 20: IF TT4 <= 22.00 AND query_hypothyroid = {t} THEN class = secondary_hypothyroid (p=1, n=0, P=2, N=3393)
+
+CR 21: IF TT4 <= 48.00 AND TT4 >= 48.00 AND sex = {F} THEN class = secondary_hypothyroid (p=1, n=0, P=2, N=3393)

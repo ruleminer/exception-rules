@@ -1,0 +1,110 @@
+% Melanoma {riskRegression}
+%
+% The first six rows:
+%
+%   time status                    event invasion ici      epicel       ulcer thick    sex
+% 1   10      2       death.other.causes  level.1   2     present     present  6.76   Male
+% 2   30      2       death.other.causes  level.0   0 not present not present  0.65   Male
+% 3   35      0                 censored  level.1   2 not present not present  1.34   Male
+% 4   99      2       death.other.causes  level.0   2 not present not present  2.90 Female
+% 5  185      1 death.malignant.melanoma  level.2   2     present     present 12.08   Male
+% 6  204      1 death.malignant.melanoma  level.2   2 not present     present  4.84   Male
+%   age
+% 1  76
+% 2  56
+% 3  41
+% 4  71
+% 5  52
+% 6  28
+%
+% Description:
+% 
+%      In the period 1962-77, 205 patients with malignant melanoma
+%      (cancer of the skin) had a radical operation performed at Odense
+%      University Hospital, Denmark. All patients were followed until the
+%      end of 1977 by which time 134 were still alive while 71 had died
+%      (of out whom 57 had died from cancer and 14 from other causes).
+% 
+%      The object of the study was to assess the effect of risk factors
+%      on survival. Among such risk factors were the sex and age of the
+%      patients and the histological variables tumor thickness and
+%      ulceration (absent vs. present).
+% 
+% Usage:
+% 
+%      data(Melanoma)
+%      
+% Format:
+% 
+%      A data frame with 205 observations on the following 12 variables.
+% 
+%      �time� time in days from operation
+% 
+%      �event� a factor with levels �censored� �death.malignant.melanoma�
+%           �death.other.causes�
+% 
+%      �status� a numeric with values �0=censored�
+%           �1=death.malignant.melanoma� �2=death.other.causes�
+% 
+%      �invasion� a factor with levels �level.0�, �level.1�, �level.2�
+% 
+%      �ici� inflammatory cell infiltration (ICI): 0, 1, 2 or 3
+% 
+%      �epicel� a factor with levels �not present� �present�
+% 
+%      �ulcer� a factor with levels �not present� �present�
+% 
+%      �thick� tumour thickness (in 1/100 mm)
+% 
+%      �sex� a factor with levels �Female� �Male�
+% 
+%      �age� age at operation (years)
+% 
+% Source:
+% 
+%      <URL:
+%      http://192.38.117.59/~linearpredictors/?page=datasets&dataset=Melanoma>
+% 
+% References:
+% 
+%      Regression with linear predictors (2010)
+% 
+%      Andersen, P.K. and Skovgaard, L.T.
+% 
+%      Springer Verlag
+% 
+% Examples:
+% 
+%      data(Melanoma)
+%     
+@relation Melanoma
+@attribute invasion {'level.0','level.1','level.2'}
+@attribute ici numeric
+@attribute epicel {'not present','present'}
+@attribute ulcer {'not present','present'}
+@attribute thick numeric
+@attribute sex {'Female','Male'}
+@attribute age numeric
+@attribute survival_status numeric
+@attribute survival_time numeric
+@data
+'level.2',2,'present','present',4.84,'Male',63,1,426
+'level.2',3,'not present','present',7.06,'Male',72,1,621
+'level.2',3,'not present','present',7.73,'Male',54,1,659
+'level.1',2,'not present','present',4.83,'Male',52,1,967
+'level.0',1,'present','present',4.51,'Male',56,1,1506
+'level.2',2,'present','present',8.38,'Male',63,0,1508
+'level.0',2,'present','not present',0.97,'Male',20,0,1654
+'level.0',3,'not present','not present',0.64,'Female',66,0,2005
+'level.1',3,'not present','not present',3.06,'Female',52,1,2062
+'level.0',2,'not present','not present',1.13,'Male',35,0,2102
+'level.0',2,'present','not present',0.97,'Male',60,0,2361
+'level.0',1,'not present','present',1.29,'Female',45,0,2521
+'level.1',2,'not present','present',7.89,'Male',67,0,2542
+'level.1',2,'not present','present',3.22,'Female',42,0,2666
+'level.0',1,'present','not present',0.16,'Male',70,0,2984
+'level.2',1,'present','not present',7.09,'Male',47,0,3101
+'level.0',2,'present','not present',6.12,'Male',49,1,3182
+'level.0',0,'not present','not present',1.62,'Female',60,0,3476
+'level.2',2,'present','not present',3.87,'Female',52,0,4103
+'level.2',3,'present','present',7.06,'Male',29,0,4492

@@ -1,0 +1,52 @@
+
+CR 0: IF alm1 <= 0.35 THEN class = cp (p=92, n=4, P=128, N=174)
+
+CR 1: IF alm1 <= 0.37 THEN class = cp (p=99, n=9, P=128, N=174)
+
+CR 2: IF alm1 <= 0.38 THEN class = cp (p=104, n=11, P=128, N=174)
+
+CR 3: IF alm1 <= 0.42 THEN class = cp (p=110, n=26, P=128, N=174)
+
+CR 4: IF alm1 <= 0.46 AND gvh <= 0.56 AND aac <= 0.76 THEN class = cp (p=115, n=4, P=128, N=174)
+
+CR 5: IF mcg <= 0.45 AND alm1 <= 0.56 THEN class = cp (p=106, n=4, P=128, N=174)
+
+CR 6: IF alm1 >= 0.61 AND mcg <= 0.61 AND gvh >= 0.32 AND lip <= 0.48 THEN class = im (p=48, n=2, P=70, N=232)
+
+CR 7: IF alm1 >= 0.61 AND mcg <= 0.63 AND gvh >= 0.32 AND lip <= 0.48 AND alm2 >= 0.21 THEN class = im (p=52, n=6, P=70, N=232)
+
+CR 8: IF alm1 >= 0.61 AND mcg <= 0.69 AND gvh <= 0.78 AND gvh >= 0.32 AND alm2 >= 0.21 THEN class = im (p=57, n=11, P=70, N=232)
+
+CR 9: IF alm1 >= 0.61 AND mcg <= 0.74 AND gvh >= 0.32 AND gvh <= 0.70 AND lip <= 0.48 THEN class = im (p=62, n=13, P=70, N=232)
+
+CR 10: IF alm2 >= 0.62 AND gvh >= 0.32 AND gvh <= 0.70 AND lip <= 0.48 AND aac <= 0.74 THEN class = im (p=61, n=26, P=70, N=232)
+
+CR 11: IF mcg >= 0.84 AND mcg <= 0.85 THEN class = imS (p=1, n=0, P=2, N=300)
+
+CR 12: IF mcg >= 0.63 AND mcg <= 0.63 AND gvh <= 0.49 AND gvh >= 0.48 AND aac <= 0.67 THEN class = imS (p=1, n=0, P=2, N=300)
+
+CR 13: IF lip >= 0.74 AND gvh <= 0.43 THEN class = imL (p=1, n=0, P=1, N=301)
+
+CR 14: IF mcg >= 0.76 AND alm1 >= 0.72 THEN class = imU (p=12, n=0, P=32, N=270)
+
+CR 15: IF mcg >= 0.72 AND alm1 >= 0.66 AND mcg <= 0.89 AND alm2 <= 0.91 AND aac >= 0.49 THEN class = imU (p=15, n=1, P=32, N=270)
+
+CR 16: IF alm2 >= 0.61 AND mcg >= 0.64 AND alm2 <= 0.91 AND gvh <= 0.55 AND aac <= 0.70 THEN class = imU (p=22, n=8, P=32, N=270)
+
+CR 17: IF alm2 >= 0.61 AND mcg >= 0.58 AND gvh <= 0.60 AND alm2 <= 0.81 AND mcg <= 0.89 THEN class = imU (p=24, n=13, P=32, N=270)
+
+CR 18: IF aac >= 0.76 THEN class = om (p=9, n=0, P=18, N=284)
+
+CR 19: IF aac >= 0.71 AND mcg >= 0.42 AND mcg <= 0.81 THEN class = om (p=14, n=0, P=18, N=284)
+
+CR 20: IF lip >= 0.74 AND alm2 <= 0.44 THEN class = omL (p=4, n=0, P=4, N=298)
+
+CR 21: IF gvh >= 0.77 AND aac <= 0.65 THEN class = pp (p=18, n=0, P=47, N=255)
+
+CR 22: IF gvh >= 0.64 AND aac <= 0.49 AND mcg >= 0.61 AND alm1 >= 0.35 THEN class = pp (p=28, n=0, P=47, N=255)
+
+CR 23: IF gvh >= 0.58 AND aac <= 0.51 AND alm1 <= 0.68 AND alm1 >= 0.35 THEN class = pp (p=33, n=0, P=47, N=255)
+
+CR 24: IF gvh >= 0.56 AND aac <= 0.58 AND alm1 <= 0.70 AND mcg >= 0.42 AND alm1 >= 0.34 THEN class = pp (p=40, n=3, P=47, N=255)
+
+CR 25: IF alm2 <= 0.56 AND alm1 >= 0.35 AND aac <= 0.65 AND mcg >= 0.28 AND gvh >= 0.39 THEN class = pp (p=44, n=28, P=47, N=255)

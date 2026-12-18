@@ -1,0 +1,18 @@
+
+CR 0: survival <= 8.25 and epss <= 9.5 => class: 1, samples: 5, class_counts: {'0': 0, '1': 0}
+
+CR 1: survival <= 8.25 and epss > 9.5 => class: 1, samples: 25, class_counts: {'0': 0, '1': 1}
+
+CR 2: survival > 8.25 and survival <= 22.5 and fractional-shortening <= 0.205 and epss <= 7.9 => class: 0, samples: 4, class_counts: {'0': 1, '1': 0}
+
+CR 3: survival > 8.25 and survival <= 22.5 and fractional-shortening <= 0.205 and epss > 7.9 and survival <= 13.5 => class: 0, samples: 4, class_counts: {'0': 0, '1': 0}
+
+CR 4: survival > 8.25 and survival <= 22.5 and fractional-shortening <= 0.205 and epss > 7.9 and survival > 13.5 => class: 1, samples: 9, class_counts: {'0': 0, '1': 0}
+
+CR 5: survival > 8.25 and survival <= 22.5 and fractional-shortening > 0.205 => class: 0, samples: 13, class_counts: {'0': 1, '1': 0}
+
+CR 6: survival > 8.25 and survival > 22.5 and epss <= 26.8 and age-at-heart-attack <= 73.5 => class: 0, samples: 50, class_counts: {'0': 1, '1': 0}
+
+CR 7: survival > 8.25 and survival > 22.5 and epss <= 26.8 and age-at-heart-attack > 73.5 => class: 0, samples: 5, class_counts: {'0': 0, '1': 0}
+
+CR 8: survival > 8.25 and survival > 22.5 and epss > 26.8 => class: 0, samples: 3, class_counts: {'0': 0, '1': 0}

@@ -1,0 +1,94 @@
+
+CR 0: IF T3 >= 1.15 AND TT4 < 156.50 AND TT4 >= 56.50 THEN class = negative (p=2167, n=0, P=3186, N=208)
+
+CR 1: IF T3 >= 1.15 AND TT4 < 156.50 AND TT4 >= 49.00 AND hypopituitary = {f} THEN class = negative (p=2175, n=1, P=3186, N=208)
+
+CR 2: IF T3 >= 1.15 AND TT4 < 156.50 AND TT4 >= 40.00 AND hypopituitary = {f} THEN class = negative (p=2186, n=2, P=3186, N=208)
+
+CR 3: IF T3 >= 1.15 AND TT4 < 156.50 AND hypopituitary = {f} AND TT4 >= 20.50 THEN class = negative (p=2199, n=3, P=3186, N=208)
+
+CR 4: IF T3 >= 1.15 AND FTI < 163.50 AND TT4 >= 56.50 THEN class = negative (p=2124, n=0, P=3186, N=208)
+
+CR 5: IF T3 >= 1.15 AND TT4 < 159.50 AND hypopituitary = {f} THEN class = negative (p=2222, n=6, P=3186, N=208)
+
+CR 6: IF T3 >= 1.15 AND FTI < 171.50 AND TT4 >= 56.50 THEN class = negative (p=2154, n=1, P=3186, N=208)
+
+CR 7: IF T3 >= 1.15 AND FTI < 173.50 AND FTI >= 62.50 THEN class = negative (p=2146, n=2, P=3186, N=208)
+
+CR 8: IF T3 >= 1.15 AND FTI < 178.50 AND TT4 >= 56.50 THEN class = negative (p=2167, n=4, P=3186, N=208)
+
+CR 9: IF T3 >= 1.15 AND TT4 < 164.50 AND TT4 >= 56.50 THEN class = negative (p=2220, n=6, P=3186, N=208)
+
+CR 10: IF T3 >= 1.15 AND TT4 >= 56.50 AND TSH >= 0.04 AND TT4 < 179.50 THEN class = negative (p=2087, n=3, P=3186, N=208)
+
+CR 11: IF T3 >= 1.15 AND TT4 >= 56.50 AND TSH >= 0.04 AND TT4 < 191.50 THEN class = negative (p=2102, n=4, P=3186, N=208)
+
+CR 12: IF T3 >= 1.15 AND TT4 >= 56.50 AND TSH >= 0.04 THEN class = negative (p=2138, n=5, P=3186, N=208)
+
+CR 13: IF T3 >= 1.15 AND TT4 >= 56.50 AND TSH >= 0.02 THEN class = negative (p=2228, n=10, P=3186, N=208)
+
+CR 14: IF T3 >= 1.15 AND TT4 >= 56.50 AND FTI < 194.50 THEN class = negative (p=2184, n=9, P=3186, N=208)
+
+CR 15: IF T3 >= 1.15 AND TT4 >= 56.50 THEN class = negative (p=2354, n=14, P=3186, N=208)
+
+CR 16: IF T3 >= 1.15 AND hypopituitary = {f} THEN class = negative (p=2413, n=18, P=3186, N=208)
+
+CR 17: IF referral_source = {other} AND age < 72.50 AND TT4 < 156.50 AND TSH < 7.55 AND TT4 >= 47.00 THEN class = negative (p=1134, n=2, P=3186, N=208)
+
+CR 18: IF referral_source = {other} AND age < 72.50 AND TT4 < 156.50 AND TSH < 13.50 AND TT4 >= 47.00 THEN class = negative (p=1185, n=3, P=3186, N=208)
+
+CR 19: IF referral_source = {other} AND age < 72.50 AND TT4 < 156.50 AND query_hypothyroid = {f} AND sick = {f} THEN class = negative (p=1260, n=5, P=3186, N=208)
+
+CR 20: IF referral_source = {other} AND TT4 < 156.50 AND sick = {f} AND age < 70.50 THEN class = negative (p=1318, n=7, P=3186, N=208)
+
+CR 21: IF referral_source = {other} AND age < 72.50 THEN class = negative (p=1730, n=18, P=3186, N=208)
+
+CR 22: IF referral_source = {other} AND age < 77.50 AND query_on_thyroxine = {f} AND query_hypothyroid = {f} AND TT4 < 156.50 THEN class = negative (p=1363, n=8, P=3186, N=208)
+
+CR 23: IF referral_source = {other} AND age < 77.50 AND query_on_thyroxine = {f} AND query_hypothyroid = {f} THEN class = negative (p=1698, n=17, P=3186, N=208)
+
+CR 24: IF referral_source = {other} AND age < 77.50 AND query_on_thyroxine = {f} THEN class = negative (p=1832, n=21, P=3186, N=208)
+
+CR 25: IF referral_source = {other} AND age < 83.50 AND query_on_thyroxine = {f} THEN class = negative (p=1892, n=27, P=3186, N=208)
+
+CR 26: IF referral_source = {other} AND age < 84.50 AND query_on_thyroxine = {f} THEN class = negative (p=1901, n=28, P=3186, N=208)
+
+CR 27: IF T4U >= 1.15 THEN class = negative (p=461, n=0, P=3186, N=208)
+
+CR 28: IF T3_measured = {f} AND sex = {F} THEN class = negative (p=499, n=0, P=3186, N=208)
+
+CR 29: IF T3_measured = {f} AND TT4 >= 57.50 THEN class = negative (p=496, n=0, P=3186, N=208)
+
+CR 30: IF T4U >= 0.97 AND age < 69.50 AND hypopituitary = {f} AND FTI < 163.50 AND sick = {f} THEN class = negative (p=1171, n=10, P=3186, N=208)
+
+CR 31: IF age < 48.50 AND query_hypothyroid = {f} AND sick = {f} AND hypopituitary = {f} AND goitre = {f} THEN class = negative (p=1282, n=25, P=3186, N=208)
+
+CR 32: IF T3 >= 0.95 AND TT4 >= 70.50 AND TT4 < 156.50 AND query_hypothyroid = {f} AND age < 80.50 THEN class = negative (p=1907, n=34, P=3186, N=208)
+
+CR 33: IF T4U >= 0.85 AND query_hypothyroid = {f} AND age < 84.50 AND hypopituitary = {f} AND sick = {f} THEN class = negative (p=2095, n=65, P=3186, N=208)
+
+CR 34: IF age < 69.50 AND sick = {f} AND query_hypothyroid = {f} AND hypopituitary = {f} THEN class = negative (p=2371, n=83, P=3186, N=208)
+
+CR 35: IF age < 76.50 AND sick = {f} AND hypopituitary = {f} THEN class = negative (p=2859, n=142, P=3186, N=208)
+
+CR 36: IF sick = {f} AND sex = {F} AND age < 84.50 THEN class = negative (p=2001, n=106, P=3186, N=208)
+
+CR 37: IF T3 < 1.15 AND TT4 >= 53.00 AND FTI < 157.00 AND referral_source = {SVI} AND FTI >= 61.00 THEN class = sick (p=137, n=0, P=208, N=3186)
+
+CR 38: IF T3 < 1.15 AND TT4 >= 53.00 AND FTI < 157.00 AND FTI >= 61.50 AND TT4 < 144.00 THEN class = sick (p=167, n=15, P=208, N=3186)
+
+CR 39: IF T3 < 1.15 AND TT4 >= 53.00 AND referral_source = {SVI} AND TT4 < 135.50 AND TSH >= 0.03 THEN class = sick (p=143, n=5, P=208, N=3186)
+
+CR 40: IF T3 < 1.15 AND TT4 >= 50.50 AND referral_source = {SVI} AND TSH >= 0.03 AND TSH < 17.20 THEN class = sick (p=148, n=9, P=208, N=3186)
+
+CR 41: IF T3 < 1.15 AND TSH < 19.00 AND FTI < 157.00 AND referral_source = {SVI} AND T4U >= 0.53 THEN class = sick (p=145, n=5, P=208, N=3186)
+
+CR 42: IF T3 < 1.55 AND TSH < 14.60 AND on_thyroxine = {f} AND age >= 32.50 AND thyroid_surgery = {f} THEN class = sick (p=169, n=298, P=208, N=3186)
+
+CR 43: IF T3 < 1.85 AND T4U < 1.08 AND on_thyroxine = {f} AND TSH < 14.60 AND query_hyperthyroid = {f} THEN class = sick (p=163, n=590, P=208, N=3186)
+
+CR 44: IF referral_source = {SVI} AND T4U < 1.02 AND age >= 43.50 AND TSH < 19.00 AND TSH >= 0.01 THEN class = sick (p=129, n=395, P=208, N=3186)
+
+CR 45: IF T4U < 0.95 AND on_thyroxine = {f} AND TSH < 19.00 AND psych = {f} AND age >= 18.50 THEN class = sick (p=150, n=867, P=208, N=3186)
+
+CR 46: IF age >= 48.50 AND T4U < 1.12 AND on_thyroxine = {f} AND TSH >= 0.03 AND I131_treatment = {f} THEN class = sick (p=153, n=1037, P=208, N=3186)

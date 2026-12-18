@@ -1,0 +1,28 @@
+
+CR 0: IF time >= 157.50 AND sex = {2} AND time >= 168.00 AND time <= 424.50 AND age >= 36.50 THEN class = {0.70} [0.59, 0.81] (p=6, n=1, P=15, N=53)
+
+CR 1: IF time >= 157.50 AND sex = {2} AND time >= 168.00 AND time >= 181.00 AND time >= 187.50 THEN class = {0.64} [0.45, 0.83] (p=8, n=2, P=22, N=46)
+
+CR 2: IF age >= 54.50 AND time <= 356.00 AND time >= 12.50 AND time >= 22.00 AND sex = {2} THEN class = {1.14} [0.40, 1.87] (p=10, n=1, P=50, N=18)
+
+CR 3: IF time >= 145.00 AND time <= 549.00 AND age <= 64.50 AND time <= 523.50 AND time <= 479.00 THEN class = {0.64} [0.39, 0.89] (p=11, n=3, P=28, N=40)
+
+CR 4: IF time >= 110.50 AND time <= 549.00 AND time <= 523.50 AND sex = {2} AND status >= 0.50 THEN class = {0.91} [0.49, 1.33] (p=15, n=2, P=38, N=30)
+
+CR 5: IF status <= 0.50 AND age <= 42.50 AND sex = {2} AND time <= 109.50 AND disease_type = {3} THEN class = {0.72} [0.46, 0.98] (p=3, n=2, P=22, N=46)
+
+CR 6: IF status <= 0.50 AND time >= 10.50 AND sex = {2} AND time <= 110.50 AND age >= 23.50 THEN class = {0.89} [0.42, 1.36] (p=6, n=2, P=38, N=30)
+
+CR 7: IF age <= 45.50 AND age >= 38.50 AND time <= 62.00 AND time <= 42.50 THEN class = {0.83} [0.59, 1.08] (p=5, n=1, P=17, N=51)
+
+CR 8: IF age <= 45.50 AND age >= 25.00 THEN class = {0.98} [0.50, 1.47] (p=22, n=4, P=40, N=28)
+RR 8: IF age <= 29.00 THEN class = {1.43} [0.77, 2.10] (p=6, n=6, P=34, N=34)
+ER 8: IF age <= 45.50 AND age >= 25.00 AND age <= 29.00 THEN class = {2.30} [2.30, 2.30] (p=2, n=0, P=2, N=66)
+
+CR 9: IF time <= 68.00 AND time >= 25.50 AND age <= 66.00 AND status >= 0.50 AND time <= 64.50 THEN class = {1.47} [0.93, 2.02] (p=10, n=2, P=30, N=38)
+
+CR 10: IF time <= 68.00 AND age >= 31.00 AND time >= 7.50 AND time <= 64.50 AND time <= 60.50 THEN class = {1.31} [0.67, 1.95] (p=21, n=5, P=41, N=27)
+
+CR 11: IF time <= 68.00 AND status >= 0.50 AND age <= 66.00 AND time <= 38.50 AND age <= 53.50 THEN class = {1.60} [0.90, 2.30] (p=14, n=5, P=35, N=33)
+
+CR 12: IF time >= 549.00 AND sex = {1} AND disease_type = {2} THEN class = {0.20} [0.20, 0.20] (p=1, n=0, P=2, N=66)

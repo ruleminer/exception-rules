@@ -1,0 +1,24 @@
+
+CR 0: DS != Name_Shuttle and ALG != Name_Cascade and k <= 8.5 and ALG != Name_CART and ALG != Name_Default
+
+CR 1: DS != Name_Shuttle and ALG != Name_Cascade and k <= 8.5 and ALG != Name_CART and ALG = Name_Default
+
+CR 2: DS != Name_Shuttle and ALG != Name_Cascade and k <= 8.5 and ALG = Name_CART and T <= 2490
+
+CR 3: DS != Name_Shuttle and ALG != Name_Cascade and k <= 8.5 and ALG = Name_CART and T > 2490
+
+CR 4: DS != Name_Shuttle and ALG != Name_Cascade and k > 8.5 and ALG != Name_Default and ALG != Name_CART
+
+CR 5: DS != Name_Shuttle and ALG != Name_Cascade and k > 8.5 and ALG != Name_Default and ALG = Name_CART
+
+CR 6: DS != Name_Shuttle and ALG != Name_Cascade and k > 8.5 and ALG = Name_Default
+
+CR 7: DS != Name_Shuttle and ALG = Name_Cascade and NSRatio <= 46.9166 and skewness <= 0.73825
+
+CR 8: DS != Name_Shuttle and ALG = Name_Cascade and NSRatio <= 46.9166 and skewness > 0.73825 and kurtosis <= 18.5175
+
+CR 9: DS != Name_Shuttle and ALG = Name_Cascade and NSRatio <= 46.9166 and skewness > 0.73825 and kurtosis > 18.5175
+
+CR 10: DS != Name_Shuttle and ALG = Name_Cascade and NSRatio > 46.9166
+
+CR 11: DS = Name_Shuttle

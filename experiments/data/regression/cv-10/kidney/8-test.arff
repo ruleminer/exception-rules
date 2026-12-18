@@ -1,0 +1,41 @@
+% From:	McGilchrist and Aisbett, Biometrics 47, 461-66, 1991
+%
+% Data on the recurrence times to infection, at the point of insertion of
+% the catheter, for kidney patients using portable dialysis equipment.
+% Catheters may be removed for reasons other than infection, in which case
+% the observation is censored.  Each patient has exactly 2 observations.
+%
+% The data set has been used by several authors to illustrate random effects
+% ("frailty") models for survival data.  However, any non-zero estimate of the
+% random effect is almost entirely due to one outlier, subject 21.
+%
+% Variables: time, status, age,
+%	   sex (1=male, 2=female),
+%	   disease type (0=Glomerulo Nephritis, 1=Acute Nephritis,
+%	                 2=Polycystic Kidney Disease, 3=Other)
+%	   author's estimate of the frailty
+%
+% Changelog:
+% - remove column patient
+% - type of sex and disease_type was change to nominal
+%
+% Orginal set was downloaded from: http://lib.stat.cmu.edu/datasets/kidney
+%
+@relation whatever
+
+@attribute time numeric
+@attribute status numeric
+@attribute age numeric
+@attribute sex {1,2} 
+@attribute disease_type {3,0,1,2} 
+@attribute class numeric
+
+
+@data
+245,1,17,2,3,1.1
+96,1,35,2,1,1.4
+185,1,60,2,3,0.8
+24,0,30,2,3,0.6
+25,1,53,1,0,1.5
+119,1,22,2,3,2.2
+78,1,52,2,2,2.1

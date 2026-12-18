@@ -1,0 +1,90 @@
+
+CR 0: IF age <= 36.00 AND fbs = {0} AND age >= 31.50 THEN class = {212.80} [177.03, 248.57] (p=4, n=1, P=132, N=141)
+
+CR 1: IF trestbps <= 111.00 THEN class = {231.74} [193.89, 269.58] (p=27, n=7, P=162, N=111)
+RR 1: IF thalach >= 169.50 THEN class = {240.53} [193.26, 287.79] (p=36, n=17, P=187, N=86)
+ER 1: IF trestbps <= 111.00 AND thalach >= 169.50 THEN class = {181.33} [152.74, 209.93] (p=2, n=1, P=57, N=216)
+
+CR 2: IF thalach <= 104.00 AND oldpeak >= 1.10 AND sex = {1} AND thal = {7} THEN class = {277.40} [271.31, 283.49] (p=4, n=1, P=18, N=255)
+
+CR 3: IF thalach <= 104.00 AND age >= 54.50 AND age >= 56.50 AND thalach <= 101.00 AND age >= 58.00 THEN class = {227.83} [190.52, 265.15] (p=3, n=3, P=156, N=117)
+
+CR 4: IF age <= 40.50 AND num <= 0.50 AND fbs = {0} AND oldpeak <= 2.45 AND trestbps >= 106.00 THEN class = {212.88} [169.80, 255.95] (p=7, n=1, P=155, N=118)
+
+CR 5: IF thalach >= 185.50 AND fbs = {0} AND age >= 31.50 AND sex = {1} THEN class = {247.00} [222.88, 271.12] (p=2, n=3, P=107, N=166)
+
+CR 6: IF thalach >= 174.50 THEN class = {234.74} [194.28, 275.20] (p=21, n=6, P=172, N=101)
+RR 6: IF trestbps <= 109.00 THEN class = {237.20} [195.54, 278.86] (p=16, n=4, P=175, N=98)
+ER 6: IF thalach >= 174.50 AND trestbps <= 109.00 THEN class = {170.00} [141.00, 199.00] (p=2, n=0, P=42, N=231)
+
+CR 7: IF trestbps >= 151.00 AND age >= 64.50 AND trestbps >= 155.50 AND trestbps >= 158.00 AND trestbps <= 179.00 THEN class = {269.14} [223.20, 315.09] (p=6, n=1, P=160, N=113)
+
+CR 8: IF trestbps >= 151.00 AND age >= 64.50 AND oldpeak <= 1.95 AND age <= 70.50 AND thalach >= 114.00 THEN class = {260.56} [219.75, 301.36] (p=7, n=2, P=149, N=124)
+
+CR 9: IF trestbps >= 151.00 AND trestbps <= 162.00 AND age >= 46.00 AND age <= 63.50 AND thalach >= 106.50 THEN class = {260.17} [211.04, 309.29] (p=5, n=1, P=182, N=91)
+
+CR 10: IF trestbps >= 151.00 AND oldpeak <= 1.55 AND age >= 46.00 AND trestbps >= 153.00 AND trestbps >= 154.50 THEN class = {268.00} [224.05, 311.95] (p=14, n=4, P=156, N=117)
+
+CR 11: IF trestbps >= 151.00 AND age >= 53.00 AND trestbps >= 153.00 AND trestbps >= 154.50 AND thalach <= 150.50 THEN class = {259.35} [215.87, 302.84] (p=13, n=4, P=159, N=114)
+
+CR 12: IF trestbps >= 149.00 AND thalach <= 139.00 AND thalach <= 137.50 AND age <= 68.00 AND age >= 52.50 THEN class = {261.46} [224.87, 298.05] (p=11, n=2, P=136, N=137)
+
+CR 13: IF trestbps >= 149.00 AND slope = {2} AND trestbps <= 179.00 AND thalach >= 126.00 AND thalach <= 171.50 THEN class = {256.08} [207.22, 304.93] (p=12, n=1, P=181, N=92)
+
+CR 14: IF trestbps >= 149.00 AND trestbps <= 159.00 AND oldpeak >= 0.40 AND age <= 66.50 AND thalach <= 176.00 THEN class = {253.41} [206.25, 300.57] (p=15, n=2, P=175, N=98)
+
+CR 15: IF trestbps <= 113.00 THEN class = {229.10} [189.37, 268.82] (p=31, n=11, P=161, N=112)
+RR 15: IF thalach >= 174.50 THEN class = {234.74} [194.28, 275.20] (p=21, n=6, P=172, N=101)
+ER 15: IF trestbps <= 113.00 AND thalach >= 174.50 THEN class = {170.00} [141.00, 199.00] (p=2, n=0, P=42, N=231)
+
+CR 16: IF restecg = {2} AND age >= 65.50 THEN class = {279.94} [201.35, 358.53] (p=16, n=1, P=222, N=51)
+RR 16: IF thalach >= 150.50 THEN class = {251.56} [196.58, 306.54] (p=115, n=31, P=209, N=64)
+ER 16: IF restecg = {2} AND age >= 65.50 AND thalach >= 150.50 THEN class = {362.00} [244.93, 479.07] (p=3, n=1, P=130, N=143)
+
+CR 17: IF restecg = {2} AND age >= 43.50 AND trestbps <= 129.00 AND ca <= 2.50 AND thalach <= 185.50 THEN class = {263.03} [205.57, 320.48] (p=38, n=1, P=200, N=73)
+
+CR 18: IF restecg = {2} AND age >= 43.50 AND trestbps <= 131.00 AND ca <= 2.50 AND fbs = {0} THEN class = {260.39} [205.22, 315.56] (p=44, n=2, P=197, N=76)
+
+CR 19: IF restecg = {2} AND age >= 43.50 AND trestbps <= 131.00 AND thalach >= 128.00 AND trestbps >= 104.50 THEN class = {262.18} [205.69, 318.67] (p=40, n=4, P=199, N=74)
+
+CR 20: IF restecg = {2} AND age >= 43.50 AND trestbps <= 135.50 AND ca <= 2.50 AND thalach >= 106.50 THEN class = {257.07} [205.15, 308.99] (p=52, n=3, P=190, N=83)
+
+CR 21: IF restecg = {2} AND age >= 43.50 AND num <= 2.50 AND oldpeak <= 2.35 AND thalach >= 106.50 THEN class = {258.54} [206.56, 310.53] (p=75, n=8, P=191, N=82)
+
+CR 22: IF restecg = {2} AND age >= 43.50 AND num <= 2.50 AND ca <= 2.50 AND age <= 72.50 THEN class = {257.21} [205.77, 308.65] (p=78, n=12, P=190, N=83)
+
+CR 23: IF restecg = {2} AND age >= 43.50 AND thalach >= 110.00 AND oldpeak <= 5.20 AND fbs = {0} THEN class = {257.15} [205.35, 308.95] (p=82, n=13, P=190, N=83)
+
+CR 24: IF restecg = {2} AND oldpeak <= 2.90 AND thalach <= 173.50 AND thalach >= 111.50 AND age <= 75.50 THEN class = {257.47} [205.34, 309.61] (p=83, n=14, P=193, N=80)
+
+CR 25: IF age >= 65.50 AND num <= 3.50 AND trestbps <= 179.00 AND trestbps >= 113.50 AND trestbps <= 169.00 THEN class = {266.05} [192.77, 339.32] (p=21, n=1, P=235, N=38)
+
+CR 26: IF thalach <= 113.50 AND oldpeak >= 0.10 AND age <= 68.50 AND trestbps <= 148.00 AND age <= 65.50 THEN class = {248.83} [212.38, 285.29] (p=9, n=3, P=144, N=129)
+
+CR 27: IF age <= 42.50 AND restecg = {0} AND thalach <= 184.50 AND fbs = {0} AND trestbps <= 146.00 THEN class = {215.20} [173.02, 257.38] (p=12, n=3, P=157, N=116)
+
+CR 28: IF fbs = {1} AND num <= 2.50 AND oldpeak >= 0.05 AND thalach <= 176.00 AND thalach <= 173.50 THEN class = {241.96} [186.16, 297.75] (p=20, n=3, P=203, N=70)
+
+CR 29: IF age <= 50.50 AND thalach >= 162.50 THEN class = {229.54} [190.73, 268.34] (p=32, n=9, P=161, N=112)
+RR 29: IF trestbps <= 109.00 THEN class = {237.20} [195.54, 278.86] (p=16, n=4, P=175, N=98)
+ER 29: IF age <= 50.50 AND thalach >= 162.50 AND trestbps <= 109.00 THEN class = {185.50} [159.71, 211.29] (p=3, n=1, P=61, N=212)
+
+CR 30: IF age <= 50.50 AND num <= 0.50 AND age >= 40.50 AND trestbps <= 141.00 AND oldpeak >= 0.05 THEN class = {236.72} [197.75, 275.69] (p=15, n=3, P=164, N=109)
+
+CR 31: IF age <= 53.50 AND thalach >= 142.50 AND age >= 51.50 AND trestbps <= 146.00 AND thalach >= 145.00 THEN class = {226.00} [193.05, 258.95] (p=13, n=1, P=141, N=132)
+
+CR 32: IF age <= 53.50 AND thalach >= 138.50 AND trestbps <= 141.00 AND age >= 31.50 AND thalach <= 179.50 THEN class = {233.75} [195.63, 271.87] (p=57, n=19, P=165, N=108)
+
+CR 33: IF slope = {2} AND thalach >= 141.50 AND trestbps >= 109.00 AND oldpeak <= 2.70 AND oldpeak >= 0.15 THEN class = {256.74} [201.86, 311.61] (p=44, n=2, P=203, N=70)
+
+CR 34: IF slope = {2} AND thalach >= 125.50 AND thalach <= 141.50 THEN class = {226.57} [186.62, 266.51] (p=20, n=3, P=160, N=113)
+RR 34: IF oldpeak <= 0.05 THEN class = {245.29} [200.54, 290.03] (p=56, n=31, P=179, N=94)
+ER 34: IF slope = {2} AND thalach >= 125.50 AND thalach <= 141.50 AND oldpeak <= 0.05 THEN class = {178.50} [160.00, 197.00] (p=2, n=0, P=33, N=240)
+
+CR 35: IF slope = {2} AND age >= 45.50 AND thalach >= 114.50 AND trestbps <= 156.00 AND trestbps >= 113.50 THEN class = {249.98} [191.76, 308.21] (p=58, n=8, P=218, N=55)
+
+CR 36: IF age >= 46.50 AND thalach >= 141.50 AND trestbps <= 131.00 AND age >= 53.50 AND num <= 1.50 THEN class = {275.37} [209.36, 341.37] (p=28, n=2, P=205, N=68)
+
+CR 37: IF age >= 46.50 AND thalach >= 141.50 AND oldpeak <= 2.90 AND fbs = {0} AND thalach <= 168.50 THEN class = {260.73} [208.83, 312.63] (p=66, n=13, P=189, N=84)
+
+CR 38: IF age >= 46.50 AND oldpeak <= 3.30 AND age <= 70.50 AND trestbps <= 171.00 AND thalach >= 98.00 THEN class = {250.24} [200.42, 300.05] (p=138, n=44, P=188, N=85)

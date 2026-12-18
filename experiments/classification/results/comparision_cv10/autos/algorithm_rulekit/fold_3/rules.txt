@@ -1,0 +1,60 @@
+
+CR 0: IF normalized-losses < 69.50 THEN class = -1 (p=5, n=0, P=20, N=164)
+
+CR 1: IF make = {volvo} AND normalized-losses < 99.00 THEN class = -1 (p=6, n=0, P=20, N=164)
+
+CR 2: IF wheel-base >= 102.20 AND normalized-losses < 99.00 AND num-of-doors = {four} THEN class = -1 (p=16, n=0, P=20, N=164)
+
+CR 3: IF length >= 172.20 AND num-of-doors = {four} AND engine-size >= 109.50 AND horsepower < 169.00 AND peak-rpm >= 4,175.00 THEN class = -1 (p=20, n=30, P=20, N=164)
+
+CR 4: IF make = {volvo} AND normalized-losses >= 99.00 THEN class = -2 (p=2, n=0, P=2, N=182)
+
+CR 5: IF make = {peugot} THEN class = 0 (p=10, n=0, P=61, N=123)
+
+CR 6: IF city-mpg < 15.50 AND body-style = {sedan} THEN class = 0 (p=5, n=0, P=61, N=123)
+
+CR 7: IF drive-wheels = {4wd} AND wheel-base >= 94.50 AND engine-size < 133.50 THEN class = 0 (p=7, n=0, P=61, N=123)
+
+CR 8: IF make = {subaru} AND normalized-losses >= 84.00 THEN class = 0 (p=9, n=0, P=61, N=123)
+
+CR 9: IF make = {bmw} AND price >= 16,677.50 THEN class = 0 (p=6, n=1, P=61, N=123)
+
+CR 10: IF num-of-doors = {four} AND stroke < 3.05 AND length >= 162.50 AND width < 68.65 THEN class = 0 (p=20, n=0, P=61, N=123)
+
+CR 11: IF num-of-doors = {four} AND bore >= 3.37 AND length < 185.60 THEN class = 0 (p=17, n=0, P=61, N=123)
+
+CR 12: IF num-of-doors = {four} AND peak-rpm < 5,225.00 AND wheel-base < 101.80 AND curb-weight >= 2,059.00 AND height >= 52.05 THEN class = 0 (p=28, n=2, P=61, N=123)
+
+CR 13: IF num-of-doors = {four} AND compression-ratio < 9.10 AND wheel-base < 101.80 AND length >= 172.90 AND price < 17,187.50 THEN class = 0 (p=16, n=0, P=61, N=123)
+
+CR 14: IF wheel-base >= 95.50 AND height >= 52.25 AND length < 187.65 AND compression-ratio < 22.85 AND height < 59.45 THEN class = 0 (p=47, n=22, P=61, N=123)
+
+CR 15: IF num-of-doors = {four} AND city-mpg >= 37.50 THEN class = 0 (p=3, n=0, P=61, N=123)
+
+CR 16: IF curb-weight < 1,996.50 AND normalized-losses < 157.50 AND wheel-base >= 90.75 THEN class = 1 (p=22, n=0, P=49, N=135)
+
+CR 17: IF curb-weight < 2,045.00 AND normalized-losses < 157.50 AND bore >= 2.95 THEN class = 1 (p=24, n=0, P=49, N=135)
+
+CR 18: IF width < 64.30 AND normalized-losses >= 94.50 AND wheel-base >= 90.70 AND wheel-base < 94.80 THEN class = 1 (p=33, n=0, P=49, N=135)
+
+CR 19: IF bore < 3.18 AND peak-rpm >= 4,900.00 AND peak-rpm < 5,650.00 AND stroke >= 3.05 AND height >= 50.00 THEN class = 1 (p=31, n=7, P=49, N=135)
+
+CR 20: IF bore < 3.37 AND compression-ratio < 22.20 AND stroke < 3.50 AND height < 56.00 AND highway-mpg >= 24.50 THEN class = 1 (p=43, n=27, P=49, N=135)
+
+CR 21: IF num-of-doors = {two} AND stroke < 3.40 AND stroke >= 2.96 AND wheel-base >= 92.15 AND compression-ratio < 9.10 THEN class = 1 (p=12, n=3, P=49, N=135)
+
+CR 22: IF make = {volkswagen} AND height >= 55.65 THEN class = 2 (p=7, n=0, P=28, N=156)
+
+CR 23: IF length < 158.30 AND engine-size >= 91.00 AND fuel-system = {2bbl} THEN class = 2 (p=6, n=0, P=28, N=156)
+
+CR 24: IF num-of-doors = {two} AND bore >= 3.61 AND normalized-losses < 160.00 THEN class = 2 (p=8, n=0, P=28, N=156)
+
+CR 25: IF num-of-doors = {two} AND city-mpg >= 22.50 AND compression-ratio >= 8.65 AND stroke < 3.54 AND compression-ratio < 9.55 THEN class = 2 (p=17, n=17, P=28, N=156)
+
+CR 26: IF wheel-base < 100.10 AND wheel-base >= 97.25 AND fuel-system = {mpfi} AND body-style = {sedan} THEN class = 2 (p=9, n=0, P=28, N=156)
+
+CR 27: IF height < 50.40 AND wheel-base < 97.75 THEN class = 3 (p=15, n=0, P=24, N=160)
+
+CR 28: IF height < 52.20 AND price >= 11,697.00 AND curb-weight < 3,105.00 THEN class = 3 (p=16, n=0, P=24, N=160)
+
+CR 29: IF num-of-doors = {two} AND price >= 11,572.00 AND wheel-base < 99.15 AND highway-mpg < 29.50 THEN class = 3 (p=19, n=1, P=24, N=160)

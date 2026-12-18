@@ -1,0 +1,34 @@
+
+CR 0: wheel-base <= 94.8 and engine-size <= 108.5 and width <= 64.3 and normalized-losses <= 90.5 => class: 2, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 1: wheel-base <= 94.8 and engine-size <= 108.5 and width <= 64.3 and normalized-losses > 90.5 and curb-weight <= 1855.5 => class: 2, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 2: wheel-base <= 94.8 and engine-size <= 108.5 and width <= 64.3 and normalized-losses > 90.5 and curb-weight > 1855.5 => class: 1, samples: 33, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 3: wheel-base <= 94.8 and engine-size <= 108.5 and width > 64.3 => class: 2, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 1, '3': 0}
+
+CR 4: wheel-base <= 94.8 and engine-size > 108.5 and stroke <= 3.335 => class: 3, samples: 7, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 1}
+
+CR 5: wheel-base <= 94.8 and engine-size > 108.5 and stroke > 3.335 => class: 3, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 6: wheel-base > 94.8 and num-of-doors != four and normalized-losses <= 138 and fuel-system != 2bbl and normalized-losses <= 118.5 => class: 0, samples: 12, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 7: wheel-base > 94.8 and num-of-doors != four and normalized-losses <= 138 and fuel-system != 2bbl and normalized-losses > 118.5 => class: 2, samples: 8, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 1, '3': 0}
+
+CR 8: wheel-base > 94.8 and num-of-doors != four and normalized-losses <= 138 and fuel-system = 2bbl => class: 1, samples: 5, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 1, '2': 0, '3': 0}
+
+CR 9: wheel-base > 94.8 and num-of-doors != four and normalized-losses > 138 and width <= 65.1 => class: 2, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 10: wheel-base > 94.8 and num-of-doors != four and normalized-losses > 138 and width > 65.1 => class: 3, samples: 13, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 1}
+
+CR 11: wheel-base > 94.8 and num-of-doors = four and normalized-losses <= 75.5 and stroke <= 3.25 => class: -1, samples: 3, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 12: wheel-base > 94.8 and num-of-doors = four and normalized-losses <= 75.5 and stroke > 3.25 => class: -1, samples: 6, class_counts: {'-1': 1, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 13: wheel-base > 94.8 and num-of-doors = four and normalized-losses > 75.5 and make != volvo and num-of-cylinders != five => class: 0, samples: 69, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 14: wheel-base > 94.8 and num-of-doors = four and normalized-losses > 75.5 and make != volvo and num-of-cylinders = five => class: 1, samples: 5, class_counts: {'-1': 0, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 15: wheel-base > 94.8 and num-of-doors = four and normalized-losses > 75.5 and make = volvo and height <= 55.85 => class: -1, samples: 5, class_counts: {'-1': 1, '-2': 0, '0': 0, '1': 0, '2': 0, '3': 0}
+
+CR 16: wheel-base > 94.8 and num-of-doors = four and normalized-losses > 75.5 and make = volvo and height > 55.85 => class: -2, samples: 3, class_counts: {'-1': 0, '-2': 1, '0': 0, '1': 0, '2': 0, '3': 0}

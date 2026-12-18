@@ -1,0 +1,48 @@
+
+CR 0: cp != asympt and thal != normal and ca <= 0.5 and exang != yes and age <= 56.5 => class: <50, samples: 10, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 1: cp != asympt and thal != normal and ca <= 0.5 and exang != yes and age > 56.5 => class: <50, samples: 9, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 2: cp != asympt and thal != normal and ca <= 0.5 and exang = yes => class: >50_1, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 3: cp != asympt and thal != normal and ca > 0.5 and slope != up and chol <= 232 => class: >50_1, samples: 3, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 4: cp != asympt and thal != normal and ca > 0.5 and slope != up and chol > 232 => class: >50_1, samples: 7, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 5: cp != asympt and thal != normal and ca > 0.5 and slope = up => class: <50, samples: 3, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 6: cp != asympt and thal = normal and age <= 56.5 and thalach <= 152.5 and age <= 50 => class: <50, samples: 7, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 7: cp != asympt and thal = normal and age <= 56.5 and thalach <= 152.5 and age > 50 => class: <50, samples: 7, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 8: cp != asympt and thal = normal and age <= 56.5 and thalach > 152.5 => class: <50, samples: 57, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 9: cp != asympt and thal = normal and age > 56.5 and age <= 59.5 and trestbps <= 138 => class: >50_1, samples: 4, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 10: cp != asympt and thal = normal and age > 56.5 and age <= 59.5 and trestbps > 138 => class: <50, samples: 7, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 11: cp != asympt and thal = normal and age > 56.5 and age > 59.5 and sex != male => class: <50, samples: 15, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 12: cp != asympt and thal = normal and age > 56.5 and age > 59.5 and sex = male => class: <50, samples: 8, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 13: cp = asympt and ca <= 0.5 and thal != reversable_defect and oldpeak <= 1.7 and age <= 58.5 => class: <50, samples: 21, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 14: cp = asympt and ca <= 0.5 and thal != reversable_defect and oldpeak <= 1.7 and age > 58.5 => class: <50, samples: 11, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 15: cp = asympt and ca <= 0.5 and thal != reversable_defect and oldpeak > 1.7 => class: >50_1, samples: 3, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 16: cp = asympt and ca <= 0.5 and thal = reversable_defect and oldpeak <= 0.65 and age <= 42 => class: >50_1, samples: 3, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 17: cp = asympt and ca <= 0.5 and thal = reversable_defect and oldpeak <= 0.65 and age > 42 => class: <50, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 18: cp = asympt and ca <= 0.5 and thal = reversable_defect and oldpeak > 0.65 => class: >50_1, samples: 16, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 19: cp = asympt and ca > 0.5 and trestbps <= 109 => class: >50_1, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 20: cp = asympt and ca > 0.5 and trestbps > 109 and sex != female and thalach <= 106.5 => class: >50_1, samples: 7, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 21: cp = asympt and ca > 0.5 and trestbps > 109 and sex != female and thalach > 106.5 => class: >50_1, samples: 49, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 22: cp = asympt and ca > 0.5 and trestbps > 109 and sex = female and trestbps <= 136 => class: <50, samples: 3, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 23: cp = asympt and ca > 0.5 and trestbps > 109 and sex = female and trestbps > 136 => class: >50_1, samples: 8, class_counts: {'<50': 0, '>50_1': 1}

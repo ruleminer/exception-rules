@@ -1,0 +1,137 @@
+% pbc {survival}
+%
+% The first six rows:
+%
+%   id time status trt      age sex ascites hepato spiders edema bili chol albumin copper
+% 1  1  400      2   1 58.76523   f       1      1       1   1.0 14.5  261    2.60    156
+% 2  2 4500      0   1 56.44627   f       0      1       1   0.0  1.1  302    4.14     54
+% 3  3 1012      2   1 70.07255   m       0      0       0   0.5  1.4  176    3.48    210
+% 4  4 1925      2   1 54.74059   f       0      1       1   0.5  1.8  244    2.54     64
+% 5  5 1504      1   2 38.10541   f       0      1       1   0.0  3.4  279    3.53    143
+% 6  6 2503      2   2 66.25873   f       0      1       0   0.0  0.8  248    3.98     50
+%   alk.phos    ast trig platelet protime stage
+% 1   1718.0 137.95  172      190    12.2     4
+% 2   7394.8 113.52   88      221    10.6     3
+% 3    516.0  96.10   55      151    12.0     4
+% 4   6121.8  60.63   92      183    10.3     4
+% 5    671.0 113.15   72      136    10.9     3
+% 6    944.0  93.00   63       NA    11.0     3
+%
+% Description:
+% 
+%      D This data is from the Mayo Clinic trial in primary biliary
+%      cirrhosis (PBC) of the liver conducted between 1974 and 1984.  A
+%      total of 424 PBC patients, referred to Mayo Clinic during that
+%      ten-year interval, met eligibility criteria for the randomized
+%      placebo controlled trial of the drug D-penicillamine.  The first
+%      312 cases in the data set participated in the randomized trial and
+%      contain largely complete data.  The additional 112 cases did not
+%      participate in the clinical trial, but consented to have basic
+%      measurements recorded and to be followed for survival.  Six of
+%      those cases were lost to follow-up shortly after diagnosis, so the
+%      data here are on an additional 106 cases as well as the 312
+%      randomized participants.
+% 
+%      A nearly identical data set found in appendix D of Fleming and
+%      Harrington; this version has fewer missing values.
+% 
+% Usage:
+% 
+%      pbc
+%      
+% Format:
+% 
+%        age:       in years                                                      
+%        albumin:   serum albumin (g/dl)                                          
+%        alk.phos:  alkaline phosphotase (U/liter)                                
+%        ascites:   presence of ascites                                           
+%        ast:       aspartate aminotransferase, once called SGOT (U/ml)           
+%        bili:      serum bilirunbin (mg/dl)                                      
+%        chol:      serum cholesterol (mg/dl)                                     
+%        copper:    urine copper (ug/day)                                         
+%        edema:     0 no edema, 0.5 untreated or successfully treated             
+%                   1 edema despite diuretic therapy                              
+%        hepato:    presence of hepatomegaly or enlarged liver                    
+%        id (deleted):        case number                                                   
+%        platelet:  platelet count                                                
+%        protime:   standardised blood clotting time                              
+%        sex:       m/f                                                           
+%        spiders:   blood vessel malformations in the skin                        
+%        stage:     histologic stage of disease (needs biopsy)                    
+%        survival_status (previously status):    status at endpoint, 0 for censored or transplant, 1 for dead      
+%        surival_time (previously time):      number of days between registration and the earlier of death, 
+%                   transplantion, or study analysis in July, 1986                
+%        trt:       1/2/NA for D-penicillmain, placebo, not randomised            
+%        trig:      triglycerides (mg/dl)                                         
+%       
+% Source:
+% 
+%      T Therneau and P Grambsch (2000), _Modeling Survival Data:
+%      Extending the Cox Model_, Springer-Verlag, New York.  ISBN:
+%      0-387-98784-3.
+%
+@relation pbc
+
+@attribute survival_time numeric
+@attribute survival_status numeric
+@attribute trt numeric
+@attribute age numeric
+@attribute sex {f,m}
+@attribute ascites numeric
+@attribute hepato numeric
+@attribute spiders numeric
+@attribute edema numeric
+@attribute bili numeric
+@attribute chol numeric
+@attribute albumin numeric
+@attribute copper numeric
+@attribute alk.phos numeric
+@attribute ast numeric
+@attribute trig numeric
+@attribute platelet numeric
+@attribute protime numeric
+@attribute stage numeric
+
+@data
+4079,1,1,44.520192,m,0,1,0,0,2.1,456,4,124,5719,221.88,230,70,9.9,2
+4127,0,2,45.073238,f,0,0,0,0,0.7,298,4.1,40,661,106.95,66,324,11.3,2
+4025,0,2,41.793292,f,0,0,0,0,0.6,?,3.93,19,1826,71.3,?,474,10.9,2
+2386,1,1,50.540726,m,0,0,0,0,6,614,3.7,158,5084.4,206.4,93,362,10.6,1
+1434,1,1,39.19781,f,1,1,1,1,1.3,288,3.4,262,5487.2,73.53,125,254,11,4
+4365,0,1,58.38193,f,0,0,0,0,0.9,604,3.4,82,876,71.3,58,228,10.3,3
+1690,1,1,47.945243,f,0,1,0,0,6.3,436,3.02,75,2176,170.5,104,236,10.6,4
+2689,1,1,33.475702,m,0,0,0,0,1.6,660,4.22,94,1857,151.9,155,337,11,2
+611,1,2,71.893224,m,0,1,0,0.5,2,420,3.26,62,3196,77.5,91,344,11.4,3
+3445,1,2,55.457906,f,0,1,1,0,2,267,3.67,89,754,196.85,90,136,11.8,4
+3422,0,2,42.639288,f,0,0,1,0,0.7,303,4.19,81,1584,111.6,156,307,10.3,3
+1413,1,2,44.227242,f,0,1,1,0,17.4,1775,3.43,205,2065,165.85,97,418,11.5,3
+2475,0,1,36.492813,f,0,0,0,0,3.4,450,3.37,32,1408,116.25,118,313,11.2,2
+1536,1,2,45.760438,m,0,0,0,0,2.5,317,3.46,217,714,130.2,140,207,10.1,3
+186,1,2,58.817248,f,0,1,1,0,3.2,260,3.19,91,815,127.1,101,160,12,4
+2055,1,1,53.497604,f,0,0,0,0,0.3,233,4.08,20,622,66.65,68,358,9.9,3
+2574,0,1,52.668036,f,0,0,0,0,0.5,?,4.52,31,784,74.4,?,361,10.1,3
+733,1,2,35.791923,f,0,1,0,0,14,808,3.43,251,2870,153.45,137,268,11.5,3
+2365,0,1,44.626968,f,0,0,0,0,0.6,266,3.97,25,1164,102.3,102,201,10.1,2
+2221,0,2,37.05681,f,0,1,0,0,0.5,149,4.04,227,598,52.7,57,166,9.9,2
+597,1,2,46.264203,f,0,1,0,0,4.5,372,3.38,227,2310,167.4,135,240,12.4,3
+1951,0,1,50.182067,f,0,1,0,0,0.4,267,3.02,47,1001,133.3,87,265,10.6,3
+1614,0,1,58.264203,f,0,0,0,0,0.5,280,4.23,36,377,56,146,227,10.6,2
+1614,0,1,56.309377,f,0,0,0,0,0.5,318,3.32,52,613,70,260,279,10.2,3
+179,1,1,70.907598,f,1,1,1,1,6.6,222,2.33,138,620,106,91,195,12.1,4
+1433,0,2,56.15332,f,0,0,0,0,0.5,198,3.77,38,911,57,56,280,9.8,2
+1329,0,2,50.245038,m,0,1,0,0,8.6,546,3.73,84,1070,127,153,291,11.2,3
+939,0,1,62.332649,f,0,0,0,0,1.7,434,3.35,39,1713,171,100,234,10.2,2
+839,0,1,37.998631,f,0,0,0,0,2,247,3.16,69,1050,117,88,335,10.5,2
+4062,0,?,60,f,?,?,?,0,0.7,?,3.65,?,?,?,?,378,11,?
+2635,0,?,64.999316,f,?,?,?,0,2.1,?,3.34,?,?,?,?,155,10.1,4
+3492,0,?,60,f,?,?,?,0,0.6,?,4.38,?,?,?,?,269,10.6,2
+3231,0,?,50.001369,f,?,?,?,0,0.9,?,4.01,?,?,?,?,244,10.5,3
+3157,0,?,36,f,?,?,?,0,8.9,?,3.76,?,?,?,?,209,10.6,3
+2537,0,?,64,f,?,?,?,0,0.8,?,3.49,?,?,?,?,314,10.3,3
+1197,1,?,42.001369,f,?,?,?,0,4.4,?,4.52,?,?,?,?,102,10.8,4
+1980,0,?,51.000684,f,?,?,?,0,0.7,?,3.1,?,?,?,?,274,10.6,3
+1478,1,?,44,m,?,?,?,0,9.5,?,3.63,?,?,?,?,292,10.2,3
+1653,0,?,48.999316,f,?,?,?,0.5,13.6,?,3,?,?,?,?,233,9.9,3
+1560,0,?,40,f,?,?,?,0,0.9,?,3.5,?,?,?,?,117,10.9,4
+1368,0,?,68.999316,f,?,?,?,0,0.4,?,3.03,?,?,?,?,173,10.9,3
+1072,0,?,39.000684,f,?,?,?,0,1.5,?,3.81,?,?,?,?,255,10.8,3

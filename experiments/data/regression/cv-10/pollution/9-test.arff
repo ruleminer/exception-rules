@@ -1,0 +1,48 @@
+% Data from StatLib (ftp stat.cmu.edu/datasets)
+% 
+% This is the pollution data so loved by writers of papers on ridge regression.
+% Source: McDonald, G.C. and Schwing, R.C. (1973) 'Instabilities of regression
+% estimates relating air pollution to mortality', Technometrics, vol.15, 463-
+% 482.
+% Variables in order:
+% PREC   Average annual precipitation in inches
+% JANT   Average January temperature in degrees F
+% JULT   Same for July
+% OVR65  % of 1960 SMSA population aged 65 or older
+% POPN   Average household size
+% EDUC   Median school years completed by those over 22
+% HOUS   % of housing units which are sound & with all facilities
+% DENS   Population per sq. mile in urbanized areas, 1960
+% NONW   % non-white population in urbanized areas, 1960
+% WWDRK  % employed in white collar occupations
+% POOR   % of families with income < $3000
+% HC     Relative hydrocarbon pollution potential
+% NOX    Same for nitric oxides
+% SO@    Same for sulphur dioxide
+% HUMID  Annual average % relative humidity at 1pm
+% MORT   Total age-adjusted mortality rate per 100,000 (CLASS)
+@relation pollution
+@attribute PREC numeric
+@attribute JANT numeric
+@attribute JULT numeric
+@attribute OVR65 numeric
+@attribute POPN numeric
+@attribute EDUC numeric
+@attribute HOUS numeric
+@attribute DENS numeric
+@attribute NONW numeric
+@attribute WWDRK numeric
+@attribute POOR numeric
+@attribute HC numeric
+@attribute NOX numeric
+@attribute SO numeric
+@attribute HUMID numeric
+@attribute class numeric
+
+@data
+52.0,42.0,79.0,7.7,3.39,9.6,69.2,2302.0,22.2,41.3,24.2,18.0,8.0,27.0,56.0,1017.613
+31.0,27.0,74.0,7.2,3.44,10.8,87.0,4834.0,15.8,43.5,13.6,52.0,35.0,124.0,59.0,959.221
+31.0,45.0,85.0,7.3,3.22,11.4,80.7,1844.0,11.5,48.1,18.5,1.0,1.0,1.0,53.0,891.708
+42.0,40.0,77.0,6.1,3.45,10.4,71.8,2269.0,22.7,41.4,19.5,8.0,3.0,5.0,53.0,971.122
+35.0,40.0,64.0,9.6,3.02,12.2,82.5,3626.0,5.7,54.3,10.1,20.0,7.0,20.0,72.0,899.264
+38.0,28.0,72.0,8.9,3.48,10.7,79.8,3451.0,11.7,37.5,13.0,14.0,13.0,39.0,58.0,954.442

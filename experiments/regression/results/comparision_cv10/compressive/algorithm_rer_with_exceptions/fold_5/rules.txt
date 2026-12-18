@@ -1,0 +1,198 @@
+
+CR 0: IF Coarse Aggregate <= 821.00 AND Fine Aggregate <= 813.20 AND Coarse Aggregate <= 806.20 AND Superplasticizer >= 8.23 THEN class = {40.48} [39.53, 41.44] (p=4, n=1, P=46, N=881)
+
+CR 1: IF Coarse Aggregate <= 821.00 AND Fine Aggregate <= 813.20 AND Cement <= 436.00 AND Cement <= 326.25 AND Cement >= 143.85 THEN class = {32.61} [29.20, 36.02] (p=6, n=1, P=148, N=779)
+
+CR 2: IF Age >= 225.00 THEN class = {46.55} [35.82, 57.28] (p=22, n=4, P=337, N=590)
+RR 2: IF Coarse Aggregate >= 1,102.00 THEN class = {37.03} [15.65, 58.41] (p=29, n=21, P=705, N=222)
+ER 2: IF Age >= 225.00 AND Coarse Aggregate >= 1,102.00 THEN class = {65.48} [57.63, 73.33] (p=1, n=2, P=76, N=851)
+
+CR 3: IF Age >= 95.50 THEN class = {45.70} [35.82, 55.59] (p=73, n=25, P=314, N=613)
+RR 3: IF Coarse Aggregate >= 1,111.30 THEN class = {41.98} [20.89, 63.06] (p=22, n=18, P=670, N=257)
+ER 3: IF Age >= 95.50 AND Coarse Aggregate >= 1,111.30 THEN class = {63.50} [55.14, 71.87] (p=4, n=2, P=103, N=824)
+
+CR 4: IF Fine Aggregate <= 608.40 AND Age >= 42.00 AND Age <= 317.50 AND Age <= 225.00 AND Age <= 135.00 THEN class = {41.90} [34.64, 49.16] (p=3, n=2, P=259, N=668)
+
+CR 5: IF Fine Aggregate <= 608.40 AND Age >= 5.00 AND Cement >= 379.75 AND Age <= 59.00 THEN class = {36.61} [34.43, 38.79] (p=4, n=2, P=88, N=839)
+
+CR 6: IF Fine Aggregate <= 608.40 AND Age >= 5.00 AND Age <= 317.50 AND Age <= 42.00 AND Cement <= 451.25 THEN class = {34.85} [27.89, 41.80] (p=7, n=2, P=309, N=618)
+
+CR 7: IF Superplasticizer >= 15.95 AND Age >= 42.00 AND Water >= 152.45 THEN class = {64.75} [64.30, 65.20] (p=6, n=0, P=8, N=919)
+
+CR 8: IF Superplasticizer >= 15.95 AND Age >= 42.00 AND Blast Furnace Slag >= 100.05 AND Water <= 152.45 THEN class = {72.86} [65.88, 79.84] (p=3, n=2, P=50, N=877)
+
+CR 9: IF Superplasticizer >= 15.95 AND Fine Aggregate >= 844.25 AND Age >= 5.00 AND Age >= 17.50 AND Cement <= 478.15 THEN class = {58.78} [46.01, 71.56] (p=12, n=1, P=200, N=727)
+
+CR 10: IF Superplasticizer >= 15.95 AND Fine Aggregate >= 844.25 AND Age >= 5.00 AND Water >= 134.20 AND Age <= 73.50 THEN class = {53.76} [41.13, 66.39] (p=12, n=1, P=257, N=670)
+
+CR 11: IF Superplasticizer >= 15.95 AND Fine Aggregate >= 844.25 AND Water >= 134.20 AND Cement >= 284.30 THEN class = {53.99} [42.98, 65.00] (p=13, n=7, P=214, N=713)
+
+CR 12: IF Superplasticizer >= 15.95 AND Cement <= 151.90 AND Cement >= 143.80 THEN class = {20.23} [11.99, 28.46] (p=4, n=1, P=274, N=653)
+
+CR 13: IF Superplasticizer >= 15.95 AND Cement >= 321.50 AND Age >= 17.50 AND Superplasticizer <= 30.20 AND Age <= 73.50 THEN class = {61.47} [54.36, 68.58] (p=14, n=3, P=101, N=826)
+
+CR 14: IF Superplasticizer >= 15.95 AND Cement >= 321.50 AND Blast Furnace Slag <= 153.10 AND Blast Furnace Slag >= 55.65 AND Water <= 152.45 THEN class = {58.17} [49.00, 67.33] (p=8, n=4, P=155, N=772)
+
+CR 15: IF Superplasticizer >= 15.95 AND Superplasticizer <= 30.20 AND Fine Aggregate >= 642.00 AND Superplasticizer >= 17.20 THEN class = {50.48} [33.54, 67.43] (p=21, n=5, P=437, N=490)
+RR 15: IF Age >= 73.00 THEN class = {46.92} [34.12, 59.72] (p=118, n=46, P=373, N=554)
+ER 15: IF Superplasticizer >= 15.95 AND Superplasticizer <= 30.20 AND Fine Aggregate >= 642.00 AND Superplasticizer >= 17.20 AND Age >= 73.00 THEN class = {67.75} [58.77, 76.73] (p=3, n=1, P=84, N=843)
+
+CR 16: IF Age >= 73.00 THEN class = {46.92} [34.12, 59.72] (p=118, n=46, P=373, N=554)
+RR 16: IF Superplasticizer >= 8.04 THEN class = {42.68} [25.16, 60.21] (p=229, n=135, P=568, N=359)
+ER 16: IF Age >= 73.00 AND Superplasticizer >= 8.04 THEN class = {60.46} [48.45, 72.47] (p=24, n=15, P=181, N=746)
+
+CR 17: IF Age <= 5.00 THEN class = {18.87} [9.04, 28.69] (p=82, n=39, P=312, N=615)
+RR 17: IF Cement <= 139.65 THEN class = {21.21} [9.37, 33.04] (p=19, n=15, P=400, N=527)
+ER 17: IF Age <= 5.00 AND Cement <= 139.65 THEN class = {5.82} [4.14, 7.51] (p=3, n=2, P=14, N=913)
+
+CR 18: IF Age >= 42.00 AND Coarse Aggregate <= 901.50 AND Water <= 205.50 AND Blast Furnace Slag >= 11.00 AND Cement <= 483.00 THEN class = {64.09} [53.57, 74.62] (p=18, n=1, P=128, N=799)
+
+CR 19: IF Age >= 42.00 AND Superplasticizer >= 11.87 AND Age <= 95.50 AND Fine Aggregate >= 774.23 AND Superplasticizer <= 30.20 THEN class = {60.20} [53.59, 66.81] (p=18, n=2, P=97, N=830)
+
+CR 20: IF Age >= 42.00 AND Superplasticizer >= 11.61 AND Superplasticizer <= 22.70 THEN class = {59.63} [51.03, 68.23] (p=28, n=5, P=139, N=788)
+RR 20: IF Superplasticizer >= 18.15 THEN class = {55.05} [41.36, 68.75] (p=16, n=11, P=267, N=660)
+ER 20: IF Age >= 42.00 AND Superplasticizer >= 11.61 AND Superplasticizer <= 22.70 AND Superplasticizer >= 18.15 THEN class = {73.40} [65.69, 81.11] (p=2, n=2, P=53, N=874)
+
+CR 21: IF Age >= 42.00 AND Water <= 154.31 AND Fine Aggregate <= 896.73 AND Fine Aggregate <= 888.06 AND Fine Aggregate >= 767.95 THEN class = {64.27} [54.12, 74.42] (p=17, n=4, P=120, N=807)
+
+CR 22: IF Age >= 42.00 AND Superplasticizer <= 11.00 THEN class = {44.32} [33.09, 55.54] (p=138, n=51, P=370, N=557)
+RR 22: IF Coarse Aggregate <= 885.95 THEN class = {42.85} [26.87, 58.83] (p=101, n=55, P=525, N=402)
+ER 22: IF Age >= 42.00 AND Superplasticizer <= 11.00 AND Coarse Aggregate <= 885.95 THEN class = {68.00} [62.07, 73.93] (p=2, n=4, P=48, N=879)
+
+CR 23: IF Age >= 42.00 AND Coarse Aggregate >= 926.75 THEN class = {47.11} [34.15, 60.08] (p=156, n=61, P=376, N=551)
+RR 23: IF Superplasticizer >= 10.87 THEN class = {45.44} [27.51, 63.36] (p=132, n=74, P=544, N=383)
+ER 23: IF Age >= 42.00 AND Coarse Aggregate >= 926.75 AND Superplasticizer >= 10.87 THEN class = {63.40} [51.41, 75.38] (p=22, n=19, P=157, N=770)
+
+CR 24: IF Fly Ash >= 184.50 AND Blast Furnace Slag <= 50.50 AND Fly Ash >= 189.95 THEN class = {12.52} [9.27, 15.77] (p=3, n=2, P=98, N=829)
+
+CR 25: IF Cement >= 535.65 AND Age >= 5.00 AND Age <= 225.00 AND Age <= 135.00 AND Age <= 59.00 THEN class = {64.31} [55.17, 73.46] (p=3, n=2, P=107, N=820)
+
+CR 26: IF Cement >= 518.00 AND Age >= 21.00 AND Age <= 135.50 AND Cement <= 535.65 AND Age <= 90.50 THEN class = {59.13} [52.60, 65.67] (p=6, n=2, P=102, N=825)
+
+CR 27: IF Fly Ash >= 183.00 AND Fly Ash <= 194.95 AND Fly Ash <= 193.95 AND Superplasticizer <= 14.00 THEN class = {21.08} [15.90, 26.26] (p=2, n=3, P=173, N=754)
+
+CR 28: IF Age <= 10.50 THEN class = {22.22} [9.35, 35.10] (p=166, n=69, P=448, N=479)
+RR 28: IF Cement <= 135.85 THEN class = {18.69} [8.26, 29.11] (p=13, n=13, P=322, N=605)
+ER 28: IF Age <= 10.50 AND Cement <= 135.85 THEN class = {7.81} [4.98, 10.63] (p=7, n=3, P=40, N=887)
+
+CR 29: IF Coarse Aggregate <= 838.05 AND Fly Ash >= 132.30 AND Water >= 185.30 AND Cement <= 355.95 AND Blast Furnace Slag <= 210.50 THEN class = {33.16} [24.16, 42.16] (p=8, n=1, P=391, N=536)
+
+CR 30: IF Coarse Aggregate <= 838.05 AND Coarse Aggregate >= 824.65 AND Cement >= 145.45 AND Cement <= 264.75 AND Water <= 203.10 THEN class = {34.39} [31.45, 37.33] (p=6, n=1, P=129, N=798)
+
+CR 31: IF Coarse Aggregate <= 838.05 AND Coarse Aggregate >= 824.65 AND Blast Furnace Slag <= 230.25 AND Blast Furnace Slag <= 210.00 AND Water <= 203.10 THEN class = {42.75} [29.09, 56.41] (p=9, n=1, P=474, N=453)
+
+CR 32: IF Coarse Aggregate <= 838.05 AND Water >= 178.50 AND Fly Ash <= 175.50 AND Age <= 42.00 AND Cement >= 143.85 THEN class = {37.92} [28.32, 47.51] (p=25, n=3, P=380, N=547)
+
+CR 33: IF Age <= 21.00 THEN class = {23.51} [11.01, 36.02] (p=200, n=90, P=445, N=482)
+RR 33: IF Cement <= 158.90 THEN class = {22.69} [12.26, 33.11] (p=75, n=42, P=369, N=558)
+ER 33: IF Age <= 21.00 AND Cement <= 158.90 THEN class = {8.64} [5.12, 12.17] (p=11, n=7, P=55, N=872)
+
+CR 34: IF Cement >= 442.50 AND Superplasticizer >= 9.25 AND Age >= 5.00 AND Blast Furnace Slag <= 70.60 AND Age >= 17.50 THEN class = {55.52} [51.09, 59.95] (p=8, n=3, P=87, N=840)
+
+CR 35: IF Cement >= 442.50 AND Blast Furnace Slag <= 25.00 AND Superplasticizer >= 0.95 AND Age <= 73.50 AND Cement <= 535.65 THEN class = {50.17} [38.89, 61.45] (p=21, n=5, P=295, N=632)
+
+CR 36: IF Cement >= 442.50 AND Age >= 21.00 AND Fine Aggregate >= 621.60 AND Age <= 90.50 AND Coarse Aggregate >= 811.50 THEN class = {60.34} [51.93, 68.76] (p=20, n=9, P=134, N=793)
+
+CR 37: IF Cement <= 153.80 AND Blast Furnace Slag <= 116.80 AND Water <= 188.20 AND Cement <= 151.80 AND Cement <= 151.30 THEN class = {15.99} [12.17, 19.82] (p=14, n=1, P=120, N=807)
+
+CR 38: IF Cement <= 153.80 AND Blast Furnace Slag <= 116.80 AND Age >= 17.50 AND Fly Ash <= 177.00 AND Coarse Aggregate <= 1,001.90 THEN class = {16.40} [11.84, 20.97] (p=12, n=1, P=135, N=792)
+
+CR 39: IF Cement <= 153.80 AND Cement >= 152.30 THEN class = {20.24} [13.07, 27.42] (p=10, n=2, P=242, N=685)
+RR 39: IF Age <= 10.50 THEN class = {22.22} [9.35, 35.10] (p=166, n=69, P=448, N=479)
+ER 39: IF Cement <= 153.80 AND Cement >= 152.30 AND Age <= 10.50 THEN class = {6.58} [4.78, 8.37] (p=2, n=0, P=21, N=906)
+
+CR 40: IF Cement <= 153.80 AND Blast Furnace Slag <= 136.15 THEN class = {17.72} [10.53, 24.91] (p=23, n=6, P=222, N=705)
+RR 40: IF Age <= 10.50 THEN class = {22.22} [9.35, 35.10] (p=166, n=69, P=448, N=479)
+ER 40: IF Cement <= 153.80 AND Blast Furnace Slag <= 136.15 AND Age <= 10.50 THEN class = {6.58} [4.78, 8.37] (p=2, n=0, P=21, N=906)
+
+CR 41: IF Cement <= 153.80 AND Coarse Aggregate <= 867.90 THEN class = {26.36} [19.22, 33.51] (p=14, n=3, P=276, N=651)
+RR 41: IF Blast Furnace Slag <= 0.01 THEN class = {31.79} [17.06, 46.52] (p=281, n=146, P=569, N=358)
+ER 41: IF Cement <= 153.80 AND Coarse Aggregate <= 867.90 AND Blast Furnace Slag <= 0.01 THEN class = {13.86} [11.51, 16.21] (p=2, n=1, P=75, N=852)
+
+CR 42: IF Cement <= 153.80 AND Blast Furnace Slag <= 163.15 THEN class = {18.87} [11.50, 26.25] (p=36, n=11, P=246, N=681)
+RR 42: IF Age <= 10.50 THEN class = {22.22} [9.35, 35.10] (p=166, n=69, P=448, N=479)
+ER 42: IF Cement <= 153.80 AND Blast Furnace Slag <= 163.15 AND Age <= 10.50 THEN class = {6.62} [5.01, 8.24] (p=2, n=3, P=17, N=910)
+
+CR 43: IF Cement <= 153.80 AND Blast Furnace Slag <= 171.40 THEN class = {21.20} [12.06, 30.34] (p=43, n=12, P=310, N=617)
+RR 43: IF Age <= 10.50 THEN class = {22.22} [9.35, 35.10] (p=166, n=69, P=448, N=479)
+ER 43: IF Cement <= 153.80 AND Blast Furnace Slag <= 171.40 AND Age <= 10.50 THEN class = {6.62} [5.01, 8.24] (p=2, n=3, P=17, N=910)
+
+CR 44: IF Cement <= 153.80 AND Coarse Aggregate >= 975.40 THEN class = {21.83} [12.03, 31.63] (p=23, n=6, P=333, N=594)
+RR 44: IF Age <= 21.00 THEN class = {23.51} [11.01, 36.02] (p=200, n=90, P=445, N=482)
+ER 44: IF Cement <= 153.80 AND Coarse Aggregate >= 975.40 AND Age <= 21.00 THEN class = {10.05} [6.84, 13.27] (p=2, n=1, P=70, N=857)
+
+CR 45: IF Cement <= 153.80 AND Coarse Aggregate >= 919.30 THEN class = {22.10} [12.16, 32.04] (p=44, n=17, P=342, N=585)
+RR 45: IF Age <= 21.00 THEN class = {23.51} [11.01, 36.02] (p=200, n=90, P=445, N=482)
+ER 45: IF Cement <= 153.80 AND Coarse Aggregate >= 919.30 AND Age <= 21.00 THEN class = {8.73} [5.34, 12.12] (p=6, n=4, P=55, N=872)
+
+CR 46: IF Water >= 218.85 THEN class = {39.64} [28.57, 50.71] (p=40, n=16, P=412, N=515)
+RR 46: IF Superplasticizer >= 5.82 THEN class = {40.54} [23.75, 57.32] (p=333, n=164, P=590, N=337)
+ER 46: IF Water >= 218.85 AND Superplasticizer >= 5.82 THEN class = {23.48} [14.01, 32.95] (p=7, n=3, P=331, N=596)
+
+CR 47: IF Cement >= 400.90 AND Age >= 21.00 AND Water <= 190.50 AND Water <= 187.50 AND Fine Aggregate <= 890.40 THEN class = {63.70} [55.08, 72.32] (p=36, n=15, P=106, N=821)
+
+CR 48: IF Cement >= 395.00 AND Age >= 21.00 AND Water <= 205.50 AND Coarse Aggregate >= 811.50 AND Fine Aggregate <= 894.85 THEN class = {60.53} [50.36, 70.71] (p=49, n=22, P=155, N=772)
+
+CR 49: IF Cement <= 157.50 THEN class = {23.03} [12.63, 33.42] (p=74, n=38, P=376, N=551)
+RR 49: IF Age <= 21.00 THEN class = {23.51} [11.01, 36.02] (p=200, n=90, P=445, N=482)
+ER 49: IF Cement <= 157.50 AND Age <= 21.00 THEN class = {8.59} [4.96, 12.21] (p=10, n=7, P=58, N=869)
+
+CR 50: IF Water <= 153.70 THEN class = {53.02} [36.62, 69.42] (p=55, n=26, P=388, N=539)
+RR 50: IF Coarse Aggregate >= 1,118.90 THEN class = {47.69} [29.00, 66.38] (p=20, n=13, P=534, N=393)
+ER 50: IF Water <= 153.70 AND Coarse Aggregate >= 1,118.90 THEN class = {76.87} [71.99, 81.75] (p=2, n=0, P=26, N=901)
+
+CR 51: IF Cement <= 159.90 THEN class = {23.02} [12.58, 33.45] (p=79, n=42, P=376, N=551)
+RR 51: IF Age <= 21.00 THEN class = {23.51} [11.01, 36.02] (p=200, n=90, P=445, N=482)
+ER 51: IF Cement <= 159.90 AND Age <= 21.00 THEN class = {8.64} [5.12, 12.17] (p=11, n=7, P=55, N=872)
+
+CR 52: IF Cement >= 360.80 AND Age >= 5.00 AND Water <= 179.55 AND Age >= 10.50 AND Fly Ash <= 69.00 THEN class = {65.49} [56.22, 74.75] (p=42, n=20, P=94, N=833)
+
+CR 53: IF Cement >= 360.80 AND Age >= 5.00 AND Water <= 185.85 AND Age >= 10.50 AND Fine Aggregate <= 894.85 THEN class = {62.56} [50.60, 74.53] (p=59, n=21, P=166, N=761)
+
+CR 54: IF Cement >= 360.80 AND Age >= 5.00 AND Cement >= 364.30 AND Water <= 200.50 AND Age >= 21.00 THEN class = {58.24} [46.22, 70.27] (p=67, n=36, P=195, N=732)
+
+CR 55: IF Blast Furnace Slag >= 289.10 AND Age >= 17.50 AND Age <= 59.00 THEN class = {38.25} [35.18, 41.32] (p=3, n=2, P=145, N=782)
+
+CR 56: IF Fine Aggregate <= 693.35 AND Cement >= 238.55 AND Fine Aggregate >= 677.85 AND Cement >= 272.90 AND Cement <= 315.05 THEN class = {42.37} [36.80, 47.93] (p=7, n=1, P=214, N=713)
+
+CR 57: IF Fine Aggregate <= 693.35 AND Cement >= 238.55 AND Coarse Aggregate <= 1,042.00 THEN class = {45.45} [33.63, 57.28] (p=53, n=12, P=378, N=549)
+RR 57: IF Water <= 163.30 THEN class = {45.43} [28.41, 62.44] (p=131, n=77, P=525, N=402)
+ER 57: IF Fine Aggregate <= 693.35 AND Cement >= 238.55 AND Coarse Aggregate <= 1,042.00 AND Water <= 163.30 THEN class = {67.80} [56.92, 78.68] (p=1, n=2, P=95, N=832)
+
+CR 58: IF Fine Aggregate <= 693.35 AND Age >= 10.50 AND Cement >= 157.50 AND Cement <= 515.00 AND Coarse Aggregate >= 858.50 THEN class = {45.81} [35.90, 55.73] (p=71, n=16, P=315, N=612)
+
+CR 59: IF Cement <= 167.65 AND Blast Furnace Slag <= 123.00 AND Blast Furnace Slag <= 117.80 AND Age <= 42.00 AND Blast Furnace Slag <= 88.70 THEN class = {15.81} [9.33, 22.28] (p=29, n=5, P=182, N=745)
+
+CR 60: IF Cement <= 175.92 AND Coarse Aggregate <= 1,024.95 AND Water <= 203.35 AND Blast Furnace Slag >= 84.39 THEN class = {28.19} [17.43, 38.96] (p=70, n=24, P=414, N=513)
+RR 60: IF Fine Aggregate >= 894.50 THEN class = {31.09} [14.56, 47.62] (p=33, n=21, P=613, N=314)
+ER 60: IF Cement <= 175.92 AND Coarse Aggregate <= 1,024.95 AND Water <= 203.35 AND Blast Furnace Slag >= 84.39 AND Fine Aggregate >= 894.50 THEN class = {12.30} [4.90, 19.70] (p=4, n=3, P=174, N=753)
+
+CR 61: IF Water <= 156.88 AND Age >= 21.00 AND Superplasticizer >= 8.50 AND Cement >= 213.62 AND Age <= 95.50 THEN class = {61.48} [51.78, 71.18] (p=38, n=13, P=138, N=789)
+
+CR 62: IF Age >= 21.00 AND Water <= 162.07 AND Superplasticizer >= 10.87 AND Cement >= 143.80 AND Blast Furnace Slag <= 170.10 THEN class = {55.01} [42.99, 67.04] (p=63, n=13, P=228, N=699)
+
+CR 63: IF Age >= 21.00 AND Water <= 162.07 AND Cement >= 170.63 AND Coarse Aggregate >= 841.05 AND Superplasticizer >= 5.02 THEN class = {55.76} [44.35, 67.17] (p=78, n=30, P=208, N=719)
+
+CR 64: IF Age >= 21.00 AND Water <= 164.40 AND Cement >= 166.00 AND Water >= 124.17 AND Coarse Aggregate >= 841.05 THEN class = {54.73} [42.35, 67.10] (p=88, n=40, P=235, N=692)
+
+CR 65: IF Age >= 21.00 AND Cement >= 334.50 AND Water <= 185.35 AND Age <= 225.00 AND Coarse Aggregate >= 811.50 THEN class = {62.35} [51.58, 73.12] (p=64, n=30, P=148, N=779)
+
+CR 66: IF Age >= 21.00 AND Cement >= 334.50 AND Fly Ash <= 150.00 AND Age <= 362.50 AND Superplasticizer <= 30.20 THEN class = {54.63} [40.47, 68.80] (p=105, n=59, P=291, N=636)
+
+CR 67: IF Age >= 21.00 AND Cement >= 313.90 AND Water <= 183.15 AND Superplasticizer >= 8.37 AND Coarse Aggregate <= 943.35 THEN class = {60.94} [52.63, 69.24] (p=37, n=11, P=121, N=806)
+
+CR 68: IF Age >= 21.00 AND Cement >= 313.90 AND Water <= 191.65 AND Cement >= 315.55 AND Coarse Aggregate >= 811.50 THEN class = {59.75} [46.87, 72.63] (p=86, n=42, P=196, N=731)
+
+CR 69: IF Age >= 21.00 AND Cement >= 313.90 AND Fly Ash <= 160.50 AND Cement >= 315.55 AND Coarse Aggregate >= 801.25 THEN class = {53.17} [38.67, 67.68] (p=129, n=71, P=333, N=594)
+
+CR 70: IF Age >= 21.00 AND Water >= 181.82 AND Fine Aggregate >= 679.85 THEN class = {33.11} [22.41, 43.81] (p=203, n=62, P=453, N=474)
+RR 70: IF Fly Ash >= 155.00 THEN class = {30.20} [15.71, 44.68] (p=36, n=34, P=559, N=368)
+ER 70: IF Age >= 21.00 AND Water >= 181.82 AND Fine Aggregate >= 679.85 AND Fly Ash >= 155.00 THEN class = {14.56} [5.24, 23.89] (p=3, n=1, P=239, N=688)
+
+CR 71: IF Age >= 21.00 AND Water >= 176.73 AND Fine Aggregate >= 704.15 THEN class = {33.41} [21.64, 45.19] (p=223, n=68, P=490, N=437)
+RR 71: IF Fly Ash >= 160.95 THEN class = {29.57} [15.11, 44.03] (p=39, n=25, P=554, N=373)
+ER 71: IF Age >= 21.00 AND Water >= 176.73 AND Fine Aggregate >= 704.15 AND Fly Ash >= 160.95 THEN class = {14.87} [8.20, 21.54] (p=9, n=1, P=178, N=749)
+
+CR 72: IF Age >= 21.00 AND Water <= 171.10 AND Cement >= 252.06 AND Coarse Aggregate >= 811.50 AND Blast Furnace Slag <= 140.00 THEN class = {58.40} [48.14, 68.66] (p=56, n=23, P=172, N=755)
+
+CR 73: IF Age >= 21.00 AND Water <= 171.10 AND Cement >= 181.71 AND Coarse Aggregate <= 1,087.45 AND Coarse Aggregate >= 826.00 THEN class = {55.33} [41.98, 68.69] (p=100, n=47, P=253, N=674)

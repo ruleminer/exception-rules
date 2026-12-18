@@ -1,0 +1,49 @@
+@relation R_data_frame
+
+@attribute age numeric
+@attribute sex {female,male}
+@attribute cp {typ_angina,asympt,non_anginal,atyp_angina}
+@attribute trestbps numeric
+@attribute chol numeric
+@attribute fbs {t,f}
+@attribute restecg {left_vent_hyper,normal,st_t_wave_abnormality}
+@attribute thalach numeric
+@attribute exang {no,yes}
+@attribute oldpeak numeric
+@attribute slope {up,flat,down}
+@attribute ca numeric
+@attribute thal {fixed_defect,normal,reversable_defect}
+@attribute class {<50,>50_1,>50_2,>50_3,>50_4}
+
+@data
+67,male,asympt,160,286,f,left_vent_hyper,108,yes,1.5,flat,3,normal,>50_1
+62,female,asympt,140,268,f,left_vent_hyper,160,no,3.6,down,2,normal,>50_1
+63,male,asympt,130,254,f,left_vent_hyper,147,no,1.4,flat,1,reversable_defect,>50_1
+49,male,atyp_angina,130,266,f,normal,171,no,0.6,up,0,normal,<50
+69,female,typ_angina,140,239,f,normal,151,no,1.8,up,2,normal,<50
+42,male,asympt,140,226,f,normal,178,no,0,up,0,normal,<50
+57,male,asympt,150,276,f,left_vent_hyper,112,yes,0.6,flat,1,fixed_defect,>50_1
+55,male,asympt,132,353,f,normal,132,yes,1.2,flat,1,reversable_defect,>50_1
+61,male,non_anginal,150,243,t,normal,137,yes,1,flat,0,normal,<50
+65,female,asympt,150,225,f,left_vent_hyper,114,no,1,flat,3,reversable_defect,>50_1
+51,male,typ_angina,125,213,f,left_vent_hyper,125,yes,1.4,up,1,normal,<50
+67,male,asympt,125,254,t,normal,163,no,0.2,flat,2,reversable_defect,>50_1
+66,male,asympt,120,302,f,left_vent_hyper,151,no,0.4,flat,0,normal,<50
+63,female,non_anginal,135,252,f,left_vent_hyper,172,no,0,up,0,normal,<50
+71,female,non_anginal,110,265,t,left_vent_hyper,130,no,0,up,1,normal,<50
+48,male,asympt,130,256,t,left_vent_hyper,150,yes,0,up,2,reversable_defect,>50_1
+51,male,non_anginal,100,222,f,normal,143,yes,1.2,flat,0,normal,<50
+62,female,asympt,124,209,f,normal,163,no,0,up,0,normal,<50
+64,male,asympt,120,246,f,left_vent_hyper,96,yes,2.2,down,1,normal,>50_1
+59,male,typ_angina,178,270,f,left_vent_hyper,145,no,4.2,down,0,reversable_defect,<50
+57,male,non_anginal,150,126,t,normal,173,no,0.2,up,1,reversable_defect,<50
+50,male,asympt,144,200,f,left_vent_hyper,126,yes,0.9,flat,0,reversable_defect,>50_1
+38,male,typ_angina,120,231,f,normal,182,yes,3.8,flat,0,reversable_defect,>50_1
+59,male,asympt,138,271,f,left_vent_hyper,182,no,0,up,0,normal,<50
+39,female,non_anginal,94,199,f,normal,179,no,0,up,0,normal,<50
+67,female,non_anginal,152,277,f,normal,172,no,0,up,1,normal,<50
+58,male,asympt,146,218,f,normal,105,no,2,flat,1,reversable_defect,>50_1
+60,female,typ_angina,150,240,f,normal,171,no,0.9,up,0,normal,<50
+52,male,asympt,128,204,t,normal,156,yes,1,flat,0,?,>50_1
+57,male,asympt,110,335,f,normal,143,yes,3,flat,1,reversable_defect,>50_1
+41,male,atyp_angina,120,157,f,normal,182,no,0,up,0,normal,<50

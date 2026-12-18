@@ -1,0 +1,48 @@
+% Data from StatLib (ftp stat.cmu.edu/datasets)
+% 
+% This is the pollution data so loved by writers of papers on ridge regression.
+% Source: McDonald, G.C. and Schwing, R.C. (1973) 'Instabilities of regression
+% estimates relating air pollution to mortality', Technometrics, vol.15, 463-
+% 482.
+% Variables in order:
+% PREC   Average annual precipitation in inches
+% JANT   Average January temperature in degrees F
+% JULT   Same for July
+% OVR65  % of 1960 SMSA population aged 65 or older
+% POPN   Average household size
+% EDUC   Median school years completed by those over 22
+% HOUS   % of housing units which are sound & with all facilities
+% DENS   Population per sq. mile in urbanized areas, 1960
+% NONW   % non-white population in urbanized areas, 1960
+% WWDRK  % employed in white collar occupations
+% POOR   % of families with income < $3000
+% HC     Relative hydrocarbon pollution potential
+% NOX    Same for nitric oxides
+% SO@    Same for sulphur dioxide
+% HUMID  Annual average % relative humidity at 1pm
+% MORT   Total age-adjusted mortality rate per 100,000 (CLASS)
+@relation pollution
+@attribute PREC numeric
+@attribute JANT numeric
+@attribute JULT numeric
+@attribute OVR65 numeric
+@attribute POPN numeric
+@attribute EDUC numeric
+@attribute HOUS numeric
+@attribute DENS numeric
+@attribute NONW numeric
+@attribute WWDRK numeric
+@attribute POOR numeric
+@attribute HC numeric
+@attribute NOX numeric
+@attribute SO numeric
+@attribute HUMID numeric
+@attribute class numeric
+
+@data
+47.0,45.0,79.0,6.5,3.41,11.1,77.5,3125.0,27.1,50.2,20.6,18.0,8.0,24.0,56.0,982.291
+43.0,30.0,74.0,10.9,3.23,12.1,83.9,4679.0,3.5,49.2,11.3,21.0,32.0,62.0,56.0,934.7
+36.0,24.0,70.0,9.0,3.31,10.5,83.2,6582.0,8.1,42.5,12.6,18.0,12.0,37.0,61.0,1001.902
+15.0,30.0,73.0,8.2,3.15,12.2,84.2,4824.0,4.7,53.1,12.7,17.0,8.0,28.0,38.0,871.766
+60.0,67.0,82.0,10.0,2.98,11.5,88.6,4657.0,13.5,47.3,22.4,3.0,1.0,1.0,60.0,861.439
+31.0,26.0,73.0,9.3,3.22,10.7,81.3,3249.0,9.5,43.9,13.6,11.0,7.0,25.0,59.0,972.464

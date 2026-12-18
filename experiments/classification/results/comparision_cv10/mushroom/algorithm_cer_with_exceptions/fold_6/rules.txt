@@ -1,0 +1,22 @@
+
+CR 0: IF odor = {f} THEN class = p (p=1928, n=0, P=3524, N=3788)
+
+CR 1: IF gill-color = {b} THEN class = p (p=1557, n=0, P=3524, N=3788)
+
+CR 2: IF stalk-surface-above-ring = {k} THEN class = p (p=1991, n=131, P=3524, N=3788)
+
+CR 3: IF gill-size = {n} THEN class = p (p=2006, n=258, P=3524, N=3788)
+RR 3: IF spore-print-color = {h} THEN class = p (p=1415, n=42, P=3524, N=3788)
+ER 3: IF gill-size = {n} AND spore-print-color = {h} THEN class = e (p=42, n=0, P=3788, N=3524)
+
+CR 4: IF spore-print-color = {r} THEN class = p (p=69, n=0, P=3524, N=3788)
+
+CR 5: IF odor = {n} THEN class = e (p=3065, n=111, P=3788, N=3524)
+RR 5: IF stalk-root = {c} THEN class = e (p=461, n=41, P=3788, N=3524)
+ER 5: IF odor = {n} AND stalk-root = {c} THEN class = p (p=7, n=0, P=3524, N=3788)
+
+CR 6: IF population = {n} THEN class = e (p=367, n=0, P=3788, N=3524)
+
+CR 7: IF odor = {a} THEN class = e (p=365, n=0, P=3788, N=3524)
+
+CR 8: IF odor = {l} THEN class = e (p=358, n=0, P=3788, N=3524)

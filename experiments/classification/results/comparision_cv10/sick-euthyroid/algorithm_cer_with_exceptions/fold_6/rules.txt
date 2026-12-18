@@ -1,0 +1,36 @@
+
+CR 0: IF T3 >= 1.20 THEN class = negative (p=2399, n=19, P=3187, N=208)
+
+CR 1: IF referral_source = {other} THEN class = negative (p=1967, n=30, P=3187, N=208)
+
+CR 2: IF T3_measured = {f} THEN class = negative (p=694, n=3, P=3187, N=208)
+
+CR 3: IF T4U >= 1.04 THEN class = negative (p=970, n=13, P=3187, N=208)
+
+CR 4: IF TT4 <= 18.00 THEN class = negative (p=28, n=0, P=3187, N=208)
+
+CR 5: IF age <= 53.00 THEN class = negative (p=1629, n=42, P=3187, N=208)
+
+CR 6: IF T3 >= 1.00 THEN class = negative (p=2424, n=82, P=3187, N=208)
+
+CR 7: IF T4U >= 0.83 THEN class = negative (p=2437, n=100, P=3187, N=208)
+
+CR 8: IF age <= 71.00 THEN class = negative (p=2708, n=121, P=3187, N=208)
+
+CR 9: IF T3 <= 1.10 AND TT4 >= 54.00 AND FTI <= 155.50 AND referral_source = {SVI} AND FTI >= 61.00 THEN class = sick (p=142, n=0, P=208, N=3187)
+
+CR 10: IF T3 <= 1.10 AND TT4 >= 54.00 AND FTI <= 155.50 AND FTI >= 61.50 AND age >= 44.00 THEN class = sick (p=159, n=9, P=208, N=3187)
+
+CR 11: IF T3 <= 1.10 AND TT4 >= 54.00 AND referral_source = {SVI} AND TT4 <= 127.00 AND TSH >= 0.03 THEN class = sick (p=140, n=4, P=208, N=3187)
+
+CR 12: IF T3 <= 1.10 AND TT4 >= 54.00 AND TT4 <= 141.50 AND TSH <= 160.50 AND age >= 15.00 THEN class = sick (p=177, n=27, P=208, N=3187)
+
+CR 13: IF T3 <= 1.10 AND TSH <= 19.00 AND FTI <= 155.50 AND age >= 43.00 AND TT4 <= 144.00 THEN class = sick (p=160, n=16, P=208, N=3187)
+
+CR 14: IF T3 <= 1.50 AND referral_source = {SVI} AND TSH <= 11.00 AND age <= 86.50 AND age >= 15.50 THEN class = sick (p=153, n=180, P=208, N=3187)
+
+CR 15: IF referral_source = {SVI} AND FTI >= 183.50 AND T3 <= 2.95 AND TT4 >= 149.50 AND query_on_thyroxine = {f} THEN class = sick (p=6, n=1, P=208, N=3187)
+
+CR 16: IF T3 <= 1.80 AND T4U <= 1.00 AND age >= 33.00 AND on_thyroxine = {f} AND TSH <= 14.60 THEN class = sick (p=152, n=457, P=208, N=3187)
+
+CR 17: IF T4U <= 0.96 AND on_thyroxine = {f} AND TSH <= 27.50 AND psych = {f} AND query_hyperthyroid = {f} THEN class = sick (p=153, n=924, P=208, N=3187)

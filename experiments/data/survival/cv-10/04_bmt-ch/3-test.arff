@@ -1,0 +1,127 @@
+% ========================================================================================================
+% Bmt dataset
+% ========================================================================================================
+%The dataset describes pediatric patients with several hematologic diseases: malignant disorders
+%(i.a. patients with acute lymphoblastic leukemia, with acute myelogenous leukemia, with chronic myelogenous
+%leukemia, with myelodysplastic syndrome) and nonmalignant cases (i.a. patients with severe aplastic anemia,
+%with Fanconi anemia, with X-linked adrenoleukodystrophy). 
+%All patients were subject to the unmanipulated allogeneic unrelated donor hematopoietic stem cell transplantation. 
+%The motivation of this study was to identify the most important factors influencing the success or failure of the transplantation procedure. 
+%In particular, verification of the research hypothesis that increased dosage of CD34+ cells / kg extends overall survival
+%time without simultaneous occurrence of undesirable events affecting patients' quality of life.
+%
+%
+%Source:
+%
+%Provide the names, email addresses, institutions, and other contact information of the donors and creators of the data set. 
+%
+%Marek Sikora^{1,2} (marek.sikora '@' polsl.pl), Lukasz Wrobel^{1} (lukasz.wrobel '@' polsl.pl),  
+%(1) Institute of Computer Science, Silesian University of Technology, 44-100 Gliwice, Poland 
+%(2) Institute of Innovative Technologies EMAG, 40-189 Katowice, Poland
+%
+%
+%Data Set Information:
+%
+%The set contains 187 examples characterized by 37 attributes. 
+%The meaning of the following features is as follows:
+%- Recipientgender - Male - 1, Female - 0,
+%- Stemcellsource - Source of hematopoietic stem cells (Peripheral blood - 1, Bone marrow - 0),
+%- Donorage - Age of the donor at the time of hematopoietic stem cells apheresis
+%- Donorage35 - Donor age <35 - 0, Donor age >=35 - 1
+%- IIIV - Development of acute graft versus host disease stage II or III or IV (Yes - 1, No - 0),
+%- Gendermatch - Compatibility of the donor and recipient according to their gender (Female to Male - 1, Other - 0),
+%- DonorABO - ABO blood group of the donor of hematopoietic stem cells (0 - 0, 1, A, B=-1, AB=2),
+%- RecipientABO - ABO blood group of the recipient of hematopoietic stem cells (0 - 0, 1, A, B=-1, AB=2),
+%- RecipientRh - Presence of the Rh factor on recipient�s red blood cells ('+' - 1, '-' - 0),
+%- ABOMatch - Compatibility of the donor and the recipient of hematopoietic stem cells according to ABO blood group (matched - 1, mismatched - 1)
+%- CMVstatus - Serological compatibility of the donor and the recipient of hematopoietic stem cells according to cytomegalovirus
+%  infection prior to transplantation (the higher the value the lower the compatibility)
+%- RecipientCMV - Presence of cytomegalovirus infection in the donor of hematopoietic stem cells prior to transplantation (presence - 1, absence - 0)
+%- Disease - Type of disease (ALL,AML,chronic,nonmalignant,lymphoma)
+%- Riskgroup - High risk - 1, Low risk - 0,
+%- Txpostrelapse - The second bone marrow transplantation after relapse (No - 0; Yes - 1),
+%- Diseasegroup - Type of disease (malignant - 1, nonmalignant - 0), 
+%- HLAmatch - Compatibility of antigens of the main histocompatibility complex of the donor and the recipient of hematopoietic stem cells
+%- according to ALL international BFM SCT 2008 criteria (10/10 - 0, 9/10 - 1, 8/10 - 2, 7/10 - 3 (allele/antigens)),
+%- HLAmismatch - HLA matched - 0, HL mismatched - 1,
+%- Antigen - In how many anigens there is difference beetwen the donor nad the recipient (-1 - no differences, 0 - one difference,1 (2) - two (three) diffences)
+%- Allel - In how many allele there is difference beetwen the donor nad the recipient {-1 no differences,0 - one difference, 1 (2) (3) - two, (tree, four) differences)
+%- HLAgrI - The differecne type beetwien the donor and the recipient (HLA mateched - 0,the difference is in only one antigen - 1,
+%  the difference is only in one allel - 2, the difference is only in DRB1 cell - 3, two differences (two allele or two antignes) - 4,
+%  two differences (two allele or two antignes) - 5),
+%- Recipientage - Age of the recipient of hematopoietic stem cells at the time of transplantation,
+%- Recipientage10 - Recipient age <10 - 0, Recipient age>=10 - 1,
+%- Recipientageint - Recipient age in (0,5] - 0, (5, 10] - 1, (10, 20] - 2,
+%- Relapse - Reoccurrence of the disease (No - 0, Yes - 1),
+%- aGvHDIIIIV - Development of acute graft versus host disease stage III or IV (Yes - 0, No - 1)
+%- extcGvHD - Development of extensive chronic graft versus host disease (Yes - 0, No - 1)
+%- CD34kgx10d6 - CD34+ cell dose per kg of recipient body weight (10^6/kg)
+%- CD3dCD34 - CD3+ cell to CD34+ cell ratio
+%- CD3dkgx10d8 - CD3+ cell dose per kg of recipient body weight (10^8/kg)
+%- Rbodymass - Body mass of the recipient of hematopoietic stem cells at the time of transplantation,
+%- ANCrecovery - Time to neutrophils recovery defined as neutrophils count >0.5 x 10^9/L 
+%- PLTrecovery - Time to platelet recovery defined as platelet count >50000/mm3,
+%- time_to_aGvHD_III_IV - Time to development of acute graft versus host disease stage III or IV
+%- survival_time numeric
+%- survival_status
+%
+@relation 'bone-marrow'
+
+@attribute Recipientgender {1,0}
+@attribute Stemcellsource {1,0}
+@attribute Donorage numeric
+@attribute Donorage35 {0,1}
+@attribute IIIV {1,0}
+@attribute Gendermatch {0,1}
+@attribute DonorABO {1,-1,2,0}
+@attribute RecipientABO {1,-1,2,0}
+@attribute RecipientRh {1,0}
+@attribute ABOmatch {0,1}
+@attribute CMVstatus {3,2,1,0}
+@attribute DonorCMV {1,0}
+@attribute RecipientCMV {1,0}
+@attribute Disease {ALL,AML,chronic,nonmalignant,lymphoma}
+@attribute Riskgroup {1,0}
+@attribute Txpostrelapse {0,1}
+@attribute Diseasegroup {1,0}
+@attribute HLAmatch {0,1,3,2}
+@attribute HLAmismatch {0,1}
+@attribute Antigen {-1,1,0,2}
+@attribute Alel {-1,0,2,1,3}
+@attribute HLAgrI {0,1,7,3,2,4,5}
+@attribute Recipientage numeric
+@attribute Recipientage10 {0,1}
+@attribute Recipientageint {0,1,2}
+@attribute Relapse {0,1}
+@attribute aGvHDIIIIV {0,1}
+@attribute extcGvHD {1,0}
+@attribute CD34kgx10d6 numeric
+@attribute CD3dCD34 numeric
+@attribute CD3dkgx10d8 numeric
+@attribute Rbodymass numeric
+@attribute ANCrecovery numeric
+@attribute PLTrecovery numeric
+@attribute time_to_aGvHD_III_IV numeric
+@attribute survival_time numeric
+@attribute survival_status numeric
+
+@data
+1,1,22.830137,0,1,0,1,1,1,0,3,1,1,ALL,1,0,1,0,0,-1,-1,0,9.6,0,1,0,0,1,7.2,1.33876,5.38,35,19,51,32,999,0
+1,0,23.342466,0,1,0,-1,-1,1,0,0,0,0,ALL,0,0,1,0,0,-1,-1,0,4,0,0,1,1,1,4.5,11.078295,0.41,20.6,16,37,1000000,163,1
+0,1,43.375342,1,1,0,0,1,1,1,?,0,?,ALL,0,0,1,0,0,-1,-1,0,0.6,0,0,0,1,1,22.97,1.408646,16.31,6,24,74,1000000,704,0
+1,1,42.380822,1,1,0,-1,2,1,1,2,0,1,nonmalignant,0,0,0,1,0,0,1,1,9.7,0,1,0,1,0,6.34,1.231287,5.15,43.2,15,18,1000000,330,1
+1,1,24.353425,0,0,0,1,1,1,0,1,1,0,ALL,0,0,1,0,0,-1,-1,0,4.6,0,0,0,1,1,9.81,1.687395,5.81,23,14,19,1000000,531,0
+0,1,43.517808,1,0,0,0,-1,1,1,2,0,1,chronic,1,0,1,1,0,1,0,1,2.2,0,0,1,1,1,22.02,2.733138,8.06,10.5,16,16,1000000,149,1
+0,1,40.536986,1,1,0,0,0,1,0,2,0,1,AML,0,0,1,0,0,-1,-1,0,2.1,0,0,0,1,1,19.59,5.837647,3.36,15,12,11,1000000,1690,0
+1,1,39.632877,1,0,0,1,1,1,0,0,0,0,nonmalignant,0,0,0,2,1,0,2,5,5,0,0,0,1,1,16.46,1.890822,8.71,19.5,14,12,1000000,1424,0
+1,1,24.367123,0,1,0,1,0,1,1,3,1,1,chronic,1,0,1,1,0,1,0,3,2.3,0,0,0,0,1,9.17,1.025586,8.94,14,17,1000000,62,137,1
+0,0,55.40274,1,0,0,0,-1,1,1,3,1,1,AML,1,1,1,0,0,-1,-1,0,18.4,1,2,0,1,?,1.85,14.130301,0.13,47,18,30,1000000,19,1
+0,0,45.915068,1,0,0,0,1,1,1,2,0,1,ALL,0,0,1,1,0,1,0,1,14.2,1,2,0,1,?,2.34,47.869839,0.05,61,16,22,1000000,55,1
+1,0,42.268493,1,1,1,0,1,1,1,?,0,?,AML,0,0,1,1,0,1,0,1,17.8,1,2,0,1,0,1.91,12.36598,0.15,56.5,16,47,1000000,435,1
+0,0,41.443836,1,1,0,1,0,1,1,3,1,1,chronic,1,0,1,1,0,1,0,1,3.8,0,0,1,1,1,8.58,11.123182,0.77,16.5,16,29,1000000,102,1
+1,0,21.263014,0,0,0,-1,0,1,1,2,0,1,ALL,0,0,1,0,0,-1,-1,0,7.4,0,1,0,1,1,3.53,4.184092,0.84,26.5,21,170,1000000,1397,0
+1,1,25.210959,0,1,1,0,1,1,1,2,0,1,ALL,0,0,1,0,0,-1,-1,0,1.7,0,0,0,0,1,12.09,1.833687,6.59,11.2,15,32,11,580,0
+1,1,19.446575,0,0,0,0,1,1,1,1,1,0,chronic,1,0,1,0,0,-1,-1,0,15.3,1,2,0,1,1,7.2,1.365785,5.27,51.1,12,15,1000000,1280,0
+1,0,23.09589,0,0,1,2,1,1,1,?,0,?,chronic,1,0,1,0,0,-1,-1,0,18.3,1,2,1,1,?,1.88,7.910679,0.24,62,23,1000000,1000000,64,1
+1,1,40.419178,1,1,0,1,1,0,0,3,1,1,chronic,0,0,1,1,0,1,0,1,3,0,0,0,0,1,39.07,6.081859,6.42,13,11,12,51,1741,0
+1,1,22.257534,0,1,0,0,-1,1,1,2,0,1,nonmalignant,1,1,0,0,0,-1,-1,0,4.4,0,0,0,0,1,21.99,1.878043,11.71,16,16,21,18,1308,0

@@ -1,0 +1,36 @@
+
+CR 0: IF cp = {2} AND oldpeak <= 0.00 THEN class = 0 (p=78, n=1, P=169, N=95)
+
+CR 1: IF cp = {2} AND exang = {0} AND oldpeak <= 2.50 THEN class = 0 (p=83, n=2, P=169, N=95)
+
+CR 2: IF slope = {1} THEN class = 0 (p=10, n=0, P=169, N=95)
+
+CR 3: IF thal = {3} THEN class = 0 (p=7, n=0, P=169, N=95)
+
+CR 4: IF oldpeak <= 0.90 AND exang = {0} AND trestbps >= 119.00 AND age <= 62.50 AND thalach >= 95.00 THEN class = 0 (p=115, n=11, P=169, N=95)
+
+CR 5: IF oldpeak <= 0.90 AND exang = {0} AND sex = {0} AND fbs = {0} THEN class = 0 (p=41, n=0, P=169, N=95)
+
+CR 6: IF oldpeak <= 0.90 AND trestbps >= 119.00 AND thalach >= 97.00 AND age <= 62.50 AND chol <= 451.50 THEN class = 0 (p=111, n=13, P=169, N=95)
+
+CR 7: IF exang = {0} AND oldpeak <= 1.00 AND age <= 59.50 AND thalach >= 95.00 THEN class = 0 (p=141, n=21, P=169, N=95)
+
+CR 8: IF sex = {0} AND thalach >= 112.50 AND fbs = {0} AND trestbps <= 150.00 AND age >= 40.50 THEN class = 0 (p=37, n=2, P=169, N=95)
+
+CR 9: IF slope = {2} AND sex = {1} AND trestbps >= 124.50 AND oldpeak >= 0.75 AND age <= 58.50 THEN class = 1 (p=42, n=0, P=95, N=169)
+
+CR 10: IF slope = {2} AND sex = {1} AND cp = {4} AND oldpeak >= 1.00 THEN class = 1 (p=48, n=3, P=95, N=169)
+
+CR 11: IF slope = {2} AND cp = {4} AND oldpeak >= 1.00 THEN class = 1 (p=54, n=7, P=95, N=169)
+
+CR 12: IF exang = {1} AND cp = {4} AND sex = {1} THEN class = 1 (p=49, n=6, P=95, N=169)
+
+CR 13: IF oldpeak >= 0.90 AND thalach <= 160.00 AND age <= 60.50 AND chol >= 171.50 THEN class = 1 (p=58, n=18, P=95, N=169)
+
+CR 14: IF cp = {4} AND thalach <= 135.00 AND sex = {1} AND trestbps <= 175.00 AND chol >= 182.50 THEN class = 1 (p=45, n=8, P=95, N=169)
+
+CR 15: IF cp = {4} AND sex = {1} AND thalach <= 167.00 AND trestbps <= 175.00 THEN class = 1 (p=65, n=23, P=95, N=169)
+
+CR 16: IF thalach <= 140.00 AND chol >= 198.00 AND trestbps <= 170.00 THEN class = 1 (p=57, n=52, P=95, N=169)
+
+CR 17: IF chol >= 246.00 AND thalach <= 175.00 AND age <= 52.00 AND trestbps <= 160.00 THEN class = 1 (p=36, n=31, P=95, N=169)

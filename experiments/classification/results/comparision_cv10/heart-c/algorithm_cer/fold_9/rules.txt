@@ -1,0 +1,60 @@
+
+CR 0: IF oldpeak >= 2.05 AND thal = {reversable_defect} AND trestbps <= 169.00 THEN class = >50_1 (p=25, n=0, P=124, N=149)
+
+CR 1: IF oldpeak >= 2.05 AND cp = {asympt} AND trestbps >= 107.00 AND age <= 65.50 THEN class = >50_1 (p=28, n=0, P=124, N=149)
+
+CR 2: IF oldpeak >= 2.05 AND slope = {flat} AND trestbps >= 107.00 AND thalach <= 165.50 THEN class = >50_1 (p=28, n=0, P=124, N=149)
+
+CR 3: IF oldpeak >= 2.00 AND thalach <= 165.50 AND trestbps >= 107.00 AND trestbps <= 148.00 AND chol <= 300.50 THEN class = >50_1 (p=30, n=0, P=124, N=149)
+
+CR 4: IF oldpeak >= 1.80 AND cp = {asympt} AND trestbps >= 106.00 AND age <= 63.50 THEN class = >50_1 (p=36, n=0, P=124, N=149)
+
+CR 5: IF ca >= 1.00 AND cp = {asympt} AND oldpeak >= 0.45 THEN class = >50_1 (p=51, n=1, P=124, N=149)
+
+CR 6: IF ca >= 1.00 AND cp = {asympt} AND trestbps >= 108.00 THEN class = >50_1 (p=64, n=4, P=124, N=149)
+
+CR 7: IF ca >= 1.00 AND slope = {flat} AND oldpeak >= 0.35 THEN class = >50_1 (p=52, n=2, P=124, N=149)
+
+CR 8: IF ca >= 1.00 AND sex = {male} AND age >= 43.50 AND fbs = {f} AND trestbps >= 97.00 THEN class = >50_1 (p=57, n=6, P=124, N=149)
+
+CR 9: IF thal = {reversable_defect} AND cp = {asympt} AND oldpeak >= 0.65 THEN class = >50_1 (p=48, n=0, P=124, N=149)
+
+CR 10: IF thal = {reversable_defect} AND cp = {asympt} AND trestbps >= 109.00 AND age <= 63.50 AND trestbps >= 113.50 THEN class = >50_1 (p=49, n=3, P=124, N=149)
+
+CR 11: IF thal = {reversable_defect} AND oldpeak >= 0.70 AND thalach <= 175.50 AND chol <= 486.50 THEN class = >50_1 (p=59, n=5, P=124, N=149)
+
+CR 12: IF cp = {asympt} AND thalach <= 158.50 AND trestbps >= 110.00 AND age <= 70.50 AND trestbps <= 177.00 THEN class = >50_1 (p=74, n=12, P=124, N=149)
+
+CR 13: IF thalach <= 159.00 AND chol >= 243.00 AND age <= 64.00 AND trestbps >= 105.00 AND trestbps <= 176.00 THEN class = >50_1 (p=47, n=18, P=124, N=149)
+
+CR 14: IF thal = {normal} AND ca <= 0.00 AND age <= 57.50 AND oldpeak <= 3.20 AND trestbps >= 109.00 THEN class = <50 (p=61, n=0, P=149, N=124)
+
+CR 15: IF thal = {normal} AND ca <= 0.00 AND age <= 57.50 AND oldpeak <= 3.20 THEN class = <50 (p=67, n=1, P=149, N=124)
+
+CR 16: IF thal = {normal} AND ca <= 0.00 AND age <= 58.00 AND oldpeak <= 1.70 THEN class = <50 (p=69, n=1, P=149, N=124)
+
+CR 17: IF thal = {normal} AND ca <= 0.00 AND oldpeak <= 2.80 AND trestbps <= 150.00 AND age <= 60.50 THEN class = <50 (p=76, n=2, P=149, N=124)
+
+CR 18: IF thal = {normal} AND ca <= 0.00 AND oldpeak <= 2.80 AND trestbps <= 150.00 AND chol <= 327.50 THEN class = <50 (p=83, n=5, P=149, N=124)
+
+CR 19: IF thal = {normal} AND ca <= 0.00 AND oldpeak <= 2.80 AND thalach >= 83.50 THEN class = <50 (p=91, n=8, P=149, N=124)
+
+CR 20: IF thal = {normal} AND age <= 53.50 AND trestbps >= 116.50 AND thalach >= 148.00 THEN class = <50 (p=52, n=0, P=149, N=124)
+
+CR 21: IF thal = {normal} AND age <= 57.00 AND thalach >= 120.00 AND oldpeak <= 3.55 AND trestbps >= 113.50 THEN class = <50 (p=69, n=3, P=149, N=124)
+
+CR 22: IF thal = {normal} AND thalach >= 147.50 AND oldpeak <= 2.70 AND trestbps >= 120.00 AND chol <= 303.50 THEN class = <50 (p=68, n=5, P=149, N=124)
+
+CR 23: IF thal = {normal} AND exang = {no} AND oldpeak <= 2.20 AND thalach >= 110.50 AND chol <= 318.50 THEN class = <50 (p=94, n=10, P=149, N=124)
+
+CR 24: IF thalach >= 169.50 AND ca <= 0.00 AND oldpeak <= 3.65 THEN class = <50 (p=40, n=1, P=149, N=124)
+
+CR 25: IF slope = {up} AND ca <= 0.00 AND chol <= 272.00 AND trestbps >= 109.00 AND trestbps <= 151.00 THEN class = <50 (p=53, n=1, P=149, N=124)
+
+CR 26: IF slope = {up} AND cp = {non_anginal} AND oldpeak <= 2.55 AND chol <= 326.50 AND thalach >= 128.00 THEN class = <50 (p=36, n=1, P=149, N=124)
+
+CR 27: IF ca <= 0.00 AND exang = {no} AND oldpeak <= 2.50 AND thalach >= 83.50 AND trestbps <= 151.00 THEN class = <50 (p=90, n=9, P=149, N=124)
+
+CR 28: IF ca <= 0.00 AND chol <= 272.00 AND thalach >= 126.00 AND age <= 66.50 THEN class = <50 (p=86, n=18, P=149, N=124)
+
+CR 29: IF oldpeak <= 1.80 AND chol <= 273.00 AND trestbps <= 143.00 AND thalach >= 102.00 AND chol >= 136.00 THEN class = <50 (p=98, n=33, P=149, N=124)

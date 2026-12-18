@@ -1,0 +1,42 @@
+
+CR 0: surgery != no and total_protein <= 59 and peristalsis != normal and nasogastric != tube_significant and nasogastric_reflux_PH <= 7.25 => class: yes, samples: 124, class_counts: {'no': 0, 'yes': 0}
+
+CR 1: surgery != no and total_protein <= 59 and peristalsis != normal and nasogastric != tube_significant and nasogastric_reflux_PH > 7.25 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 2: surgery != no and total_protein <= 59 and peristalsis != normal and nasogastric = tube_significant and Age != young => class: yes, samples: 12, class_counts: {'no': 0, 'yes': 0}
+
+CR 3: surgery != no and total_protein <= 59 and peristalsis != normal and nasogastric = tube_significant and Age = young => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 4: surgery != no and total_protein <= 59 and peristalsis = normal and abdominal != distension_none => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}
+
+CR 5: surgery != no and total_protein <= 59 and peristalsis = normal and abdominal = distension_none and pulse <= 42 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}
+
+CR 6: surgery != no and total_protein <= 59 and peristalsis = normal and abdominal = distension_none and pulse > 42 => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 7: surgery != no and total_protein > 59 and total_protein <= 63 => class: no, samples: 5, class_counts: {'no': 1, 'yes': 0}
+
+CR 8: surgery != no and total_protein > 59 and total_protein > 63 and rectal_temperature <= 38.95 and packed_cell_volume <= 39 => class: yes, samples: 10, class_counts: {'no': 0, 'yes': 0}
+
+CR 9: surgery != no and total_protein > 59 and total_protein > 63 and rectal_temperature <= 38.95 and packed_cell_volume > 39 => class: yes, samples: 27, class_counts: {'no': 0, 'yes': 0}
+
+CR 10: surgery != no and total_protein > 59 and total_protein > 63 and rectal_temperature > 38.95 => class: no, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 11: surgery = no and outcome != lived and temp != extremities_normal and mucous != membranes_bright red and mucous != membranes_dark cyanotic => class: yes, samples: 23, class_counts: {'no': 0, 'yes': 0}
+
+CR 12: surgery = no and outcome != lived and temp != extremities_normal and mucous != membranes_bright red and mucous = membranes_dark cyanotic => class: no, samples: 5, class_counts: {'no': 0, 'yes': 0}
+
+CR 13: surgery = no and outcome != lived and temp != extremities_normal and mucous = membranes_bright red and capillary != refill_time_<3 => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 14: surgery = no and outcome != lived and temp != extremities_normal and mucous = membranes_bright red and capillary = refill_time_<3 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 15: surgery = no and outcome != lived and temp = extremities_normal => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 16: surgery = no and outcome = lived and total_protein <= 72.5 and respiratory_rate <= 51.5 and packed_cell_volume <= 33.5 => class: no, samples: 7, class_counts: {'no': 0, 'yes': 0}
+
+CR 17: surgery = no and outcome = lived and total_protein <= 72.5 and respiratory_rate <= 51.5 and packed_cell_volume > 33.5 => class: no, samples: 83, class_counts: {'no': 0, 'yes': 0}
+
+CR 18: surgery = no and outcome = lived and total_protein <= 72.5 and respiratory_rate > 51.5 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 0}
+
+CR 19: surgery = no and outcome = lived and total_protein > 72.5 and packed_cell_volume <= 47.5 => class: no, samples: 3, class_counts: {'no': 1, 'yes': 0}
+
+CR 20: surgery = no and outcome = lived and total_protein > 72.5 and packed_cell_volume > 47.5 => class: yes, samples: 3, class_counts: {'no': 0, 'yes': 1}

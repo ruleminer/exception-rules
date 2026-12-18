@@ -1,0 +1,46 @@
+
+CR 0: plas <= 154.5 and mass <= 26.75 and plas <= 124.5 and preg <= 9.5 and pedi <= 0.6755 => class: tested_negative, samples: 99, class_counts: {'tested_negative': 1, 'tested_positive': 0}
+
+CR 1: plas <= 154.5 and mass <= 26.75 and plas <= 124.5 and preg <= 9.5 and pedi > 0.6755 => class: tested_negative, samples: 19, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 2: plas <= 154.5 and mass <= 26.75 and plas <= 124.5 and preg > 9.5 => class: tested_negative, samples: 5, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 3: plas <= 154.5 and mass <= 26.75 and plas > 124.5 and preg <= 2.5 => class: tested_negative, samples: 15, class_counts: {'tested_negative': 1, 'tested_positive': 0}
+
+CR 4: plas <= 154.5 and mass <= 26.75 and plas > 124.5 and preg > 2.5 and pres <= 73 => class: tested_positive, samples: 5, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 5: plas <= 154.5 and mass <= 26.75 and plas > 124.5 and preg > 2.5 and pres > 73 => class: tested_negative, samples: 9, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 6: plas <= 154.5 and mass > 26.75 and age <= 30.5 and plas <= 112.5 and mass <= 44.95 => class: tested_negative, samples: 121, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 7: plas <= 154.5 and mass > 26.75 and age <= 30.5 and plas <= 112.5 and mass > 44.95 => class: tested_positive, samples: 3, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 8: plas <= 154.5 and mass > 26.75 and age <= 30.5 and plas > 112.5 and pres <= 23 => class: tested_positive, samples: 7, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 9: plas <= 154.5 and mass > 26.75 and age <= 30.5 and plas > 112.5 and pres > 23 => class: tested_negative, samples: 98, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 10: plas <= 154.5 and mass > 26.75 and age > 30.5 and pedi <= 0.514 and plas <= 106.5 => class: tested_negative, samples: 50, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 11: plas <= 154.5 and mass > 26.75 and age > 30.5 and pedi <= 0.514 and plas > 106.5 => class: tested_negative, samples: 69, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 12: plas <= 154.5 and mass > 26.75 and age > 30.5 and pedi > 0.514 and preg <= 8.5 => class: tested_positive, samples: 54, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 13: plas <= 154.5 and mass > 26.75 and age > 30.5 and pedi > 0.514 and preg > 8.5 => class: tested_positive, samples: 23, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 14: plas > 154.5 and mass <= 29.85 and age <= 61 and mass <= 25.35 => class: tested_positive, samples: 6, class_counts: {'tested_negative': 0, 'tested_positive': 1}
+
+CR 15: plas > 154.5 and mass <= 29.85 and age <= 61 and mass > 25.35 and plas <= 164 => class: tested_negative, samples: 4, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 16: plas > 154.5 and mass <= 29.85 and age <= 61 and mass > 25.35 and plas > 164 => class: tested_positive, samples: 6, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 17: plas > 154.5 and mass <= 29.85 and age > 61 => class: tested_negative, samples: 4, class_counts: {'tested_negative': 1, 'tested_positive': 0}
+
+CR 18: plas > 154.5 and mass > 29.85 and insu <= 544 and mass <= 46.1 and pedi <= 0.3425 => class: tested_positive, samples: 30, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 19: plas > 154.5 and mass > 29.85 and insu <= 544 and mass <= 46.1 and pedi > 0.3425 => class: tested_positive, samples: 53, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 20: plas > 154.5 and mass > 29.85 and insu <= 544 and mass > 46.1 and mass <= 48.1 => class: tested_negative, samples: 3, class_counts: {'tested_negative': 0, 'tested_positive': 0}
+
+CR 21: plas > 154.5 and mass > 29.85 and insu <= 544 and mass > 46.1 and mass > 48.1 => class: tested_positive, samples: 3, class_counts: {'tested_negative': 0, 'tested_positive': 1}
+
+CR 22: plas > 154.5 and mass > 29.85 and insu > 544 => class: tested_negative, samples: 5, class_counts: {'tested_negative': 0, 'tested_positive': 0}

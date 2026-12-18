@@ -1,0 +1,48 @@
+
+CR 0: thal != normal and ca <= 0.5 and age <= 51.5 and thalach <= 158.5 => class: >50_1, samples: 14, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 1: thal != normal and ca <= 0.5 and age <= 51.5 and thalach > 158.5 and slope != up => class: >50_1, samples: 4, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 2: thal != normal and ca <= 0.5 and age <= 51.5 and thalach > 158.5 and slope = up => class: <50, samples: 4, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 3: thal != normal and ca <= 0.5 and age > 51.5 and exang != yes and trestbps <= 151 => class: <50, samples: 11, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 4: thal != normal and ca <= 0.5 and age > 51.5 and exang != yes and trestbps > 151 => class: <50, samples: 7, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 5: thal != normal and ca <= 0.5 and age > 51.5 and exang = yes and oldpeak <= 1.55 => class: <50, samples: 6, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 6: thal != normal and ca <= 0.5 and age > 51.5 and exang = yes and oldpeak > 1.55 => class: >50_1, samples: 6, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 7: thal != normal and ca > 0.5 and trestbps <= 109 => class: <50, samples: 3, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 8: thal != normal and ca > 0.5 and trestbps > 109 and cp != non_anginal and thalach <= 107 => class: >50_1, samples: 6, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 9: thal != normal and ca > 0.5 and trestbps > 109 and cp != non_anginal and thalach > 107 => class: >50_1, samples: 46, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 10: thal != normal and ca > 0.5 and trestbps > 109 and cp = non_anginal and slope != up => class: >50_1, samples: 9, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 11: thal != normal and ca > 0.5 and trestbps > 109 and cp = non_anginal and slope = up => class: <50, samples: 3, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 12: thal = normal and ca <= 0.5 and trestbps <= 158 and age <= 59.5 and oldpeak <= 1.7 => class: <50, samples: 78, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 13: thal = normal and ca <= 0.5 and trestbps <= 158 and age <= 59.5 and oldpeak > 1.7 => class: <50, samples: 6, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 14: thal = normal and ca <= 0.5 and trestbps <= 158 and age > 59.5 and thalach <= 152.5 => class: <50, samples: 13, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 15: thal = normal and ca <= 0.5 and trestbps <= 158 and age > 59.5 and thalach > 152.5 => class: <50, samples: 8, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 16: thal = normal and ca <= 0.5 and trestbps > 158 => class: >50_1, samples: 5, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 17: thal = normal and ca > 0.5 and cp != asympt and chol <= 237.5 and ca <= 1.5 => class: <50, samples: 4, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 18: thal = normal and ca > 0.5 and cp != asympt and chol <= 237.5 and ca > 1.5 => class: >50_1, samples: 4, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 19: thal = normal and ca > 0.5 and cp != asympt and chol > 237.5 and fbs != t => class: <50, samples: 11, class_counts: {'<50': 1, '>50_1': 0}
+
+CR 20: thal = normal and ca > 0.5 and cp != asympt and chol > 237.5 and fbs = t => class: <50, samples: 6, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 21: thal = normal and ca > 0.5 and cp = asympt and sex != female => class: >50_1, samples: 13, class_counts: {'<50': 0, '>50_1': 1}
+
+CR 22: thal = normal and ca > 0.5 and cp = asympt and sex = female and age <= 62.5 => class: >50_1, samples: 3, class_counts: {'<50': 0, '>50_1': 0}
+
+CR 23: thal = normal and ca > 0.5 and cp = asympt and sex = female and age > 62.5 => class: <50, samples: 3, class_counts: {'<50': 0, '>50_1': 0}

@@ -1,0 +1,16 @@
+
+CR 0: IF pension = {none} THEN class = bad (p=10, n=0, P=18, N=33)
+
+CR 1: IF wage-increase-first-year < 2.65 AND working-hours >= 36.00 THEN class = bad (p=11, n=0, P=18, N=33)
+
+CR 2: IF longterm-disability-assistance = {no} THEN class = bad (p=7, n=0, P=18, N=33)
+
+CR 3: IF wage-increase-first-year >= 4.15 AND statutory-holidays >= 10.50 THEN class = good (p=15, n=0, P=33, N=18)
+
+CR 4: IF wage-increase-third-year >= 3.25 THEN class = good (p=10, n=0, P=33, N=18)
+
+CR 5: IF shift-differential >= 3.50 AND statutory-holidays >= 10.50 THEN class = good (p=12, n=0, P=33, N=18)
+
+CR 6: IF wage-increase-first-year >= 2.65 THEN class = good (p=30, n=6, P=33, N=18)
+
+CR 7: IF wage-increase-second-year >= 2.75 AND duration >= 2.50 THEN class = good (p=14, n=0, P=33, N=18)

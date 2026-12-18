@@ -1,0 +1,205 @@
+% ____________________________________________________________________
+%         
+%                       Data Diskette for
+%                   CASE STUDIES IN BIOMETRY
+% 
+% By Nicholas Lange, Louise Ryan and Lynne Brillard, David Brillinger,
+% Loveday Conquest, Joel Greenhouse.
+% 
+% Published by John Wiley & Sons, Inc., copyright 1994.  
+% ____________________________________________________________________
+% 
+% You have obtained all of the data used by all of the authors in the
+% twenty-one chapters of Case Studies in Biometry.  
+% 
+% Each chapter contains either one or two data sets, except for Chapter 19,
+% which has seven data sets. Corresponding to each data set are ASCII files
+% with extensions ".dat" (the data), ".txt" (the data description file), and 
+% ".sas" (a simple SAS program to read the .dat file). 
+% 
+% For chapters containing only one data set, the file name prefix is 
+% "ch" followed by chapter number, and then the above extensions.
+% For instance, for Chapter 2 you will find files "ch2.dat",
+% "ch2.txt", and "ch2.sas".
+% 
+% For chapters containing two data sets, the letters "a" and "b" are
+% added after the chapter number. For instance, for Chapter 1, you will
+% find the files "ch1a.dat", "ch1a.txt", "ch1a.sas", "ch1b.dat",
+% "ch1b.txt", "ch1b.sas".
+% 
+% For chapter 19, there are seven data sets, ch19a.dat
+% through ch19g.dat.  Each one has the same format, but
+% refers to different subsets of the whole data
+% set.  Details are given in the single text file, ch19.txt.
+% 
+% Please note permissions and usage information included in
+% the .txt file for each subset.
+% _______________________________________________________________
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% File: ch15.dat
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% File specific Information:
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% CASE STUDIES IN BIOMETRY: Chapter 15.
+% 
+% Early Lung Cancer Detection Studies
+% 
+% Betty J. Flehinger, Marek Kimmel
+% 
+% The file ch15.dat contains the following variables:
+% 
+%  Patient ID   : Integer
+%  
+%  Institution  : 0  - Memorial Sloan-Kettering,
+%                 1  - Mayo Clinic,
+%                 2  - John Hopkins.
+%  Group        : 1 - Study,
+%                 0 - Control.
+% 
+%  Means of Detection : 0  - Routine Cytology,
+%                       1  - Routine X-ray,
+%                       2  - Both X-ray and Cytology,
+%                       3  - Interval.
+% 
+%  Cell Type    : 0 - Epidermoid,
+%                 1 - Adenocarcinoma,
+%                 2 - Large Cell,
+%                 3 - Oat Cell,
+%                 4 - Other.
+%  Stage        : 4 digits, 1st digit (1,2,3) - overall stage,
+%                           2nd digit (1,2,3) - tumor,
+%                           3rd digit (0,1,2) - lymph nodes
+%                           4th digit (0,1) - distant metastases
+%  Operated     : 1 - yes,
+%                 0 - no.
+%  Survival     : Integer - Days from detection to last date known alive.
+%  Survival Category : 0   - Alive,
+%                      1   - Dead of lung cancer,
+%                      2   - Dead of other causes (changed to 1)
+% 
+%  Missing values - '-'.
+%
+%
+% Information about the dataset
+% CLASSTYPE: numeric
+% CLASSINDEX: none specific
+%
+@relation csb-ch15-lung
+
+@attribute Means_of_Detection numeric
+@attribute Cell_Type numeric
+@attribute Stage1 numeric
+@attribute Stage2 numeric
+@attribute Stage3 numeric
+@attribute Stage4 {0,1}
+@attribute Operated {0,1}
+@attribute survival_time numeric
+@attribute survival_status numeric
+
+@data
+3,1,1,1,0,0,0,6,1
+2,0,1,2,0,0,1,16,1
+3,2,3,?,?,1,0,35,1
+3,2,3,1,2,0,0,42,1
+1,1,3,?,?,1,0,43,1
+1,1,3,1,?,1,0,73,1
+1,3,3,2,0,1,0,86,1
+1,0,3,3,2,1,0,108,1
+1,2,3,3,2,0,0,120,1
+3,0,3,2,0,1,0,127,1
+3,0,3,3,?,?,1,132,1
+1,1,3,2,2,0,0,136,1
+3,2,3,1,2,1,0,149,1
+3,3,3,3,2,0,1,154,1
+1,2,3,3,2,0,1,155,1
+3,2,3,2,0,1,0,167,1
+1,1,3,1,0,1,0,190,1
+1,3,3,1,2,0,1,203,1
+3,2,3,?,?,1,0,225,1
+1,3,3,1,2,0,0,228,1
+1,3,3,2,0,1,0,230,1
+3,0,3,3,2,1,0,242,1
+1,1,2,1,1,0,1,253,1
+3,2,3,3,?,1,0,256,1
+3,1,3,2,2,0,1,279,1
+3,0,3,3,2,0,1,283,1
+1,0,3,2,2,0,0,299,1
+3,3,3,?,?,1,0,307,1
+3,2,3,2,2,1,0,331,1
+1,0,3,2,1,1,0,338,1
+3,3,3,?,?,1,0,347,1
+3,3,2,2,1,0,1,393,1
+3,3,3,1,1,1,0,408,1
+3,0,2,2,1,0,1,417,1
+3,2,3,3,?,1,0,417,1
+1,1,3,2,2,0,0,423,0
+3,3,3,1,2,1,0,439,1
+3,1,1,1,0,0,1,446,0
+3,1,1,2,0,0,1,456,1
+3,3,3,?,?,?,1,457,1
+1,3,3,?,?,?,0,488,1
+0,0,3,3,0,0,1,495,1
+1,1,1,1,0,0,1,512,1
+1,3,1,2,0,0,0,575,1
+1,2,3,2,2,0,0,590,1
+3,3,3,3,1,0,0,662,1
+3,1,3,1,2,0,1,689,1
+0,0,3,2,2,0,1,694,1
+1,1,2,2,1,0,1,696,1
+3,3,3,2,2,1,0,764,1
+0,1,3,2,2,0,1,771,1
+3,1,2,1,1,0,1,815,1
+3,1,3,?,0,1,0,818,1
+3,2,3,3,2,1,0,826,1
+1,2,2,1,1,0,1,828,1
+1,1,1,1,0,0,1,842,1
+1,1,3,3,2,0,0,880,1
+1,2,1,2,0,0,1,886,1
+1,0,1,2,0,0,0,895,1
+1,1,1,1,0,0,1,954,0
+1,1,1,1,0,0,1,973,0
+1,0,1,2,0,0,1,999,0
+3,3,3,3,2,1,0,1020,0
+3,1,2,2,1,0,1,1104,1
+1,1,2,2,1,0,1,1145,0
+3,2,3,2,2,1,0,1159,1
+1,3,1,2,0,0,0,1162,1
+1,1,1,1,0,0,1,1207,0
+0,0,1,1,0,0,1,1701,1
+3,0,1,2,0,0,1,1764,0
+1,1,1,1,0,0,1,1769,0
+3,1,1,1,0,0,1,1807,0
+1,0,3,2,2,1,0,1815,1
+3,0,3,3,1,0,1,1851,1
+1,0,3,3,0,0,1,1852,1
+3,3,3,1,2,0,0,1871,1
+3,0,3,2,2,0,0,1922,1
+1,3,1,1,0,0,0,1945,1
+1,1,1,1,0,0,1,1951,1
+3,1,3,2,2,1,0,1963,1
+1,1,1,1,0,0,1,1992,1
+3,4,1,1,0,0,1,2008,0
+1,1,1,1,0,0,1,2063,0
+3,0,3,3,?,1,0,2084,1
+1,0,3,2,0,1,0,2128,0
+1,1,2,1,1,0,1,2141,0
+3,1,3,3,2,1,0,2148,1
+0,0,1,1,0,0,1,2166,0
+1,0,1,2,0,0,1,2176,0
+3,2,3,3,1,0,1,2190,1
+1,1,1,1,0,0,1,2231,0
+3,2,3,3,?,1,0,2373,1
+3,3,3,3,?,1,0,2407,1
+3,1,2,1,1,0,1,2483,0
+1,2,1,2,0,0,1,2597,0
+1,1,1,1,0,0,1,2625,0
+3,0,1,1,0,0,1,2642,0
+1,1,1,1,0,0,1,2692,0
+1,1,1,1,0,0,1,2704,0
+0,0,1,1,0,0,1,2845,1
+0,0,1,1,0,0,1,2925,0
+1,1,1,1,0,0,1,2955,1
+1,1,1,1,0,0,1,2994,0
+0,0,1,1,0,0,1,3723,0

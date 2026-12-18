@@ -1,0 +1,242 @@
+
+CR 0: IF credit_amount <= 430.50 THEN class = good (p=12, n=0, P=630, N=270)
+
+CR 1: IF age >= 69.00 THEN class = good (p=5, n=0, P=630, N=270)
+
+CR 2: IF checking_status = {no checking} AND other_payment_plans = {none} AND credit_history = {critical/other existing credit} AND credit_amount <= 11,867.00 THEN class = good (p=120, n=0, P=630, N=270)
+
+CR 3: IF checking_status = {no checking} AND other_payment_plans = {none} AND age >= 31.00 AND credit_amount <= 3,607.50 AND other_parties = {none} THEN class = good (p=130, n=1, P=630, N=270)
+
+CR 4: IF checking_status = {no checking} AND other_payment_plans = {none} AND age >= 31.00 AND credit_amount <= 4,558.50 AND other_parties = {none} THEN class = good (p=141, n=2, P=630, N=270)
+
+CR 5: IF checking_status = {no checking} AND other_payment_plans = {none} AND age >= 31.00 AND credit_amount <= 4,558.50 THEN class = good (p=149, n=3, P=630, N=270)
+
+CR 6: IF checking_status = {no checking} AND other_payment_plans = {none} AND age >= 31.00 AND residence_since >= 2.00 AND age <= 66.50 THEN class = good (p=171, n=5, P=630, N=270)
+
+CR 7: IF checking_status = {no checking} AND other_payment_plans = {none} AND age >= 29.00 AND credit_amount <= 11,867.00 AND age <= 66.50 THEN class = good (p=197, n=8, P=630, N=270)
+
+CR 8: IF checking_status = {no checking} AND other_payment_plans = {none} AND age >= 22.50 AND credit_amount <= 4,458.50 AND other_parties = {none} THEN class = good (p=202, n=7, P=630, N=270)
+
+CR 9: IF checking_status = {no checking} AND other_payment_plans = {none} AND age >= 22.50 AND credit_amount <= 7,897.00 AND age <= 66.50 THEN class = good (p=246, n=14, P=630, N=270)
+
+CR 10: IF checking_status = {no checking} AND other_payment_plans = {none} AND credit_amount <= 4,458.50 AND other_parties = {none} AND duration <= 24.00 THEN class = good (p=195, n=8, P=630, N=270)
+
+CR 11: IF checking_status = {no checking} AND credit_amount <= 3,891.00 AND age >= 22.50 AND duration <= 34.50 AND num_dependents <= 1.00 THEN class = good (p=193, n=11, P=630, N=270)
+
+CR 12: IF checking_status = {no checking} AND credit_amount <= 3,891.00 AND age >= 22.50 AND duration <= 34.50 AND other_parties = {none} THEN class = good (p=214, n=14, P=630, N=270)
+
+CR 13: IF checking_status = {no checking} AND credit_history = {critical/other existing credit} AND credit_amount <= 9,846.50 AND credit_amount >= 861.50 THEN class = good (p=119, n=4, P=630, N=270)
+
+CR 14: IF checking_status = {no checking} AND credit_amount <= 7,447.00 AND age >= 19.50 AND age <= 66.50 AND credit_amount >= 477.50 THEN class = good (p=284, n=30, P=630, N=270)
+
+CR 15: IF checking_status = {no checking} AND age >= 22.50 AND credit_amount <= 10,924.50 AND age <= 66.50 THEN class = good (p=296, n=32, P=630, N=270)
+
+CR 16: IF duration <= 8.00 AND purpose = {radio/tv} THEN class = good (p=31, n=0, P=630, N=270)
+
+CR 17: IF duration <= 8.00 AND foreign_worker = {no} THEN class = good (p=10, n=0, P=630, N=270)
+
+CR 18: IF duration <= 8.00 AND credit_history = {critical/other existing credit} AND credit_amount <= 3,382.00 THEN class = good (p=30, n=0, P=630, N=270)
+
+CR 19: IF duration <= 8.00 AND property_magnitude = {real estate} AND personal_status = {male single} THEN class = good (p=23, n=0, P=630, N=270)
+
+CR 20: IF duration <= 8.00 AND residence_since <= 2.00 AND credit_amount <= 8,967.50 THEN class = good (p=41, n=1, P=630, N=270)
+
+CR 21: IF duration <= 10.00 AND age >= 35.50 AND job = {skilled} THEN class = good (p=29, n=0, P=630, N=270)
+
+CR 22: IF duration <= 10.00 AND age >= 35.50 AND housing = {own} AND own_telephone = {none} THEN class = good (p=33, n=0, P=630, N=270)
+
+CR 23: IF duration <= 10.00 AND property_magnitude = {real estate} AND personal_status = {male single} AND other_payment_plans = {none} THEN class = good (p=39, n=0, P=630, N=270)
+
+CR 24: IF duration <= 10.00 AND credit_amount >= 1,502.00 AND credit_amount <= 3,382.00 AND age >= 20.00 AND other_payment_plans = {none} THEN class = good (p=46, n=0, P=630, N=270)
+
+CR 25: IF duration <= 10.00 AND age >= 22.50 AND credit_amount <= 4,280.00 AND housing = {own} AND credit_amount >= 998.50 THEN class = good (p=68, n=5, P=630, N=270)
+
+CR 26: IF foreign_worker = {no} AND credit_amount <= 8,349.50 AND other_payment_plans = {none} AND credit_amount >= 1,006.00 THEN class = good (p=23, n=0, P=630, N=270)
+
+CR 27: IF credit_history = {critical/other existing credit} AND residence_since <= 1.00 AND housing = {own} THEN class = good (p=22, n=0, P=630, N=270)
+
+CR 28: IF credit_history = {critical/other existing credit} AND duration <= 15.00 AND purpose = {used car} THEN class = good (p=6, n=0, P=630, N=270)
+
+CR 29: IF credit_history = {critical/other existing credit} AND duration <= 15.00 AND installment_commitment <= 2.00 AND own_telephone = {none} THEN class = good (p=45, n=0, P=630, N=270)
+
+CR 30: IF credit_history = {critical/other existing credit} AND duration <= 15.00 AND credit_amount <= 2,243.50 AND credit_amount >= 1,281.00 AND own_telephone = {none} THEN class = good (p=38, n=0, P=630, N=270)
+
+CR 31: IF credit_history = {critical/other existing credit} AND duration <= 15.00 AND credit_amount <= 3,382.00 AND credit_amount >= 828.50 AND housing = {own} THEN class = good (p=75, n=4, P=630, N=270)
+
+CR 32: IF credit_history = {critical/other existing credit} AND age >= 35.00 AND purpose = {radio/tv} AND age >= 39.50 THEN class = good (p=32, n=0, P=630, N=270)
+
+CR 33: IF credit_history = {critical/other existing credit} AND age >= 35.00 AND housing = {own} AND credit_amount <= 8,007.50 AND credit_amount >= 2,311.50 THEN class = good (p=52, n=0, P=630, N=270)
+
+CR 34: IF credit_history = {critical/other existing credit} AND age >= 35.00 AND other_payment_plans = {none} AND credit_amount <= 6,317.50 AND other_parties = {none} THEN class = good (p=113, n=6, P=630, N=270)
+
+CR 35: IF credit_history = {critical/other existing credit} AND savings_status = {no known savings} AND credit_amount >= 1,345.50 THEN class = good (p=38, n=1, P=630, N=270)
+
+CR 36: IF credit_history = {critical/other existing credit} AND other_payment_plans = {none} AND credit_amount <= 4,276.50 AND credit_amount >= 1,273.00 AND duration <= 24.00 THEN class = good (p=113, n=8, P=630, N=270)
+
+CR 37: IF credit_history = {critical/other existing credit} AND other_payment_plans = {none} AND credit_amount <= 7,911.50 AND purpose = {used car} AND age <= 45.00 THEN class = good (p=19, n=0, P=630, N=270)
+
+CR 38: IF savings_status = {>=1000} AND residence_since <= 2.00 AND other_parties = {none} THEN class = good (p=18, n=0, P=630, N=270)
+
+CR 39: IF savings_status = {no known savings} AND duration >= 48.00 AND credit_amount >= 3,946.50 THEN class = good (p=15, n=0, P=630, N=270)
+
+CR 40: IF savings_status = {no known savings} AND credit_history = {delayed previously} AND credit_amount <= 7,699.00 THEN class = good (p=11, n=0, P=630, N=270)
+
+CR 41: IF savings_status = {no known savings} AND purpose = {radio/tv} AND own_telephone = {none} AND credit_amount >= 821.50 THEN class = good (p=22, n=0, P=630, N=270)
+
+CR 42: IF savings_status = {no known savings} AND installment_commitment <= 3.00 AND credit_amount <= 5,872.00 AND credit_amount >= 3,035.00 THEN class = good (p=27, n=0, P=630, N=270)
+
+CR 43: IF savings_status = {no known savings} AND installment_commitment <= 3.00 AND age <= 50.00 AND credit_amount <= 12,296.50 AND age >= 21.50 THEN class = good (p=63, n=4, P=630, N=270)
+
+CR 44: IF savings_status = {no known savings} AND credit_amount >= 1,383.50 AND credit_amount <= 6,751.50 AND residence_since >= 4.00 AND age >= 32.00 THEN class = good (p=37, n=1, P=630, N=270)
+
+CR 45: IF purpose = {used car} AND credit_amount <= 6,054.00 AND age >= 29.00 THEN class = good (p=38, n=1, P=630, N=270)
+
+CR 46: IF purpose = {used car} AND credit_amount <= 8,181.00 AND age <= 50.50 AND age <= 45.50 AND duration >= 13.50 THEN class = good (p=46, n=2, P=630, N=270)
+
+CR 47: IF duration <= 15.00 AND other_parties = {guarantor} AND savings_status = {<100} THEN class = good (p=19, n=0, P=630, N=270)
+
+CR 48: IF duration <= 15.00 AND property_magnitude = {real estate} AND age >= 28.50 AND residence_since >= 2.00 AND credit_amount <= 3,289.50 THEN class = good (p=76, n=2, P=630, N=270)
+
+CR 49: IF duration <= 15.00 AND property_magnitude = {real estate} AND credit_amount >= 1,285.50 AND credit_amount <= 1,773.00 THEN class = good (p=40, n=1, P=630, N=270)
+
+CR 50: IF duration <= 15.00 AND property_magnitude = {real estate} AND credit_amount >= 771.00 AND credit_amount <= 3,382.00 AND duration <= 12.00 THEN class = good (p=90, n=9, P=630, N=270)
+
+CR 51: IF duration <= 15.00 AND age >= 34.50 AND credit_amount >= 1,280.50 AND credit_amount <= 3,382.00 AND age <= 59.50 THEN class = good (p=79, n=4, P=630, N=270)
+
+CR 52: IF duration <= 15.00 AND credit_amount >= 1,387.00 AND property_magnitude = {car} AND existing_credits <= 1.00 AND credit_amount >= 1,485.50 THEN class = good (p=40, n=0, P=630, N=270)
+
+CR 53: IF duration <= 15.00 AND credit_amount >= 1,387.00 AND credit_amount <= 3,954.00 AND housing = {own} AND credit_amount >= 1,513.00 THEN class = good (p=99, n=7, P=630, N=270)
+
+CR 54: IF duration <= 15.00 AND credit_amount >= 959.50 AND credit_amount <= 4,807.00 AND age >= 20.00 AND credit_amount >= 1,137.00 THEN class = good (p=226, n=41, P=630, N=270)
+
+CR 55: IF purpose = {radio/tv} AND employment = {>=7} AND credit_amount >= 803.00 AND credit_amount <= 2,390.50 THEN class = good (p=39, n=0, P=630, N=270)
+
+CR 56: IF purpose = {radio/tv} AND duration <= 18.00 AND credit_amount >= 803.00 AND age >= 25.00 AND credit_amount <= 6,134.50 THEN class = good (p=93, n=8, P=630, N=270)
+
+CR 57: IF purpose = {radio/tv} AND age >= 27.00 AND credit_amount <= 3,732.00 AND credit_amount >= 1,286.50 AND other_payment_plans = {none} THEN class = good (p=79, n=8, P=630, N=270)
+
+CR 58: IF purpose = {radio/tv} AND duration <= 36.00 AND age >= 22.50 AND other_payment_plans = {none} AND credit_amount <= 5,857.00 THEN class = good (p=156, n=21, P=630, N=270)
+
+CR 59: IF other_parties = {guarantor} AND other_payment_plans = {none} AND duration <= 43.50 AND age >= 27.50 THEN class = good (p=22, n=0, P=630, N=270)
+
+CR 60: IF property_magnitude = {real estate} AND age >= 27.00 AND installment_commitment <= 3.00 AND existing_credits <= 1.00 AND credit_amount >= 1,306.00 THEN class = good (p=50, n=2, P=630, N=270)
+
+CR 61: IF property_magnitude = {real estate} AND duration <= 24.00 AND residence_since >= 2.00 AND credit_amount <= 3,157.00 THEN class = good (p=140, n=31, P=630, N=270)
+
+CR 62: IF duration <= 20.00 AND age >= 34.00 AND credit_amount <= 4,501.50 AND credit_amount >= 1,224.00 AND other_parties = {none} THEN class = good (p=128, n=17, P=630, N=270)
+
+CR 63: IF duration <= 20.00 AND credit_amount >= 1,284.50 AND credit_amount <= 3,954.00 AND housing = {own} AND age >= 23.00 THEN class = good (p=177, n=25, P=630, N=270)
+
+CR 64: IF duration <= 21.00 AND other_payment_plans = {none} AND credit_amount <= 3,954.00 AND residence_since >= 3.50 AND num_dependents <= 1.00 THEN class = good (p=113, n=18, P=630, N=270)
+
+CR 65: IF employment = {4<=X<7} AND age >= 29.50 AND own_telephone = {yes} AND duration <= 40.50 AND age <= 41.50 THEN class = good (p=35, n=0, P=630, N=270)
+
+CR 66: IF employment = {4<=X<7} AND credit_amount >= 1,490.50 AND other_parties = {none} AND credit_amount <= 10,259.50 THEN class = good (p=83, n=16, P=630, N=270)
+
+CR 67: IF age >= 35.00 AND duration <= 36.00 AND residence_since >= 2.00 AND credit_amount >= 1,383.50 AND age <= 59.50 THEN class = good (p=179, n=44, P=630, N=270)
+
+CR 68: IF duration <= 24.00 AND housing = {own} AND credit_amount >= 1,044.50 AND credit_amount <= 6,846.00 THEN class = good (p=319, n=75, P=630, N=270)
+
+CR 69: IF credit_amount <= 3,913.50 AND credit_amount >= 2,319.50 AND age >= 21.50 AND duration <= 36.00 AND age <= 64.50 THEN class = good (p=164, n=36, P=630, N=270)
+
+CR 70: IF housing = {own} AND other_payment_plans = {none} AND credit_amount >= 802.00 AND duration <= 60.00 AND existing_credits <= 2.00 THEN class = good (p=357, n=102, P=630, N=270)
+
+CR 71: IF credit_amount >= 14,248.50 AND checking_status = {0<=X<200} THEN class = bad (p=7, n=0, P=270, N=630)
+
+CR 72: IF credit_amount >= 12,296.50 AND checking_status = {0<=X<200} THEN class = bad (p=12, n=0, P=270, N=630)
+
+CR 73: IF credit_amount >= 11,191.00 AND duration <= 36.00 AND credit_amount <= 15,206.00 THEN class = bad (p=11, n=0, P=270, N=630)
+
+CR 74: IF credit_history = {no credits/all paid} AND housing = {for free} THEN class = bad (p=5, n=0, P=270, N=630)
+
+CR 75: IF credit_history = {no credits/all paid} AND housing = {rent} AND foreign_worker = {yes} THEN class = bad (p=9, n=0, P=270, N=630)
+
+CR 76: IF credit_history = {no credits/all paid} AND residence_since >= 3.00 AND duration >= 9.00 AND credit_amount <= 5,720.50 THEN class = bad (p=13, n=2, P=270, N=630)
+
+CR 77: IF credit_amount >= 9,569.00 AND age <= 30.00 AND age >= 22.00 AND age <= 29.50 THEN class = bad (p=13, n=0, P=270, N=630)
+
+CR 78: IF duration >= 43.50 AND housing = {rent} THEN class = bad (p=9, n=0, P=270, N=630)
+
+CR 79: IF duration >= 43.50 AND checking_status = {<0} AND residence_since >= 3.50 THEN class = bad (p=13, n=0, P=270, N=630)
+
+CR 80: IF duration >= 43.50 AND savings_status = {<100} AND checking_status = {0<=X<200} THEN class = bad (p=13, n=0, P=270, N=630)
+
+CR 81: IF duration >= 43.50 AND credit_amount <= 7,178.50 AND num_dependents <= 1.00 AND credit_history = {existing paid} AND job = {skilled} THEN class = bad (p=11, n=0, P=270, N=630)
+
+CR 82: IF duration >= 39.50 AND residence_since >= 2.00 AND duration <= 48.00 AND age <= 44.50 AND residence_since <= 3.00 THEN class = bad (p=17, n=7, P=270, N=630)
+
+CR 83: IF checking_status = {<0} AND purpose = {education} AND credit_amount <= 7,181.50 THEN class = bad (p=8, n=0, P=270, N=630)
+
+CR 84: IF checking_status = {<0} AND duration >= 31.50 AND age <= 27.50 AND installment_commitment <= 3.50 THEN class = bad (p=8, n=0, P=270, N=630)
+
+CR 85: IF checking_status = {<0} AND duration >= 31.50 AND job = {skilled} AND other_parties = {none} AND age <= 42.00 THEN class = bad (p=20, n=2, P=270, N=630)
+
+CR 86: IF checking_status = {<0} AND credit_history = {all paid} AND other_payment_plans = {none} THEN class = bad (p=8, n=0, P=270, N=630)
+
+CR 87: IF checking_status = {<0} AND credit_history = {all paid} AND credit_amount <= 1,793.50 AND credit_amount >= 482.50 THEN class = bad (p=9, n=0, P=270, N=630)
+
+CR 88: IF checking_status = {<0} AND credit_amount >= 6,686.50 AND credit_amount <= 10,460.00 AND age >= 23.50 AND existing_credits <= 2.50 THEN class = bad (p=18, n=3, P=270, N=630)
+
+CR 89: IF checking_status = {<0} AND duration >= 22.50 AND credit_amount <= 1,381.50 AND own_telephone = {none} THEN class = bad (p=9, n=0, P=270, N=630)
+
+CR 90: IF checking_status = {<0} AND duration >= 22.50 AND credit_amount <= 2,314.00 AND age <= 51.50 AND savings_status = {<100} THEN class = bad (p=15, n=0, P=270, N=630)
+
+CR 91: IF checking_status = {<0} AND duration >= 22.50 AND installment_commitment >= 3.00 AND own_telephone = {none} AND age <= 54.00 THEN class = bad (p=30, n=4, P=270, N=630)
+
+CR 92: IF checking_status = {<0} AND duration >= 22.50 AND age <= 37.00 AND credit_amount <= 3,382.50 AND other_payment_plans = {none} THEN class = bad (p=23, n=4, P=270, N=630)
+
+CR 93: IF checking_status = {<0} AND duration >= 15.50 AND credit_amount <= 1,381.50 AND age <= 56.00 THEN class = bad (p=14, n=0, P=270, N=630)
+
+CR 94: IF checking_status = {<0} AND duration >= 15.50 AND credit_amount <= 2,242.00 AND employment = {1<=X<4} THEN class = bad (p=14, n=0, P=270, N=630)
+
+CR 95: IF checking_status = {<0} AND duration >= 15.50 AND job = {skilled} AND savings_status = {<100} AND age >= 22.50 THEN class = bad (p=55, n=19, P=270, N=630)
+
+CR 96: IF checking_status = {<0} AND duration >= 11.50 AND credit_amount <= 1,381.50 AND purpose = {new car} AND credit_history = {existing paid} THEN class = bad (p=11, n=1, P=270, N=630)
+
+CR 97: IF checking_status = {<0} AND duration >= 11.50 AND credit_amount <= 1,381.50 AND job = {skilled} AND credit_amount >= 663.00 THEN class = bad (p=21, n=2, P=270, N=630)
+
+CR 98: IF checking_status = {<0} AND duration >= 11.50 AND job = {skilled} AND installment_commitment >= 3.00 AND residence_since >= 1.50 THEN class = bad (p=60, n=22, P=270, N=630)
+
+CR 99: IF checking_status = {<0} AND installment_commitment >= 3.00 AND age <= 35.00 AND other_parties = {none} AND other_payment_plans = {none} THEN class = bad (p=50, n=23, P=270, N=630)
+
+CR 100: IF credit_amount >= 7,839.50 AND duration <= 36.00 AND num_dependents <= 1.00 AND credit_amount <= 15,206.00 AND duration >= 28.50 THEN class = bad (p=14, n=5, P=270, N=630)
+
+CR 101: IF credit_history = {all paid} AND purpose = {new car} AND other_parties = {none} AND duration <= 22.50 THEN class = bad (p=8, n=0, P=270, N=630)
+
+CR 102: IF duration >= 34.50 AND savings_status = {<100} AND installment_commitment >= 3.00 AND own_telephone = {yes} AND installment_commitment >= 3.50 THEN class = bad (p=17, n=3, P=270, N=630)
+
+CR 103: IF duration >= 29.00 AND savings_status = {<100} AND installment_commitment >= 4.00 THEN class = bad (p=36, n=14, P=270, N=630)
+
+CR 104: IF duration >= 29.00 AND num_dependents <= 1.00 AND credit_amount >= 1,767.00 THEN class = bad (p=77, n=84, P=270, N=630)
+
+CR 105: IF property_magnitude = {no known property} AND installment_commitment >= 2.50 AND other_parties = {none} AND duration >= 8.50 AND residence_since >= 3.00 THEN class = bad (p=38, n=25, P=270, N=630)
+
+CR 106: IF credit_amount >= 4,049.50 AND credit_amount <= 4,640.00 AND credit_history = {existing paid} AND other_payment_plans = {none} AND installment_commitment <= 3.00 THEN class = bad (p=7, n=3, P=270, N=630)
+
+CR 107: IF credit_amount >= 4,049.50 AND age >= 21.50 AND age <= 69.00 AND duration >= 11.50 THEN class = bad (p=91, n=115, P=270, N=630)
+
+CR 108: IF age <= 25.00 AND purpose = {new car} AND credit_amount <= 1,701.50 AND duration >= 10.50 AND checking_status = {0<=X<200} THEN class = bad (p=6, n=0, P=270, N=630)
+
+CR 109: IF age <= 25.00 AND checking_status = {0<=X<200} AND credit_amount >= 1,142.50 AND age >= 20.50 AND residence_since <= 2.00 THEN class = bad (p=18, n=8, P=270, N=630)
+
+CR 110: IF age <= 25.00 AND savings_status = {<100} AND duration >= 15.00 AND property_magnitude = {real estate} AND personal_status = {female div/dep/mar} THEN class = bad (p=13, n=1, P=270, N=630)
+
+CR 111: IF duration >= 24.00 AND age <= 37.00 AND installment_commitment >= 3.00 AND residence_since >= 1.50 AND credit_amount >= 1,103.00 THEN class = bad (p=62, n=70, P=270, N=630)
+
+CR 112: IF age <= 26.00 AND savings_status = {<100} AND duration >= 8.00 AND credit_amount >= 597.00 AND installment_commitment >= 1.50 THEN class = bad (p=54, n=55, P=270, N=630)
+
+CR 113: IF duration >= 15.50 AND savings_status = {<100} AND checking_status = {0<=X<200} AND residence_since >= 1.50 AND age <= 39.50 THEN class = bad (p=31, n=15, P=270, N=630)
+
+CR 114: IF duration >= 15.50 AND savings_status = {<100} AND credit_amount <= 2,319.50 AND age <= 47.00 AND credit_amount >= 1,150.50 THEN class = bad (p=41, n=32, P=270, N=630)
+
+CR 115: IF duration >= 15.50 AND own_telephone = {none} AND residence_since >= 1.50 AND installment_commitment >= 2.00 AND credit_amount >= 942.00 THEN class = bad (p=92, n=108, P=270, N=630)
+
+CR 116: IF housing = {rent} AND duration >= 11.50 AND age >= 20.50 AND credit_amount <= 3,504.50 AND credit_amount >= 421.00 THEN class = bad (p=40, n=38, P=270, N=630)
+
+CR 117: IF checking_status = {0<=X<200} AND savings_status = {<100} AND other_parties = {none} AND existing_credits <= 1.00 AND credit_amount <= 1,373.00 THEN class = bad (p=14, n=8, P=270, N=630)
+
+CR 118: IF savings_status = {<100} AND duration >= 11.50 AND age <= 61.00 AND existing_credits <= 2.00 AND other_parties = {none} THEN class = bad (p=154, n=209, P=270, N=630)
+
+CR 119: IF age <= 34.00 AND duration >= 8.50 AND credit_amount <= 1,387.00 AND residence_since >= 1.50 AND age >= 26.00 THEN class = bad (p=22, n=20, P=270, N=630)
+
+CR 120: IF foreign_worker = {yes} AND credit_amount >= 605.00 AND duration >= 6.00 AND age <= 66.00 AND other_parties = {none} THEN class = bad (p=241, n=518, P=270, N=630)

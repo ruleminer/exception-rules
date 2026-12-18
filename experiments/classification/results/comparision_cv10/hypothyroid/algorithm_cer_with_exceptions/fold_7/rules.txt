@@ -1,0 +1,42 @@
+
+CR 0: IF TSH <= 6.05 THEN class = negative (p=2743, n=2, P=3133, N=262)
+
+CR 1: IF TSH <= 6.50 THEN class = negative (p=2749, n=23, P=3133, N=262)
+
+CR 2: IF TSH <= 7.00 THEN class = negative (p=2755, n=38, P=3133, N=262)
+
+CR 3: IF TSH <= 7.30 THEN class = negative (p=2760, n=45, P=3133, N=262)
+
+CR 4: IF TSH <= 7.80 THEN class = negative (p=2766, n=53, P=3133, N=262)
+
+CR 5: IF TSH <= 8.50 THEN class = negative (p=2772, n=69, P=3133, N=262)
+
+CR 6: IF TSH_measured = {f} THEN class = negative (p=322, n=0, P=3133, N=262)
+
+CR 7: IF FTI >= 134.00 THEN class = negative (p=516, n=3, P=3133, N=262)
+
+CR 8: IF FTI >= 115.00 THEN class = negative (p=1113, n=18, P=3133, N=262)
+
+CR 9: IF FTI >= 104.00 THEN class = negative (p=1664, n=42, P=3133, N=262)
+
+CR 10: IF TT4 >= 92.00 THEN class = negative (p=2142, n=72, P=3133, N=262)
+
+CR 11: IF on_thyroxine = {t} THEN class = negative (p=410, n=8, P=3133, N=262)
+
+CR 12: IF thyroid_surgery = {t} THEN class = negative (p=44, n=1, P=3133, N=262)
+
+CR 13: IF TSH >= 6.05 AND FTI >= 64.50 AND on_thyroxine = {f} AND TT4 <= 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=159, n=2, P=175, N=3220)
+
+CR 14: IF TSH >= 6.05 AND TT4 >= 60.00 AND on_thyroxine = {f} AND TT4 <= 150.50 AND thyroid_surgery = {f} THEN class = compensated_hypothyroid (p=172, n=13, P=175, N=3220)
+
+CR 15: IF FTI <= 51.00 AND TSH >= 6.15 THEN class = primary_hypothyroid (p=59, n=3, P=85, N=3310)
+
+CR 16: IF FTI <= 59.00 AND TSH >= 5.85 THEN class = primary_hypothyroid (p=72, n=3, P=85, N=3310)
+
+CR 17: IF TSH >= 41.50 THEN class = primary_hypothyroid (p=54, n=10, P=85, N=3310)
+
+CR 18: IF FTI <= 64.00 AND TSH >= 5.85 AND thyroid_surgery = {f} THEN class = primary_hypothyroid (p=79, n=1, P=85, N=3310)
+
+CR 19: IF TT4 <= 48.00 AND TSH <= 0.01 AND query_hypothyroid = {t} THEN class = secondary_hypothyroid (p=1, n=0, P=2, N=3393)
+
+CR 20: IF TT4 <= 48.00 AND TT4 >= 48.00 AND sex = {F} AND referral_source = {other} THEN class = secondary_hypothyroid (p=1, n=0, P=2, N=3393)

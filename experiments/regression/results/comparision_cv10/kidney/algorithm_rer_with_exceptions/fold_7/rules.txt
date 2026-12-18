@@ -1,0 +1,26 @@
+
+CR 0: IF time >= 157.50 AND time <= 523.50 AND sex = {2} AND age <= 64.50 AND time <= 479.00 THEN class = {0.67} [0.49, 0.85] (p=10, n=1, P=22, N=47)
+
+CR 1: IF time >= 146.50 AND time <= 523.50 AND age <= 64.50 AND status >= 0.50 AND age <= 59.00 THEN class = {0.80} [0.15, 1.45] (p=12, n=1, P=45, N=24)
+
+CR 2: IF time >= 124.50 AND sex = {2} AND status >= 0.50 THEN class = {0.91} [0.34, 1.47] (p=16, n=2, P=44, N=25)
+
+CR 3: IF time >= 87.00 AND sex = {2} AND time <= 523.50 AND time <= 479.00 AND time <= 424.50 THEN class = {1.03} [0.44, 1.62] (p=19, n=2, P=46, N=23)
+
+CR 4: IF age <= 45.50 AND age >= 38.50 AND sex = {2} AND time <= 81.00 AND time <= 50.00 THEN class = {0.86} [0.60, 1.12] (p=3, n=2, P=18, N=51)
+
+CR 5: IF age <= 45.50 AND sex = {2} AND time <= 424.50 AND time <= 367.50 AND time >= 11.50 THEN class = {1.00} [0.59, 1.41] (p=17, n=3, P=33, N=36)
+
+CR 6: IF age <= 45.50 AND age >= 25.00 THEN class = {1.01} [0.52, 1.50] (p=20, n=4, P=39, N=30)
+RR 6: IF age <= 29.00 THEN class = {1.43} [0.77, 2.10] (p=6, n=6, P=36, N=33)
+ER 6: IF age <= 45.50 AND age >= 25.00 AND age <= 29.00 THEN class = {2.30} [2.30, 2.30] (p=2, n=0, P=2, N=67)
+
+CR 7: IF status <= 0.50 AND time >= 4.50 AND time <= 110.50 AND age >= 32.00 AND time <= 81.00 THEN class = {1.13} [0.63, 1.63] (p=7, n=3, P=35, N=34)
+
+CR 8: IF age >= 57.50 AND time <= 190.50 AND time <= 121.50 AND disease_type = {1} THEN class = {1.26} [0.87, 1.65] (p=2, n=3, P=24, N=45)
+
+CR 9: IF time <= 14.00 AND status >= 0.50 AND time <= 12.50 THEN class = {2.01} [1.20, 2.82] (p=4, n=3, P=26, N=43)
+
+CR 10: IF time <= 39.00 AND age >= 51.50 AND time >= 23.50 AND sex = {2} THEN class = {1.94} [1.45, 2.43] (p=4, n=1, P=20, N=49)
+
+CR 11: IF time >= 23.50 AND time <= 110.50 AND status >= 0.50 AND age <= 56.50 AND time >= 24.50 THEN class = {1.51} [1.18, 1.84] (p=11, n=2, P=23, N=46)

@@ -1,0 +1,112 @@
+
+CR 0: IF gammagt < 7.50 THEN class = 1 (p=8, n=0, P=131, N=180)
+
+CR 1: IF drinks >= 13.50 THEN class = 1 (p=5, n=0, P=131, N=180)
+
+CR 2: IF gammagt < 10.50 AND sgpt >= 22.50 THEN class = 1 (p=6, n=0, P=131, N=180)
+
+CR 3: IF gammagt < 12.50 AND sgpt >= 24.50 THEN class = 1 (p=10, n=0, P=131, N=180)
+
+CR 4: IF gammagt < 12.50 AND sgpt >= 20.50 AND sgot < 21.00 THEN class = 1 (p=14, n=0, P=131, N=180)
+
+CR 5: IF gammagt < 12.50 AND alkphos >= 59.50 AND mcv >= 88.50 AND gammagt >= 9.50 THEN class = 1 (p=12, n=1, P=131, N=180)
+
+CR 6: IF sgot < 14.50 AND sgpt >= 22.00 THEN class = 1 (p=6, n=0, P=131, N=180)
+
+CR 7: IF gammagt < 20.50 AND gammagt >= 19.50 THEN class = 1 (p=5, n=0, P=131, N=180)
+
+CR 8: IF gammagt < 20.50 AND sgpt >= 24.50 AND sgot < 21.50 THEN class = 1 (p=20, n=0, P=131, N=180)
+
+CR 9: IF gammagt < 20.50 AND sgpt >= 24.50 AND alkphos >= 55.50 AND sgot < 32.50 THEN class = 1 (p=28, n=0, P=131, N=180)
+
+CR 10: IF gammagt < 20.50 AND sgpt >= 20.50 AND mcv >= 85.50 AND sgot < 44.50 AND sgot >= 11.50 THEN class = 1 (p=44, n=9, P=131, N=180)
+
+CR 11: IF gammagt < 20.50 AND alkphos >= 76.50 AND mcv >= 88.50 AND alkphos < 125.00 AND sgpt < 37.50 THEN class = 1 (p=19, n=1, P=131, N=180)
+
+CR 12: IF gammagt < 20.50 AND sgpt >= 14.50 AND sgot < 21.50 AND alkphos >= 46.50 AND mcv >= 73.50 THEN class = 1 (p=38, n=9, P=131, N=180)
+
+CR 13: IF gammagt < 22.50 AND sgpt >= 12.50 AND mcv >= 85.50 AND mcv < 97.50 AND alkphos >= 51.00 THEN class = 1 (p=60, n=31, P=131, N=180)
+
+CR 14: IF drinks >= 7.50 AND sgot < 22.50 AND gammagt < 52.50 THEN class = 1 (p=8, n=0, P=131, N=180)
+
+CR 15: IF drinks >= 7.50 AND sgpt >= 25.50 AND sgot < 41.00 AND alkphos < 87.00 AND sgot >= 22.50 THEN class = 1 (p=10, n=0, P=131, N=180)
+
+CR 16: IF alkphos >= 76.50 AND drinks < 0.75 AND mcv >= 87.00 AND sgpt < 40.50 AND sgot < 23.50 THEN class = 1 (p=13, n=0, P=131, N=180)
+
+CR 17: IF alkphos >= 76.50 AND drinks < 3.50 AND gammagt < 60.00 AND mcv < 93.50 AND alkphos < 108.00 THEN class = 1 (p=26, n=9, P=131, N=180)
+
+CR 18: IF alkphos >= 76.50 AND mcv >= 88.50 AND sgot < 46.00 AND alkphos < 97.50 AND mcv < 99.50 THEN class = 1 (p=28, n=9, P=131, N=180)
+
+CR 19: IF sgot < 19.50 AND sgpt >= 20.50 AND gammagt < 52.00 AND mcv < 93.50 AND sgot >= 11.50 THEN class = 1 (p=30, n=3, P=131, N=180)
+
+CR 20: IF gammagt < 28.50 AND mcv >= 86.50 AND alkphos >= 49.50 AND sgpt >= 12.50 AND mcv < 98.50 THEN class = 1 (p=68, n=39, P=131, N=180)
+
+CR 21: IF sgpt >= 21.50 AND gammagt < 35.50 AND sgot < 32.50 AND mcv < 99.50 AND drinks < 9.00 THEN class = 1 (p=71, n=35, P=131, N=180)
+
+CR 22: IF sgpt >= 21.50 AND sgot < 33.50 AND mcv >= 86.50 AND alkphos < 71.50 AND alkphos >= 50.50 THEN class = 1 (p=46, n=18, P=131, N=180)
+
+CR 23: IF alkphos >= 59.50 AND alkphos < 80.50 AND gammagt < 114.50 AND sgpt >= 27.50 THEN class = 1 (p=32, n=16, P=131, N=180)
+
+CR 24: IF sgpt < 9.50 THEN class = 2 (p=5, n=0, P=180, N=131)
+
+CR 25: IF sgot >= 60.50 THEN class = 2 (p=5, n=0, P=180, N=131)
+
+CR 26: IF sgot >= 46.00 AND mcv < 96.50 THEN class = 2 (p=12, n=0, P=180, N=131)
+
+CR 27: IF sgpt < 16.50 AND mcv < 88.50 THEN class = 2 (p=15, n=0, P=180, N=131)
+
+CR 28: IF sgpt < 16.50 AND mcv < 90.50 AND sgot < 23.50 THEN class = 2 (p=21, n=0, P=180, N=131)
+
+CR 29: IF sgpt < 16.50 AND sgpt >= 13.50 AND sgot >= 14.50 THEN class = 2 (p=18, n=0, P=180, N=131)
+
+CR 30: IF gammagt >= 142.50 AND drinks < 16.00 AND mcv < 98.50 THEN class = 2 (p=8, n=0, P=180, N=131)
+
+CR 31: IF sgot >= 37.50 AND mcv < 96.50 AND gammagt < 110.50 THEN class = 2 (p=14, n=1, P=180, N=131)
+
+CR 32: IF sgpt < 19.50 AND alkphos < 48.00 THEN class = 2 (p=9, n=0, P=180, N=131)
+
+CR 33: IF sgpt < 19.50 AND mcv < 88.50 AND mcv >= 82.50 THEN class = 2 (p=22, n=0, P=180, N=131)
+
+CR 34: IF sgpt < 19.50 AND alkphos < 61.50 THEN class = 2 (p=29, n=2, P=180, N=131)
+
+CR 35: IF sgpt < 19.50 AND alkphos < 66.00 AND sgot >= 14.50 AND alkphos >= 62.50 THEN class = 2 (p=8, n=0, P=180, N=131)
+
+CR 36: IF sgpt < 19.50 AND mcv < 90.50 AND gammagt >= 7.50 AND gammagt < 35.00 THEN class = 2 (p=36, n=5, P=180, N=131)
+
+CR 37: IF mcv < 83.50 AND gammagt >= 36.00 THEN class = 2 (p=8, n=0, P=180, N=131)
+
+CR 38: IF mcv < 85.50 AND sgpt < 26.50 AND gammagt >= 15.50 THEN class = 2 (p=11, n=0, P=180, N=131)
+
+CR 39: IF mcv < 85.50 AND alkphos < 79.00 AND mcv >= 83.50 THEN class = 2 (p=13, n=0, P=180, N=131)
+
+CR 40: IF alkphos < 59.50 AND sgpt < 21.50 AND alkphos >= 54.50 THEN class = 2 (p=19, n=0, P=180, N=131)
+
+CR 41: IF alkphos < 59.50 AND gammagt >= 43.00 AND drinks < 5.50 THEN class = 2 (p=13, n=0, P=180, N=131)
+
+CR 42: IF alkphos < 59.50 AND sgpt < 26.50 AND gammagt >= 8.00 AND drinks >= 0.25 AND sgot >= 15.50 THEN class = 2 (p=36, n=4, P=180, N=131)
+
+CR 43: IF alkphos < 59.50 AND sgpt < 30.50 AND gammagt >= 17.50 AND sgpt >= 25.50 THEN class = 2 (p=12, n=0, P=180, N=131)
+
+CR 44: IF alkphos < 59.50 AND gammagt >= 20.50 AND drinks < 5.50 AND mcv >= 82.00 AND mcv < 97.50 THEN class = 2 (p=34, n=3, P=180, N=131)
+
+CR 45: IF sgpt < 21.50 AND gammagt >= 20.50 AND sgot >= 17.50 THEN class = 2 (p=25, n=1, P=180, N=131)
+
+CR 46: IF mcv < 89.50 AND sgpt < 40.50 AND gammagt >= 41.00 THEN class = 2 (p=16, n=0, P=180, N=131)
+
+CR 47: IF gammagt >= 36.50 AND drinks < 5.50 AND mcv >= 91.50 THEN class = 2 (p=18, n=0, P=180, N=131)
+
+CR 48: IF gammagt >= 36.50 AND sgpt < 36.50 AND sgot >= 24.50 AND gammagt < 119.00 THEN class = 2 (p=21, n=0, P=180, N=131)
+
+CR 49: IF gammagt >= 36.50 AND drinks < 7.50 AND alkphos < 91.50 AND sgpt < 46.50 AND sgot >= 15.00 THEN class = 2 (p=36, n=4, P=180, N=131)
+
+CR 50: IF mcv < 86.50 AND sgot >= 19.50 AND sgot < 25.50 AND gammagt >= 8.00 AND alkphos >= 54.50 THEN class = 2 (p=18, n=1, P=180, N=131)
+
+CR 51: IF gammagt >= 21.50 AND sgpt < 27.50 AND sgot >= 24.50 AND gammagt < 94.50 THEN class = 2 (p=17, n=0, P=180, N=131)
+
+CR 52: IF gammagt >= 21.50 AND sgpt < 30.50 AND sgot >= 17.50 AND gammagt < 39.50 AND alkphos >= 61.50 THEN class = 2 (p=25, n=1, P=180, N=131)
+
+CR 53: IF mcv < 88.50 AND sgot >= 21.50 AND gammagt >= 9.50 AND mcv >= 86.50 AND sgpt < 63.00 THEN class = 2 (p=18, n=2, P=180, N=131)
+
+CR 54: IF sgot >= 21.50 AND drinks < 5.50 AND gammagt >= 10.50 AND sgpt >= 14.00 AND alkphos >= 41.50 THEN class = 2 (p=73, n=25, P=180, N=131)
+
+CR 55: IF drinks >= 3.50 AND drinks < 7.50 AND mcv < 94.50 AND alkphos >= 36.00 AND sgot >= 8.00 THEN class = 2 (p=65, n=20, P=180, N=131)

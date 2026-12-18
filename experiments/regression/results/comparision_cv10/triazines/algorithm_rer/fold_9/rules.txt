@@ -1,0 +1,58 @@
+
+CR 0: IF p1_polar <= 0.18 AND p4_flex <= 0.39 AND p4_size >= 0.45 AND p4_size >= 0.55 AND p4_size <= 0.65 THEN class = {0.59} [0.54, 0.64] (p=3, n=3, P=28, N=140)
+
+CR 1: IF p1_polar <= 0.18 AND p4_flex <= 0.39 AND p4_h_acceptor <= 0.77 AND p4_polar >= 0.40 AND p4_size <= 0.55 THEN class = {0.43} [0.30, 0.56] (p=3, n=2, P=28, N=140)
+
+CR 2: IF p1_size >= 0.70 AND p3_polar <= 0.60 THEN class = {0.42} [0.27, 0.56] (p=4, n=1, P=29, N=139)
+
+CR 3: IF p3_pi_doner >= 0.50 AND p1_size >= 0.30 THEN class = {0.82} [0.75, 0.88] (p=4, n=1, P=48, N=120)
+
+CR 4: IF p6_pi_doner >= 0.50 THEN class = {0.80} [0.76, 0.84] (p=4, n=1, P=39, N=129)
+
+CR 5: IF p4_branch >= 0.60 AND p5_polar <= 0.60 AND p4_size <= 0.85 AND p4_size <= 0.75 THEN class = {0.56} [0.44, 0.68] (p=4, n=1, P=67, N=101)
+
+CR 6: IF p4_branch >= 0.40 AND p4_flex <= 0.27 AND p4_pi_doner >= 0.30 AND p1_polar >= 0.18 THEN class = {0.52} [0.34, 0.70] (p=7, n=1, P=85, N=83)
+
+CR 7: IF p4_branch >= 0.40 AND p4_h_acceptor <= 0.77 AND p4_pi_doner <= 0.70 AND p1_polar <= 0.42 AND p4_size <= 0.85 THEN class = {0.59} [0.50, 0.67] (p=17, n=3, P=53, N=115)
+
+CR 8: IF p4_branch >= 0.40 AND p4_h_acceptor <= 0.77 AND p4_size <= 0.85 AND p4_polar <= 0.70 AND p4_size >= 0.35 THEN class = {0.60} [0.50, 0.71] (p=21, n=6, P=70, N=98)
+
+CR 9: IF p4_flex >= 0.61 AND p4_h_doner <= 0.70 AND p1_polar >= 0.42 THEN class = {0.66} [0.63, 0.70] (p=4, n=1, P=39, N=129)
+
+CR 10: IF p5_size >= 0.18 AND p5_sigma <= 0.23 AND p5_polar <= 0.80 AND p4_flex >= 0.27 AND p4_size <= 0.50 THEN class = {0.77} [0.74, 0.80] (p=3, n=2, P=30, N=138)
+
+CR 11: IF p5_size >= 0.18 AND p4_size <= 0.65 AND p4_sigma >= 0.23 AND p4_polar <= 0.70 AND p5_h_acceptor <= 0.30 THEN class = {0.76} [0.73, 0.80] (p=8, n=2, P=34, N=134)
+
+CR 12: IF p5_size >= 0.18 AND p4_size <= 0.65 AND p6_h_acceptor <= 0.50 AND p5_pi_acceptor <= 0.70 AND p5_size <= 0.66 THEN class = {0.75} [0.71, 0.79] (p=16, n=4, P=46, N=122)
+
+CR 13: IF p5_size >= 0.18 AND p5_pi_doner <= 0.50 AND p6_h_acceptor <= 0.50 AND p4_branch <= 0.60 AND p4_polar <= 0.70 THEN class = {0.75} [0.70, 0.80] (p=16, n=6, P=52, N=116)
+
+CR 14: IF p1_sigma >= 0.77 AND p4_flex <= 0.50 AND p4_size >= 0.45 AND p4_pi_doner <= 0.70 AND p5_size <= 0.18 THEN class = {0.67} [0.57, 0.77] (p=6, n=3, P=89, N=79)
+
+CR 15: IF p1_sigma >= 0.77 AND p4_flex <= 0.50 AND p5_polar >= 0.20 AND p6_pi_doner <= 0.50 AND p4_branch <= 0.40 THEN class = {0.71} [0.64, 0.78] (p=19, n=2, P=74, N=94)
+
+CR 16: IF p1_sigma >= 0.77 AND p4_size <= 0.45 AND p6_pi_doner <= 0.50 AND p5_size <= 0.66 AND p5_size <= 0.50 THEN class = {0.71} [0.64, 0.77] (p=15, n=3, P=67, N=101)
+
+CR 17: IF p1_sigma >= 0.77 AND p6_pi_doner <= 0.50 AND p5_size <= 0.66 AND p1_pi_doner >= 0.30 AND p4_polar >= 0.20 THEN class = {0.70} [0.63, 0.77] (p=35, n=10, P=80, N=88)
+
+CR 18: IF p4_flex >= 0.27 AND p4_size <= 0.45 AND p4_flex <= 0.50 AND p4_polar <= 0.60 AND p1_polarisable <= 0.70 THEN class = {0.72} [0.66, 0.79] (p=28, n=6, P=67, N=101)
+
+CR 19: IF p4_flex >= 0.27 AND p6_polar >= 0.80 AND p4_pi_doner <= 0.70 AND p4_polar <= 0.80 AND p4_h_doner <= 0.70 THEN class = {0.68} [0.59, 0.78] (p=31, n=7, P=95, N=73)
+
+CR 20: IF p4_flex >= 0.27 AND p4_branch <= 0.60 AND p4_polarisable >= 0.30 AND p6_sigma <= 0.77 AND p4_branch <= 0.40 THEN class = {0.71} [0.62, 0.80] (p=47, n=15, P=89, N=79)
+
+CR 21: IF p2_pi_acceptor >= 0.30 AND p3_polar <= 0.50 AND p1_flex >= 0.17 THEN class = {0.78} [0.73, 0.82] (p=3, n=2, P=45, N=123)
+
+CR 22: IF p5_polar >= 0.20 AND p4_size <= 0.65 AND p4_pi_doner <= 0.70 AND p6_pi_doner <= 0.50 AND p1_size <= 0.37 THEN class = {0.70} [0.58, 0.82] (p=59, n=3, P=118, N=50)
+
+CR 23: IF p4_polar <= 0.20 AND p1_size >= 0.30 AND p1_h_acceptor <= 0.77 AND p1_polarisable <= 0.70 AND p1_h_doner <= 0.30 THEN class = {0.48} [0.36, 0.60] (p=6, n=1, P=34, N=134)
+
+CR 24: IF p4_polar >= 0.40 AND p1_size >= 0.17 AND p1_size <= 0.70 AND p1_polarisable <= 0.70 AND p4_size <= 0.65 THEN class = {0.69} [0.60, 0.77] (p=36, n=6, P=92, N=76)
+
+CR 25: IF p1_sigma >= 0.23 AND p2_polar >= 0.34 AND p2_sigma >= 0.23 AND p2_polar <= 0.82 THEN class = {0.70} [0.61, 0.80] (p=5, n=1, P=103, N=65)
+
+CR 26: IF p1_sigma >= 0.23 AND p1_size <= 0.57 AND p6_pi_doner <= 0.50 AND p2_polar <= 0.58 AND p4_size <= 0.65 THEN class = {0.69} [0.59, 0.79] (p=52, n=11, P=95, N=73)
+
+CR 27: IF p1_polar >= 0.34 AND p1_flex >= 0.30 AND p3_size <= 0.77 AND p1_h_acceptor <= 0.77 AND p1_branch <= 0.70 THEN class = {0.65} [0.55, 0.75] (p=9, n=6, P=83, N=85)
+
+CR 28: IF p1_h_acceptor <= 0.23 AND p4_size <= 0.15 AND p2_polar >= 0.18 AND p2_sigma <= 0.77 AND p2_size <= 0.77 THEN class = {0.80} [0.71, 0.89] (p=9, n=1, P=69, N=99)

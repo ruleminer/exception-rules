@@ -1,0 +1,20 @@
+
+CR 0: IF Fuel_tank_capacity <= 15.45 AND Manual_transmission_available = {1} AND Highway_MPG >= 27.50 AND Horsepower <= 135.00 AND RPM >= 4,700.00 THEN class = {11.17} [6.48, 15.87] (p=22, n=1, P=34, N=50)
+
+CR 1: IF Weight <= 2,797.50 AND Length >= 143.50 AND RPM <= 6,150.00 AND Manual_transmission_available = {1} AND City_MPG <= 44.00 THEN class = {11.58} [7.72, 15.45] (p=24, n=1, P=30, N=54)
+
+CR 2: IF Fuel_tank_capacity <= 15.55 AND Length >= 143.50 AND City_MPG <= 44.00 AND City_MPG <= 37.50 AND City_MPG <= 32.50 THEN class = {12.53} [7.98, 17.08] (p=25, n=1, P=39, N=45)
+
+CR 3: IF Weight <= 2,915.00 AND Number_of_cylinders <= 5.00 AND Length >= 143.50 AND City_MPG <= 44.00 AND City_MPG <= 37.50 THEN class = {13.06} [7.86, 18.27] (p=30, n=3, P=40, N=44)
+
+CR 4: IF Weight >= 3,427.50 AND Horsepower <= 286.50 AND Fuel_tank_capacity <= 21.80 AND City_MPG >= 15.50 AND Engine_revolutions_per_mile >= 1,462.50 THEN class = {26.12} [16.24, 36.01] (p=21, n=1, P=43, N=41)
+
+CR 5: IF Weight >= 3,427.50 AND Horsepower <= 286.50 AND Fuel_tank_capacity <= 25.00 AND Engine_size >= 2.75 AND Wheelbase >= 104.50 THEN class = {26.33} [15.93, 36.73] (p=23, n=2, P=43, N=41)
+
+CR 6: IF Wheelbase >= 104.50 AND Horsepower <= 286.50 AND Horsepower >= 120.00 AND Engine_size <= 5.35 AND Horsepower <= 251.50 THEN class = {25.42} [15.99, 34.85] (p=26, n=3, P=42, N=42)
+
+CR 7: IF Fuel_tank_capacity >= 16.20 AND Engine_size <= 4.95 AND Fuel_tank_capacity >= 16.45 AND City_MPG >= 16.50 AND Horsepower >= 131.00 THEN class = {26.53} [16.94, 36.12] (p=27, n=4, P=39, N=45)
+RR 7: IF Fuel_tank_capacity >= 20.80 THEN class = {26.79} [16.48, 37.09] (p=6, n=2, P=41, N=43)
+ER 7: IF Fuel_tank_capacity >= 16.20 AND Engine_size <= 4.95 AND Fuel_tank_capacity >= 16.45 AND City_MPG >= 16.50 AND Horsepower >= 131.00 AND Fuel_tank_capacity >= 20.80 THEN class = {38.53} [31.20, 45.86] (p=1, n=2, P=9, N=75)
+
+CR 8: IF Horsepower >= 129.00 AND Fuel_tank_capacity >= 15.70 AND Highway_MPG >= 23.50 AND Fuel_tank_capacity <= 20.55 AND Number_of_cylinders >= -1,073,741,822.00 THEN class = {25.84} [16.73, 34.96] (p=27, n=4, P=38, N=46)

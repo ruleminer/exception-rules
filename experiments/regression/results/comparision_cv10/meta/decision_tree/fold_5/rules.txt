@@ -1,0 +1,24 @@
+
+CR 0: DS != Name_Shuttle and ALG != Name_Cascade and fract1 <= 0.18755 and ALG != Name_CART and ALG != Name_Kohonen
+
+CR 1: DS != Name_Shuttle and ALG != Name_Cascade and fract1 <= 0.18755 and ALG != Name_CART and ALG = Name_Kohonen
+
+CR 2: DS != Name_Shuttle and ALG != Name_Cascade and fract1 <= 0.18755 and ALG = Name_CART
+
+CR 3: DS != Name_Shuttle and ALG != Name_Cascade and fract1 > 0.18755 and ALG != Name_CART and ALG != Name_Default
+
+CR 4: DS != Name_Shuttle and ALG != Name_Cascade and fract1 > 0.18755 and ALG != Name_CART and ALG = Name_Default
+
+CR 5: DS != Name_Shuttle and ALG != Name_Cascade and fract1 > 0.18755 and ALG = Name_CART and N <= 13450
+
+CR 6: DS != Name_Shuttle and ALG != Name_Cascade and fract1 > 0.18755 and ALG = Name_CART and N > 13450
+
+CR 7: DS != Name_Shuttle and ALG = Name_Cascade and N <= 18350 and Hc <= 0.96775
+
+CR 8: DS != Name_Shuttle and ALG = Name_Cascade and N <= 18350 and Hc > 0.96775 and MCx <= 0.3194
+
+CR 9: DS != Name_Shuttle and ALG = Name_Cascade and N <= 18350 and Hc > 0.96775 and MCx > 0.3194
+
+CR 10: DS != Name_Shuttle and ALG = Name_Cascade and N > 18350
+
+CR 11: DS = Name_Shuttle

@@ -1,0 +1,30 @@
+
+CR 0: IF karnofsky < 35.00 THEN class = {29.00} [-2.00, 60.00] (p=19, n=1, P=58, N=65)
+
+CR 1: IF karnofsky < 45.00 AND status = {1} THEN class = {38.54} [-28.36, 105.44] (p=33, n=2, P=78, N=45)
+
+CR 2: IF karnofsky >= 85.00 AND treatment = {2} THEN class = {464.80} [181.29, 748.31] (p=4, n=1, P=23, N=100)
+
+CR 3: IF celltype = {2} AND months < 11.50 THEN class = {56.79} [-16.49, 130.06] (p=27, n=1, P=87, N=36)
+
+CR 4: IF celltype = {2} AND age >= 51.00 THEN class = {71.84} [-9.88, 153.57] (p=30, n=2, P=93, N=30)
+
+CR 5: IF age >= 68.50 AND karnofsky >= 15.00 AND months < 8.50 THEN class = {67.08} [6.65, 127.52] (p=11, n=1, P=82, N=41)
+
+CR 6: IF karnofsky < 65.00 AND treatment = {2} AND months >= 5.50 THEN class = {42.67} [-9.22, 94.55] (p=17, n=1, P=69, N=54)
+
+CR 7: IF karnofsky < 65.00 AND treatment = {2} AND status = {1} AND months >= 1.50 THEN class = {52.71} [-43.06, 148.49] (p=34, n=1, P=91, N=32)
+
+CR 8: IF karnofsky < 65.00 AND months >= 1.50 AND months < 15.50 AND status = {1} THEN class = {67.37} [-33.84, 168.58] (p=50, n=4, P=97, N=26)
+
+CR 9: IF age >= 65.50 AND karnofsky >= 55.00 AND status = {1} THEN class = {96.18} [23.58, 168.77] (p=14, n=3, P=68, N=55)
+
+CR 10: IF age < 52.50 AND months >= 3.50 THEN class = {127.62} [-72.85, 328.10] (p=23, n=1, P=112, N=11)
+
+CR 11: IF celltype = {4} AND treatment = {1} AND karnofsky >= 45.00 THEN class = {205.31} [90.17, 320.45] (p=12, n=1, P=44, N=79)
+
+CR 12: IF karnofsky < 72.50 AND treatment = {2} AND therapy = {0} AND months >= 1.50 THEN class = {72.76} [-37.82, 183.34] (p=31, n=2, P=99, N=24)
+
+CR 13: IF age >= 58.50 AND karnofsky >= 55.00 AND karnofsky < 85.00 AND months < 9.50 THEN class = {103.17} [13.32, 193.03] (p=26, n=3, P=82, N=41)
+
+CR 14: IF karnofsky < 85.00 AND months < 11.50 AND age >= 36.00 THEN class = {109.33} [-42.22, 260.87] (p=76, n=7, P=108, N=15)

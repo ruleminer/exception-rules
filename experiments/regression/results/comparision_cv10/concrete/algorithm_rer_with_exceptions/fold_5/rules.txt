@@ -1,0 +1,28 @@
+
+CR 0: IF Water <= 170.20 THEN class = {44.40} [37.62, 51.19] (p=9, n=1, P=37, N=56)
+RR 0: IF Cement >= 178.55 THEN class = {39.97} [32.77, 47.17] (p=28, n=20, P=51, N=42)
+ER 0: IF Water <= 170.20 AND Cement >= 178.55 THEN class = {52.01} [48.23, 55.79] (p=3, n=1, P=7, N=86)
+
+CR 1: IF Cement <= 159.50 THEN class = {30.39} [25.02, 35.77] (p=27, n=7, P=44, N=49)
+RR 1: IF Fly ash <= 146.50 THEN class = {32.98} [25.51, 40.45] (p=27, n=13, P=59, N=34)
+ER 1: IF Cement <= 159.50 AND Fly ash <= 146.50 THEN class = {24.17} [19.88, 28.47] (p=5, n=4, P=12, N=81)
+
+CR 2: IF SLUMP(cm) <= 2.75 THEN class = {42.45} [33.78, 51.12] (p=13, n=2, P=53, N=40)
+RR 2: IF Slag <= 88.50 THEN class = {38.75} [31.17, 46.32] (p=26, n=12, P=59, N=34)
+ER 2: IF SLUMP(cm) <= 2.75 AND Slag <= 88.50 THEN class = {54.52} [50.50, 58.53] (p=2, n=0, P=3, N=90)
+
+CR 3: IF Fly ash >= 239.65 AND Fine Aggr. >= 652.15 AND Cement >= 152.90 AND Cement >= 155.70 AND SP >= 7.65 THEN class = {38.80} [35.13, 42.46] (p=5, n=3, P=31, N=62)
+
+CR 4: IF Fly ash <= 101.00 THEN class = {28.21} [22.40, 34.03] (p=12, n=5, P=36, N=57)
+RR 4: IF Cement <= 255.40 THEN class = {33.18} [26.03, 40.34] (p=36, n=15, P=57, N=36)
+ER 4: IF Fly ash <= 101.00 AND Cement <= 255.40 THEN class = {21.25} [15.29, 27.22] (p=4, n=1, P=11, N=82)
+
+CR 5: IF FLOW(cm) >= 67.50 AND Cement >= 151.60 AND Water <= 236.30 AND Cement >= 177.25 AND Fly ash >= 57.50 THEN class = {41.98} [38.03, 45.94] (p=5, n=2, P=28, N=65)
+
+CR 6: IF Water <= 190.50 AND FLOW(cm) >= 58.50 AND Cement >= 207.75 THEN class = {44.70} [43.52, 45.88] (p=4, n=1, P=8, N=85)
+
+CR 7: IF Cement >= 154.70 AND Cement <= 296.20 AND Slag <= 177.55 AND Cement <= 289.50 AND Fine Aggr. >= 640.75 THEN class = {37.95} [32.15, 43.76] (p=28, n=4, P=47, N=46)
+
+CR 8: IF Cement >= 154.70 AND Cement <= 309.50 AND Fly ash >= 48.50 AND Cement >= 277.00 THEN class = {41.03} [37.22, 44.85] (p=11, n=2, P=29, N=64)
+RR 8: IF Fly ash >= 163.50 THEN class = {38.24} [30.74, 45.73] (p=33, n=16, P=61, N=32)
+ER 8: IF Cement >= 154.70 AND Cement <= 309.50 AND Fly ash >= 48.50 AND Cement >= 277.00 AND Fly ash >= 163.50 THEN class = {45.91} [43.60, 48.22] (p=2, n=1, P=8, N=85)

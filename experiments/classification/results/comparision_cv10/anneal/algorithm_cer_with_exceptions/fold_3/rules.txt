@@ -1,0 +1,50 @@
+
+CR 0: IF surface-quality = {E} THEN class = 3 (p=265, n=12, P=615, N=193)
+RR 0: IF carbon >= 3.50 THEN class = 3 (p=64, n=2, P=615, N=193)
+ER 0: IF surface-quality = {E} AND carbon >= 3.50 THEN class = U (p=2, n=0, P=36, N=772)
+
+CR 1: IF surface-quality = {F} THEN class = 3 (p=55, n=0, P=615, N=193)
+
+CR 2: IF surface-quality = {D} THEN class = 3 (p=49, n=0, P=615, N=193)
+
+CR 3: IF carbon >= 27.50 THEN class = 3 (p=47, n=0, P=615, N=193)
+
+CR 4: IF steel = {W} THEN class = 3 (p=18, n=0, P=615, N=193)
+
+CR 5: IF enamelability = {1} THEN class = 3 (p=5, n=0, P=615, N=193)
+
+CR 6: IF bf = {Y} THEN class = 3 (p=108, n=4, P=615, N=193)
+
+CR 7: IF lustre = {Y} THEN class = 3 (p=43, n=1, P=615, N=193)
+
+CR 8: IF carbon >= 3.50 THEN class = 3 (p=64, n=2, P=615, N=193)
+RR 8: IF surface-quality = {E} THEN class = 3 (p=265, n=12, P=615, N=193)
+ER 8: IF carbon >= 3.50 AND surface-quality = {E} THEN class = U (p=2, n=0, P=36, N=772)
+
+CR 9: IF thick <= 0.80 THEN class = 3 (p=343, n=36, P=615, N=193)
+
+CR 10: IF cbond = {Y} THEN class = 3 (p=58, n=5, P=615, N=193)
+
+CR 11: IF bore = {600} THEN class = 3 (p=26, n=2, P=615, N=193)
+
+CR 12: IF bw/me = {M} THEN class = 3 (p=39, n=4, P=615, N=193)
+
+CR 13: IF condition = {S} THEN class = 3 (p=425, n=74, P=615, N=193)
+
+CR 14: IF family = {?} THEN class = 3 (p=573, n=121, P=615, N=193)
+
+CR 15: IF hardness >= 75.00 AND width >= 39.50 THEN class = U (p=32, n=0, P=36, N=772)
+
+CR 16: IF steel = {S} AND carbon <= 35.00 THEN class = 1 (p=5, n=0, P=8, N=800)
+
+CR 17: IF family = {TN} THEN class = 5 (p=60, n=0, P=60, N=748)
+
+CR 18: IF enamelability = {2} THEN class = 2 (p=9, n=0, P=89, N=719)
+
+CR 19: IF surface-finish = {P} THEN class = 2 (p=7, n=0, P=89, N=719)
+
+CR 20: IF strength >= 550.00 THEN class = 2 (p=10, n=1, P=89, N=719)
+
+CR 21: IF width >= 1,410.05 THEN class = 2 (p=12, n=2, P=89, N=719)
+
+CR 22: IF surface-quality = {?} AND condition = {S} THEN class = 2 (p=72, n=9, P=89, N=719)

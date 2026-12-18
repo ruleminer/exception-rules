@@ -1,0 +1,162 @@
+% 
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+% 
+% Attributes 2,4, and 6 deleted. Midrange price treated as the class 
+% attribute.
+% 
+% As used by Kilpatrick, D. & Cameron-Jones, M. (1998). Numeric prediction
+% using instance-based learning with encoding length selection. In Progress
+% in Connectionist-Based Information Systems. Singapore: Springer-Verlag.
+% 
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+% 
+% NAME:  1993 New Car Data
+% TYPE:  Sample  
+% SIZE:  93 observations, 26 variables
+% 
+% DESCRIPTIVE ABSTRACT:
+% Specifications are given for 93 new car models for the 1993 year.
+% Several measures are given to evaluate price, mpg ratings, engine size,
+% body size, and features.
+% 
+% SOURCES:
+% _Consumer Reports:  The 1993 Cars - Annual Auto Issue_ (April 1993), 
+% Yonkers, NY: Consumers Union.
+% _PACE New Car & Truck 1993 Buying Guide_ (1993), Milwaukee, WI: Pace
+% Publications Inc.
+% 
+% VARIABLE DESCRIPTIONS:
+% Line 1
+% Columns
+%  1 - 14  Manufacturer
+% 15 - 29  Model
+% 30 - 36  Type
+%              Small, Sporty, Compact, Midsize, Large - as defined in the
+%              _Consumer Reports_ article
+% 38 - 41  Minimum Price (in $1,000) - Price for basic version of this model
+% 43 - 46  Midrange Price (in $1,000) - Average of Min and Max prices
+% 48 - 51  Maximum Price (in $1,000) - Price for a premium version
+% 53 - 54  City MPG (miles per gallon by EPA rating)
+% 56 - 57  Highway MPG
+% 59 - 59  Air Bags standard
+%              0 = none, 1 = driver only, 2 = driver & passenger
+% 61 - 61  Drive train type
+%              0 = rear wheel drive
+%              1 = front wheel drive
+%              2 = all wheel drive
+% 63 - 63  Number of cylinders
+% 65 - 67  Engine size (liters)
+% 69 - 71  Horsepower (maximum)
+% 73 - 76  RPM (revs per minute at maximum horsepower)
+% 
+% Line 2
+% Columns
+%  1 -  4  Engine revolutions per mile (in highest gear)
+%  6 -  6  Manual transmission available
+%              0 = No, 1 = Yes
+%  8 - 11  Fuel tank capacity (gallons)
+% 13 - 13  Passenger capacity (persons)
+% 15 - 17  Length    (inches)
+% 19 - 21  Wheelbase (inches)
+% 23 - 24  Width     (inches)
+% 26 - 27  U-turn space (feet)
+% 29 - 32  Rear seat room (inches)
+% 34 - 35  Luggage capacity (cu. ft.)
+% 37 - 40  Weight (pounds)
+% 42 - 42  Domestic?
+%              0 = non-U.S. manufacturer, 1 = U.S. manufacturer
+% 
+% Values are aligned and delimited by blanks.
+% Missing values are denoted with *.
+% There are two data lines for each case.
+% 
+% SPECIAL NOTES:
+% The only missing values are for CYLINDERS in the rotary engine Mazda
+% RX-7, REAR SEAT room for the two-seaters (Corvette and RX-7), and
+% LUGGAGE capacity for the vans and two-seaters.
+% 
+% WEIGHT is taken from the _Consumer Reports_ data and includes a full
+% fuel tank, automatic transmission (if available), and air conditioning.
+% 
+% STORY BEHIND THE DATA:
+% Cars were selected at random from among 1993 passenger car models that
+% were listed in both the _Consumer Reports_ issue and the _PACE Buying
+% Guide_.  Pickup trucks and Sport/Utility vehicles were eliminated due
+% to incomplete information in the _Consumer Reports_ source.  Duplicate
+% models (e.g., Dodge Shadow and Plymouth Sundance) were listed at most
+% once.
+% 
+% A similar dataset for 1989 model cars appeared as one of the sample
+% datasets shipped with the _Student Edition of Execustat_ (PWS-KENT
+% 1990).
+% 
+% Further description can be found in the "Datasets and Stories" article
+% "1993 New Car Data" in the _Journal of Statistics Education_ (Lock 1993).
+% Send the message
+% 
+%      send jse/v1n1/datasets.lock
+% 
+% to the address archive@jse.stat.ncsu.edu
+% 
+% PEDAGOGICAL NOTES:
+% This is a multi-purpose dataset that can be used at many points in an
+% introductory course.  It includes many good numeric variables and
+% several options for dividing the cars up into groups.  Students tend to
+% be familiar with most of the variables (and specific car models).  They
+% can anticipate and pose explanations for many of the relationships to
+% be found in the data, although some surprises may be encountered.  One
+% can easily find examples of pairs of variables that demonstrate strong
+% or weak, positive or negative associations.  PRICE and MPG variables
+% tend to be popular choices as "dependent" variables.  Basic graphs will
+% often reveal unusual data values (like the price for a Mercedes-Benz).
+% 
+% REFERENCES:
+% Lock, R. H. (1993), "1993 New Car Data," _Journal of Statistics
+%    Education_, 1, No. 1.
+% _Student Edition of Execustat_ (1990), Boston, MA: PWS-KENT 
+%    Publishing Co.
+% 
+% SUBMITTED BY:
+% Robin H. Lock
+% Mathematics Department
+% St. Lawrence University
+% Canton, NY  13617
+% (315) 379-5960
+% rlock@stlawu.bitnet
+% 
+@relation 'auto93.names'
+@attribute Manufacturer {Acura,Audi,BMW,Buick,Cadillac,Chevrolet,Chrysler,Dodge,Eagle,Ford,Geo,Honda,Hyundai,Infiniti,Lexus,Lincoln,Mazda,Mercedes-Benz,Mercury,Mitsubishi,Nissan,Oldsmobile,Plymouth,Pontiac,Saab,Saturn,Subaru,Suzuki,Toyota,Volkswagen,Volvo}
+@attribute Type {Small,Midsize,Compact,Large,Sporty,Van}
+@attribute City_MPG numeric
+@attribute Highway_MPG numeric
+@attribute Air_Bags_standard {0,2,1}
+@attribute Drive_train_type {1,0,2}
+@attribute Number_of_cylinders numeric
+@attribute Engine_size numeric
+@attribute Horsepower numeric
+@attribute RPM numeric
+@attribute Engine_revolutions_per_mile numeric
+@attribute Manual_transmission_available {1,0}
+@attribute Fuel_tank_capacity numeric
+@attribute Passenger_capacity numeric
+@attribute Length numeric
+@attribute Wheelbase numeric
+@attribute Width numeric
+@attribute U-turn_space numeric
+@attribute Rear_seat_room numeric
+@attribute Luggage_capacity numeric
+@attribute Weight numeric
+@attribute Domestic {0,1}
+@attribute class numeric
+
+@data
+BMW,Midsize,22,30,1,0,4,3.5,208,5700,2545,1,21.1,4,186,109,69,39,27,13,3640,0,30.0
+Chevrolet,Compact,25,34,1,1,4,2.2,110,5200,2665,1,15.6,5,184,103,68,39,26,14,2785,1,11.4
+Chevrolet,Sporty,17,25,1,0,8,5.7,300,5000,1450,1,20.0,2,179,96,74,43,-2147483648,-2147483648,3380,1,38.0
+Eagle,Small,29,33,0,1,4,1.5,92,6000,2505,1,13.2,5,174,98,66,36,26,11,2295,1,12.2
+Ford,Van,15,20,1,2,6,3.0,145,4800,2080,1,21.0,7,176,119,72,45,30,-2147483648,3735,1,19.9
+Lexus,Midsize,18,23,2,0,6,3.0,225,6000,2510,1,20.6,4,191,106,71,39,25,9,3515,0,35.2
+Mitsubishi,Midsize,18,24,1,1,6,3.0,202,6000,2210,0,19.0,5,190,107,70,43,27,14,3730,0,26.1
+Nissan,Van,17,23,0,1,6,3.0,151,4800,2065,0,20.0,7,190,112,74,41,27,-2147483648,4100,0,19.1
+Toyota,Small,32,37,1,1,4,1.5,82,5200,3505,1,11.9,5,162,94,65,36,24,11,2055,0,9.8
+Volkswagen,Sporty,18,25,0,1,6,2.8,178,5800,2385,1,18.5,4,159,97,66,36,26,15,2810,0,23.3

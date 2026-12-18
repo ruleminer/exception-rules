@@ -1,0 +1,108 @@
+%
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+%
+% Identifier attribute deleted.
+%
+% As used by Kilpatrick, D. & Cameron-Jones, M. (1998). Numeric prediction
+% using instance-based learning with encoding length selection. In Progress
+% in Connectionist-Based Information Systems. Singapore: Springer-Verlag.
+%
+% !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+%
+%
+% 1. Title: Auto-Mpg Data
+% 
+% 2. Sources:
+%    (a) Origin:  This dataset was taken from the StatLib library which is
+%                 maintained at Carnegie Mellon University. The dataset was 
+%                 used in the 1983 American Statistical Association Exposition.
+%    (c) Date: July 7, 1993
+% 
+% 3. Past Usage:
+%     -  See 2b (above)
+%     -  Quinlan,R. (1993). Combining Instance-Based and Model-Based Learning.
+%        In Proceedings on the Tenth International Conference of Machine 
+%        Learning, 236-243, University of Massachusetts, Amherst. Morgan
+%        Kaufmann.
+% 
+% 4. Relevant Information:
+% 
+%    This dataset is a slightly modified version of the dataset provided in
+%    the StatLib library.  In line with the use by Ross Quinlan (1993) in
+%    predicting the attribute "mpg", 8 of the original instances were removed 
+%    because they had unknown values for the "mpg" attribute.  The original 
+%    dataset is available in the file "auto-mpg.data-original".
+% 
+%    "The data concerns city-cycle fuel consumption in miles per gallon,
+%     to be predicted in terms of 3 multivalued discrete and 5 continuous
+%     attributes." (Quinlan, 1993)
+% 
+% 5. Number of Instances: 398
+% 
+% 6. Number of Attributes: 9 including the class attribute
+% 
+% 7. Attribute Information:
+% 
+%     1. mpg:           continuous
+%     2. cylinders:     multi-valued discrete
+%     3. displacement:  continuous
+%     4. horsepower:    continuous
+%     5. weight:        continuous
+%     6. acceleration:  continuous
+%     7. model year:    multi-valued discrete
+%     8. origin:        multi-valued discrete
+%     9. car name:      string (unique for each instance)
+% 
+% 8. Missing Attribute Values:  horsepower has 6 missing values
+% 
+
+@relation autoMpg
+@attribute cylinders { 8, 4, 6, 3, 5}
+@attribute displacement real
+@attribute horsepower real
+@attribute weight real
+@attribute acceleration real
+@attribute model { 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82}
+@attribute origin { 1, 3, 2}
+@attribute class real
+@data
+8,307,130,3504,12,70,1,18
+8,390,190,3850,8.5,70,1,15
+6,198,95,2833,15.5,70,1,22
+6,232,100,2634,13,71,1,19
+8,383,180,4955,11.5,71,1,12
+4,91,70,1955,20.5,71,1,26
+4,113,95,2278,15.5,72,3,24
+8,304,150,3892,12.5,72,1,15
+4,121,76,2511,18,72,2,22
+4,97,88,2100,16.5,72,3,27
+8,318,150,4237,14.5,73,1,14
+8,440,215,4735,11,73,1,13
+8,400,167,4906,12.5,73,1,12
+6,155,107,2472,14,73,1,21
+4,98,90,2265,15.5,73,2,26
+8,400,230,4278,9.5,73,1,16
+6,200,?,2875,17,74,1,21
+4,140,75,2542,17,74,1,25
+4,98,83,2219,16.5,74,2,29
+8,318,150,4498,14.5,75,1,16
+4,91,53,1795,17.4,76,3,33
+8,318,150,3940,13.2,76,1,13
+8,260,110,4060,19,77,1,17
+8,400,180,4220,11.1,77,1,16
+4,151,88,2740,16,77,1,24.5
+4,98,83,2075,15.9,77,1,33.5
+6,258,120,3410,15.1,78,1,18.1
+8,305,145,3425,13.2,78,1,19.2
+6,163,125,3140,13.6,78,2,17
+8,350,125,3900,17.4,79,1,23
+4,86,65,2019,16.4,80,3,37.2
+4,112,85,2575,16.2,82,1,31
+4,140,92,2865,16.4,82,1,24
+4,105,74,1980,15.3,82,2,36
+4,91,68,1970,17.6,82,3,31
+4,91,67,1965,15,82,3,38
+6,232,112,2835,14.7,82,1,22
+4,140,86,2790,15.6,82,1,27
+4,97,52,2130,24.6,82,2,44
+4,120,79,2625,18.6,82,1,28

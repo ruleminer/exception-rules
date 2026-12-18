@@ -1,0 +1,38 @@
+
+CR 0: IF T3 >= 1.20 THEN class = negative (p=2397, n=19, P=3187, N=207)
+
+CR 1: IF referral_source = {other} THEN class = negative (p=1947, n=27, P=3187, N=207)
+
+CR 2: IF T3 >= 1.10 THEN class = negative (p=2412, n=46, P=3187, N=207)
+
+CR 3: IF T3_measured = {f} THEN class = negative (p=693, n=3, P=3187, N=207)
+
+CR 4: IF T4U >= 0.96 THEN class = negative (p=1648, n=31, P=3187, N=207)
+
+CR 5: IF age <= 53.00 THEN class = negative (p=1615, n=43, P=3187, N=207)
+
+CR 6: IF T4U >= 0.84 THEN class = negative (p=2449, n=96, P=3187, N=207)
+
+CR 7: IF age <= 70.00 THEN class = negative (p=2649, n=111, P=3187, N=207)
+
+CR 8: IF age <= 76.00 THEN class = negative (p=2945, n=157, P=3187, N=207)
+
+CR 9: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 155.50 AND referral_source = {SVI} AND FTI >= 61.00 THEN class = sick (p=137, n=0, P=207, N=3187)
+
+CR 10: IF T3 <= 1.10 AND TT4 >= 53.50 AND FTI <= 155.50 AND age >= 43.00 AND FTI >= 61.50 THEN class = sick (p=158, n=8, P=207, N=3187)
+
+CR 11: IF T3 <= 1.10 AND TT4 >= 53.50 AND TT4 <= 135.50 AND referral_source = {SVI} AND TSH >= 0.03 THEN class = sick (p=141, n=5, P=207, N=3187)
+
+CR 12: IF T3 <= 1.10 AND TT4 >= 51.00 AND referral_source = {SVI} AND TT4 <= 153.00 AND TSH <= 17.20 THEN class = sick (p=146, n=10, P=207, N=3187)
+
+CR 13: IF T3 <= 1.10 AND TSH <= 19.00 AND FTI <= 155.50 AND age >= 44.00 AND TT4 <= 144.00 THEN class = sick (p=160, n=15, P=207, N=3187)
+
+CR 14: IF T3 <= 1.30 AND TSH <= 27.50 AND TT4 <= 115.50 AND T4U <= 1.08 AND TT4 >= 31.50 THEN class = sick (p=159, n=122, P=207, N=3187)
+
+CR 15: IF T3 <= 1.70 AND T4U <= 1.05 AND age >= 32.50 AND TSH <= 14.60 AND on_thyroxine = {f} THEN class = sick (p=155, n=411, P=207, N=3187)
+
+CR 16: IF referral_source = {SVI} AND FTI >= 176.00 AND TT4 <= 194.50 AND TT4 >= 149.50 AND TSH <= 0.92 THEN class = sick (p=7, n=1, P=207, N=3187)
+
+CR 17: IF T4U <= 0.90 AND TSH <= 18.00 AND on_thyroxine = {f} AND age >= 22.00 AND query_hyperthyroid = {f} THEN class = sick (p=137, n=616, P=207, N=3187)
+
+CR 18: IF age >= 44.00 AND T4U <= 1.12 AND on_thyroxine = {f} AND TSH <= 23.00 AND query_hyperthyroid = {f} THEN class = sick (p=163, n=1165, P=207, N=3187)

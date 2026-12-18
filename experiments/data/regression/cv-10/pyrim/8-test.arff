@@ -1,0 +1,51 @@
+% The task consists of Learning Quantitative Structure Activity
+% Relationships (QSARs). The Inhibition of Dihydrofolate Reductase by
+% Pyrimidines.The data are described in: King, Ross .D., Muggleton,
+% Steven., Lewis, Richard. and Sternberg, Michael.J.E. Drug Design by
+% machine learning: the use of inductive logic programming to model the
+% structure-activity relationships of trimethoprim analogues binding to
+% dihydrofolate reductase.
+% 
+% Original source: ?. 
+% Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at
+% http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html
+% Characteristics: 74 cases; 28 continuous variables 
+% class- activity
+@relation pyrim
+@attribute p1_polar numeric
+@attribute p1_size numeric
+@attribute p1_flex numeric
+@attribute p1_h_doner numeric
+@attribute p1_h_acceptor numeric
+@attribute p1_pi_doner numeric
+@attribute p1_pi_acceptor numeric
+@attribute p1_polarisable numeric
+@attribute p1_sigma numeric
+@attribute p2_polar numeric
+@attribute p2_size numeric
+@attribute p2_flex numeric
+@attribute p2_h_doner numeric
+@attribute p2_h_acceptor numeric
+@attribute p2_pi_doner numeric
+@attribute p2_pi_acceptor numeric
+@attribute p2_polarisable numeric
+@attribute p2_sigma numeric
+@attribute p3_polar numeric
+@attribute p3_size numeric
+@attribute p3_flex numeric
+@attribute p3_h_doner numeric
+@attribute p3_h_acceptor numeric
+@attribute p3_pi_doner numeric
+@attribute p3_pi_acceptor numeric
+@attribute p3_polarisable numeric
+@attribute p3_sigma numeric
+@attribute class numeric
+
+@data
+0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.58,0.26,0.1,0.1,0.1,0.5,0.1,0.5,0.58,0.367,0.1,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.568
+0.5,0.26,0.1,0.1,0.1,0.5,0.1,0.633,0.42,0.42,0.26,0.1,0.9,0.1,0.9,0.1,0.1,0.26,0.9,0.367,0.1,0.1,0.1,0.5,0.0,0.633,0.633,0.897
+0.3,0.58,0.5,0.1,0.9,0.5,0.1,0.367,0.26,0.26,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.367,0.1,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.579
+0.3,0.9,0.9,0.1,0.5,0.5,0.1,0.367,0.26,0.42,0.42,0.1,0.1,0.5,0.5,0.1,0.5,0.26,0.367,0.1,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.665
+0.3,0.74,0.4,0.1,0.5,0.5,0.1,0.367,0.26,0.26,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.7
+0.3,0.42,0.1,0.1,0.5,0.5,0.1,0.367,0.26,0.58,0.26,0.1,0.9,0.9,0.9,0.1,0.5,0.42,0.367,0.1,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.717
+0.3,0.42,0.1,0.1,0.5,0.5,0.1,0.367,0.26,0.42,0.58,0.5,0.1,0.9,0.5,0.1,0.5,0.26,0.367,0.1,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.749

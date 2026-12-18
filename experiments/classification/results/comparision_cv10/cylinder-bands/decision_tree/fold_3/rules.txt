@@ -1,0 +1,40 @@
+
+CR 0: roller_durometer <= 33.5 and ink_pct <= 63.3 and hardener <= 0.2 => class: band, samples: 4, class_counts: {'band': 1, 'noband': 0}
+
+CR 1: roller_durometer <= 33.5 and ink_pct <= 63.3 and hardener > 0.2 and current_density <= 37.5 and roughness <= 0.5625 => class: noband, samples: 7, class_counts: {'band': 0, 'noband': 0}
+
+CR 2: roller_durometer <= 33.5 and ink_pct <= 63.3 and hardener > 0.2 and current_density <= 37.5 and roughness > 0.5625 => class: noband, samples: 38, class_counts: {'band': 0, 'noband': 1}
+
+CR 3: roller_durometer <= 33.5 and ink_pct <= 63.3 and hardener > 0.2 and current_density > 37.5 and press_speed <= 2184.5 => class: noband, samples: 84, class_counts: {'band': 0, 'noband': 0}
+
+CR 4: roller_durometer <= 33.5 and ink_pct <= 63.3 and hardener > 0.2 and current_density > 37.5 and press_speed > 2184.5 => class: noband, samples: 53, class_counts: {'band': 0, 'noband': 0}
+
+CR 5: roller_durometer <= 33.5 and ink_pct > 63.3 and humifity <= 72.5 => class: band, samples: 3, class_counts: {'band': 0, 'noband': 0}
+
+CR 6: roller_durometer <= 33.5 and ink_pct > 63.3 and humifity > 72.5 => class: band, samples: 6, class_counts: {'band': 1, 'noband': 0}
+
+CR 7: roller_durometer > 33.5 and press <= 814 and viscosity <= 62.5 and humifity <= 89 and varnish_pct <= 3.9 => class: noband, samples: 33, class_counts: {'band': 0, 'noband': 0}
+
+CR 8: roller_durometer > 33.5 and press <= 814 and viscosity <= 62.5 and humifity <= 89 and varnish_pct > 3.9 => class: noband, samples: 36, class_counts: {'band': 0, 'noband': 1}
+
+CR 9: roller_durometer > 33.5 and press <= 814 and viscosity <= 62.5 and humifity > 89 and solvent_pct <= 37.7 => class: noband, samples: 5, class_counts: {'band': 0, 'noband': 0}
+
+CR 10: roller_durometer > 33.5 and press <= 814 and viscosity <= 62.5 and humifity > 89 and solvent_pct > 37.7 => class: band, samples: 5, class_counts: {'band': 1, 'noband': 0}
+
+CR 11: roller_durometer > 33.5 and press <= 814 and viscosity > 62.5 => class: band, samples: 8, class_counts: {'band': 1, 'noband': 0}
+
+CR 12: roller_durometer > 33.5 and press > 814 and ink_pct <= 55.85 and ink != type_coated and viscosity <= 45.5 => class: noband, samples: 30, class_counts: {'band': 0, 'noband': 0}
+
+CR 13: roller_durometer > 33.5 and press > 814 and ink_pct <= 55.85 and ink != type_coated and viscosity > 45.5 => class: band, samples: 47, class_counts: {'band': 0, 'noband': 0}
+
+CR 14: roller_durometer > 33.5 and press > 814 and ink_pct <= 55.85 and ink = type_coated and roughness <= 0.96875 => class: noband, samples: 17, class_counts: {'band': 0, 'noband': 1}
+
+CR 15: roller_durometer > 33.5 and press > 814 and ink_pct <= 55.85 and ink = type_coated and roughness > 0.96875 => class: band, samples: 4, class_counts: {'band': 0, 'noband': 0}
+
+CR 16: roller_durometer > 33.5 and press > 814 and ink_pct > 55.85 and ink_pct <= 57.15 and solvent_pct <= 37.7 => class: band, samples: 3, class_counts: {'band': 0, 'noband': 0}
+
+CR 17: roller_durometer > 33.5 and press > 814 and ink_pct > 55.85 and ink_pct <= 57.15 and solvent_pct > 37.7 => class: band, samples: 51, class_counts: {'band': 1, 'noband': 0}
+
+CR 18: roller_durometer > 33.5 and press > 814 and ink_pct > 55.85 and ink_pct > 57.15 and press_speed <= 2125 => class: band, samples: 47, class_counts: {'band': 0, 'noband': 0}
+
+CR 19: roller_durometer > 33.5 and press > 814 and ink_pct > 55.85 and ink_pct > 57.15 and press_speed > 2125 => class: noband, samples: 5, class_counts: {'band': 0, 'noband': 1}

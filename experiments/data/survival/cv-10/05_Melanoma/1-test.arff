@@ -1,0 +1,111 @@
+% Melanoma {riskRegression}
+%
+% The first six rows:
+%
+%   time status                    event invasion ici      epicel       ulcer thick    sex
+% 1   10      2       death.other.causes  level.1   2     present     present  6.76   Male
+% 2   30      2       death.other.causes  level.0   0 not present not present  0.65   Male
+% 3   35      0                 censored  level.1   2 not present not present  1.34   Male
+% 4   99      2       death.other.causes  level.0   2 not present not present  2.90 Female
+% 5  185      1 death.malignant.melanoma  level.2   2     present     present 12.08   Male
+% 6  204      1 death.malignant.melanoma  level.2   2 not present     present  4.84   Male
+%   age
+% 1  76
+% 2  56
+% 3  41
+% 4  71
+% 5  52
+% 6  28
+%
+% Description:
+% 
+%      In the period 1962-77, 205 patients with malignant melanoma
+%      (cancer of the skin) had a radical operation performed at Odense
+%      University Hospital, Denmark. All patients were followed until the
+%      end of 1977 by which time 134 were still alive while 71 had died
+%      (of out whom 57 had died from cancer and 14 from other causes).
+% 
+%      The object of the study was to assess the effect of risk factors
+%      on survival. Among such risk factors were the sex and age of the
+%      patients and the histological variables tumor thickness and
+%      ulceration (absent vs. present).
+% 
+% Usage:
+% 
+%      data(Melanoma)
+%      
+% Format:
+% 
+%      A data frame with 205 observations on the following 12 variables.
+% 
+%      �time� time in days from operation
+% 
+%      �event� a factor with levels �censored� �death.malignant.melanoma�
+%           �death.other.causes�
+% 
+%      �status� a numeric with values �0=censored�
+%           �1=death.malignant.melanoma� �2=death.other.causes�
+% 
+%      �invasion� a factor with levels �level.0�, �level.1�, �level.2�
+% 
+%      �ici� inflammatory cell infiltration (ICI): 0, 1, 2 or 3
+% 
+%      �epicel� a factor with levels �not present� �present�
+% 
+%      �ulcer� a factor with levels �not present� �present�
+% 
+%      �thick� tumour thickness (in 1/100 mm)
+% 
+%      �sex� a factor with levels �Female� �Male�
+% 
+%      �age� age at operation (years)
+% 
+% Source:
+% 
+%      <URL:
+%      http://192.38.117.59/~linearpredictors/?page=datasets&dataset=Melanoma>
+% 
+% References:
+% 
+%      Regression with linear predictors (2010)
+% 
+%      Andersen, P.K. and Skovgaard, L.T.
+% 
+%      Springer Verlag
+% 
+% Examples:
+% 
+%      data(Melanoma)
+%     
+@relation Melanoma
+@attribute invasion {'level.0','level.1','level.2'}
+@attribute ici numeric
+@attribute epicel {'not present','present'}
+@attribute ulcer {'not present','present'}
+@attribute thick numeric
+@attribute sex {'Female','Male'}
+@attribute age numeric
+@attribute survival_status numeric
+@attribute survival_time numeric
+@data
+'level.0',0,'not present','not present',0.65,'Male',56,1,30
+'level.2',2,'present','present',12.08,'Male',52,1,185
+'level.1',3,'not present','present',2.42,'Female',14,1,469
+'level.0',2,'present','not present',0.32,'Female',67,1,817
+'level.1',2,'not present','present',3.54,'Male',66,1,1075
+'level.2',3,'not present','present',17.42,'Female',65,1,1312
+'level.0',1,'present','not present',1.29,'Male',73,0,1499
+'level.1',1,'present','present',3.22,'Male',68,0,2059
+'level.1',0,'present','present',1.94,'Female',54,0,2112
+'level.2',2,'present','present',4.83,'Female',65,0,2264
+'level.0',1,'not present','not present',0.81,'Male',40,1,2388
+'level.1',2,'present','present',1.94,'Female',74,0,2426
+'level.0',2,'present','present',1.45,'Female',24,0,2676
+'level.1',2,'present','not present',1.94,'Male',78,1,2782
+'level.1',1,'not present','present',3.22,'Female',58,0,3228
+'level.1',1,'not present','present',2.58,'Female',61,0,3297
+'level.0',3,'present','not present',0.32,'Female',43,0,3383
+'level.0',1,'not present','not present',0.65,'Female',29,0,3459
+'level.2',2,'not present','not present',3.54,'Female',46,0,3523
+'level.0',0,'present','not present',0.65,'Female',34,0,3695
+'level.2',3,'not present','present',7.09,'Male',12,0,3776

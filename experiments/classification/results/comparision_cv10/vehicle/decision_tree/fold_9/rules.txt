@@ -1,0 +1,52 @@
+
+CR 0: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS <= 93.5 and PR.AXIS_ASPECT_RATIO <= 67.5 and COMPACTNESS <= 89.5 => class: opel, samples: 6, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 1: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS <= 93.5 and PR.AXIS_ASPECT_RATIO <= 67.5 and COMPACTNESS > 89.5 => class: saab, samples: 13, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 2: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS <= 93.5 and PR.AXIS_ASPECT_RATIO > 67.5 => class: bus, samples: 10, class_counts: {'bus': 1, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 3: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS > 93.5 and SKEWNESS_ABOUT_MAJOR <= 68.5 and PR.AXIS_ASPECT_RATIO <= 63.5 => class: saab, samples: 4, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 4: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS > 93.5 and SKEWNESS_ABOUT_MAJOR <= 68.5 and PR.AXIS_ASPECT_RATIO > 63.5 => class: bus, samples: 4, class_counts: {'bus': 1, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 5: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS > 93.5 and SKEWNESS_ABOUT_MAJOR > 68.5 and SCALED_VARIANCE_MINOR <= 373.5 => class: bus, samples: 3, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 6: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO <= 7.5 and COMPACTNESS > 93.5 and SKEWNESS_ABOUT_MAJOR > 68.5 and SCALED_VARIANCE_MINOR > 373.5 => class: bus, samples: 65, class_counts: {'bus': 1, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 7: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and HOLLOWS_RATIO <= 196.5 and SCATTER_RATIO <= 177.5 and SCALED_VARIANCE_MAJOR <= 188 => class: van, samples: 3, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 8: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and HOLLOWS_RATIO <= 196.5 and SCATTER_RATIO <= 177.5 and SCALED_VARIANCE_MAJOR > 188 => class: saab, samples: 8, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 9: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and HOLLOWS_RATIO <= 196.5 and SCATTER_RATIO > 177.5 and SCALED_RADIUS_OF_GYRATION <= 219.5 => class: opel, samples: 35, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 10: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and HOLLOWS_RATIO <= 196.5 and SCATTER_RATIO > 177.5 and SCALED_RADIUS_OF_GYRATION > 219.5 => class: opel, samples: 19, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 11: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and HOLLOWS_RATIO > 196.5 and SCALED_VARIANCE_MINOR <= 721.5 and SCALED_RADIUS_OF_GYRATION <= 193.5 => class: opel, samples: 84, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 12: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and HOLLOWS_RATIO > 196.5 and SCALED_VARIANCE_MINOR <= 721.5 and SCALED_RADIUS_OF_GYRATION > 193.5 => class: saab, samples: 98, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 13: ELONGATEDNESS <= 42.5 and MAX.LENGTH_ASPECT_RATIO > 7.5 and HOLLOWS_RATIO > 196.5 and SCALED_VARIANCE_MINOR > 721.5 => class: opel, samples: 14, class_counts: {'bus': 0, 'opel': 1, 'saab': 0, 'van': 0}
+
+CR 14: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY <= 131.5 and SCALED_VARIANCE_MINOR <= 223.5 => class: van, samples: 27, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 15: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY <= 131.5 and SCALED_VARIANCE_MINOR > 223.5 => class: saab, samples: 44, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 16: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY > 131.5 and SCATTER_RATIO <= 139.5 => class: van, samples: 65, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 17: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR <= 308.5 and MAX.LENGTH_RECTANGULARITY > 131.5 and SCATTER_RATIO > 139.5 => class: van, samples: 17, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 18: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY <= 76.5 and SKEWNESS_ABOUT_MINOR <= 10.5 => class: bus, samples: 111, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 19: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY <= 76.5 and SKEWNESS_ABOUT_MINOR > 10.5 => class: opel, samples: 15, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 20: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY > 76.5 and SKEWNESS_ABOUT_MINOR <= 8.5 => class: saab, samples: 16, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 21: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO <= 8.5 and SCALED_VARIANCE_MINOR > 308.5 and DISTANCE_CIRCULARITY > 76.5 and SKEWNESS_ABOUT_MINOR > 8.5 => class: opel, samples: 7, class_counts: {'bus': 0, 'opel': 1, 'saab': 0, 'van': 0}
+
+CR 22: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO <= 189.5 => class: bus, samples: 5, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 23: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO > 189.5 and COMPACTNESS <= 85.5 and CIRCULARITY <= 42 => class: bus, samples: 3, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 0}
+
+CR 24: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO > 189.5 and COMPACTNESS <= 85.5 and CIRCULARITY > 42 => class: van, samples: 4, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 1}
+
+CR 25: ELONGATEDNESS > 42.5 and MAX.LENGTH_ASPECT_RATIO > 8.5 and HOLLOWS_RATIO > 189.5 and COMPACTNESS > 85.5 => class: van, samples: 82, class_counts: {'bus': 0, 'opel': 0, 'saab': 0, 'van': 1}

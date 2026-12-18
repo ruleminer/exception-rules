@@ -1,0 +1,48 @@
+% Data from StatLib (ftp stat.cmu.edu/datasets)
+% 
+% This is the pollution data so loved by writers of papers on ridge regression.
+% Source: McDonald, G.C. and Schwing, R.C. (1973) 'Instabilities of regression
+% estimates relating air pollution to mortality', Technometrics, vol.15, 463-
+% 482.
+% Variables in order:
+% PREC   Average annual precipitation in inches
+% JANT   Average January temperature in degrees F
+% JULT   Same for July
+% OVR65  % of 1960 SMSA population aged 65 or older
+% POPN   Average household size
+% EDUC   Median school years completed by those over 22
+% HOUS   % of housing units which are sound & with all facilities
+% DENS   Population per sq. mile in urbanized areas, 1960
+% NONW   % non-white population in urbanized areas, 1960
+% WWDRK  % employed in white collar occupations
+% POOR   % of families with income < $3000
+% HC     Relative hydrocarbon pollution potential
+% NOX    Same for nitric oxides
+% SO@    Same for sulphur dioxide
+% HUMID  Annual average % relative humidity at 1pm
+% MORT   Total age-adjusted mortality rate per 100,000 (CLASS)
+@relation pollution
+@attribute PREC numeric
+@attribute JANT numeric
+@attribute JULT numeric
+@attribute OVR65 numeric
+@attribute POPN numeric
+@attribute EDUC numeric
+@attribute HOUS numeric
+@attribute DENS numeric
+@attribute NONW numeric
+@attribute WWDRK numeric
+@attribute POOR numeric
+@attribute HC numeric
+@attribute NOX numeric
+@attribute SO numeric
+@attribute HUMID numeric
+@attribute class numeric
+
+@data
+43.0,35.0,77.0,7.6,3.44,9.6,84.6,6441.0,24.4,43.7,14.3,43.0,38.0,206.0,55.0,1071.289
+30.0,24.0,72.0,6.5,3.53,10.8,79.5,3694.0,13.1,33.8,12.4,11.0,4.0,11.0,61.0,941.181
+45.0,40.0,80.0,8.3,3.32,10.1,70.3,2682.0,21.0,46.1,24.1,17.0,14.0,78.0,56.0,961.009
+37.0,38.0,67.0,11.3,2.99,12.0,81.5,3387.0,3.6,50.3,13.5,56.0,21.0,44.0,73.0,893.991
+44.0,39.0,78.0,8.2,3.32,11.0,79.9,3768.0,28.6,49.5,17.5,12.0,9.0,48.0,53.0,1025.502
+42.0,33.0,76.0,9.7,3.22,9.0,76.2,9699.0,4.8,42.2,14.5,8.0,8.0,49.0,54.0,911.817

@@ -1,0 +1,20 @@
+
+CR 0: IF Fuel_tank_capacity < 15.45 THEN class = {11.67} [7.10, 16.24] (p=26, n=1, P=38, N=46)
+
+CR 1: IF Weight < 2,797.50 AND RPM < 6,150.00 THEN class = {11.27} [7.39, 15.16] (p=26, n=1, P=32, N=52)
+
+CR 2: IF Weight < 2,915.00 AND Length >= 143.50 THEN class = {13.09} [7.68, 18.50] (p=31, n=4, P=45, N=39)
+
+CR 3: IF Engine_size < 2.25 AND Length >= 143.50 THEN class = {13.33} [7.94, 18.71] (p=31, n=4, P=45, N=39)
+
+CR 4: IF Fuel_tank_capacity < 15.95 AND Length >= 143.50 AND Rear_seat_room >= 24.50 THEN class = {12.92} [7.99, 17.86] (p=27, n=3, P=41, N=43)
+
+CR 5: IF Weight >= 3,427.50 AND RPM >= 4,700.00 AND City_MPG >= 16.50 AND Highway_MPG >= 21.50 THEN class = {26.04} [16.04, 36.04] (p=18, n=1, P=41, N=43)
+
+CR 6: IF Weight >= 3,427.50 AND Horsepower >= 141.00 AND Rear_seat_room < 30.50 AND Fuel_tank_capacity >= 17.25 THEN class = {25.93} [15.94, 35.92] (p=19, n=1, P=41, N=43)
+
+CR 7: IF Horsepower >= 162.00 AND Number_of_cylinders >= 4.50 AND Luggage_capacity >= 12.50 AND Rear_seat_room >= 26.50 THEN class = {29.49} [18.44, 40.53] (p=14, n=1, P=38, N=46)
+
+CR 8: IF City_MPG >= 18.50 AND Engine_revolutions_per_mile < 2,485.00 AND Fuel_tank_capacity >= 14.85 THEN class = {20.79} [11.52, 30.06] (p=26, n=1, P=55, N=29)
+
+CR 9: IF Weight >= 2,887.50 AND Fuel_tank_capacity >= 15.35 AND Length < 203.50 AND Number_of_cylinders >= -1,073,741,822.00 THEN class = {22.84} [14.18, 31.50] (p=37, n=6, P=45, N=39)

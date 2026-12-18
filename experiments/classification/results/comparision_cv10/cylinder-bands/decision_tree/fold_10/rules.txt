@@ -1,0 +1,46 @@
+
+CR 0: roller_durometer <= 33.5 and press != type_woodhoe70 and viscosity <= 63 and ink_temperature <= 16.8 and hardener <= 0.45 => class: band, samples: 3, class_counts: {'band': 0, 'noband': 0}
+
+CR 1: roller_durometer <= 33.5 and press != type_woodhoe70 and viscosity <= 63 and ink_temperature <= 16.8 and hardener > 0.45 => class: noband, samples: 97, class_counts: {'band': 0, 'noband': 0}
+
+CR 2: roller_durometer <= 33.5 and press != type_woodhoe70 and viscosity <= 63 and ink_temperature > 16.8 and wax <= 2.25 => class: noband, samples: 3, class_counts: {'band': 0, 'noband': 1}
+
+CR 3: roller_durometer <= 33.5 and press != type_woodhoe70 and viscosity <= 63 and ink_temperature > 16.8 and wax > 2.25 => class: band, samples: 3, class_counts: {'band': 1, 'noband': 0}
+
+CR 4: roller_durometer <= 33.5 and press != type_woodhoe70 and viscosity > 63 and caliper <= 0.2165 => class: band, samples: 4, class_counts: {'band': 1, 'noband': 0}
+
+CR 5: roller_durometer <= 33.5 and press != type_woodhoe70 and viscosity > 63 and caliper > 0.2165 => class: noband, samples: 5, class_counts: {'band': 0, 'noband': 0}
+
+CR 6: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity <= 75.5 and hardener <= 0.9 => class: noband, samples: 3, class_counts: {'band': 0, 'noband': 0}
+
+CR 7: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity <= 75.5 and hardener > 0.9 => class: band, samples: 12, class_counts: {'band': 1, 'noband': 0}
+
+CR 8: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity > 75.5 and current_density <= 37.5 => class: noband, samples: 16, class_counts: {'band': 0, 'noband': 1}
+
+CR 9: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity > 75.5 and current_density > 37.5 and press_speed <= 2184.5 => class: band, samples: 35, class_counts: {'band': 0, 'noband': 0}
+
+CR 10: roller_durometer <= 33.5 and press = type_woodhoe70 and humifity > 75.5 and current_density > 37.5 and press_speed > 2184.5 => class: noband, samples: 16, class_counts: {'band': 0, 'noband': 0}
+
+CR 11: roller_durometer > 33.5 and roller_durometer <= 34.5 and ink_pct <= 57.8 and ink_pct <= 55.9 and wax <= 2.6 => class: band, samples: 23, class_counts: {'band': 0, 'noband': 0}
+
+CR 12: roller_durometer > 33.5 and roller_durometer <= 34.5 and ink_pct <= 57.8 and ink_pct <= 55.9 and wax > 2.6 => class: noband, samples: 11, class_counts: {'band': 0, 'noband': 0}
+
+CR 13: roller_durometer > 33.5 and roller_durometer <= 34.5 and ink_pct <= 57.8 and ink_pct > 55.9 => class: band, samples: 51, class_counts: {'band': 1, 'noband': 0}
+
+CR 14: roller_durometer > 33.5 and roller_durometer <= 34.5 and ink_pct > 57.8 and viscosity <= 61.5 => class: noband, samples: 8, class_counts: {'band': 0, 'noband': 1}
+
+CR 15: roller_durometer > 33.5 and roller_durometer <= 34.5 and ink_pct > 57.8 and viscosity > 61.5 => class: band, samples: 3, class_counts: {'band': 1, 'noband': 0}
+
+CR 16: roller_durometer > 33.5 and roller_durometer > 34.5 and varnish_pct <= 0.85 and hardener <= 0.95 and hardener <= 0.45 => class: band, samples: 3, class_counts: {'band': 1, 'noband': 0}
+
+CR 17: roller_durometer > 33.5 and roller_durometer > 34.5 and varnish_pct <= 0.85 and hardener <= 0.95 and hardener > 0.45 => class: noband, samples: 19, class_counts: {'band': 0, 'noband': 0}
+
+CR 18: roller_durometer > 33.5 and roller_durometer > 34.5 and varnish_pct <= 0.85 and hardener > 0.95 and ink != type_coated => class: band, samples: 33, class_counts: {'band': 0, 'noband': 0}
+
+CR 19: roller_durometer > 33.5 and roller_durometer > 34.5 and varnish_pct <= 0.85 and hardener > 0.95 and ink = type_coated => class: noband, samples: 14, class_counts: {'band': 0, 'noband': 0}
+
+CR 20: roller_durometer > 33.5 and roller_durometer > 34.5 and varnish_pct > 0.85 and press_speed <= 1250 => class: band, samples: 5, class_counts: {'band': 1, 'noband': 0}
+
+CR 21: roller_durometer > 33.5 and roller_durometer > 34.5 and varnish_pct > 0.85 and press_speed > 1250 and press != type_woodhoe70 => class: noband, samples: 86, class_counts: {'band': 0, 'noband': 0}
+
+CR 22: roller_durometer > 33.5 and roller_durometer > 34.5 and varnish_pct > 0.85 and press_speed > 1250 and press = type_woodhoe70 => class: noband, samples: 33, class_counts: {'band': 0, 'noband': 0}

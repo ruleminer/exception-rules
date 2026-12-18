@@ -1,0 +1,29 @@
+@relation R_data_frame
+
+@attribute survival numeric
+@attribute alive-at-1 {0,1}
+@attribute age-at-heart-attack numeric
+@attribute pericardial-effusion {0,1}
+@attribute fractional-shortening numeric
+@attribute epss numeric
+@attribute lvdd numeric
+@attribute wall-motion-score numeric
+@attribute wall-motion-index numeric
+@attribute mult numeric
+@attribute group numeric
+@attribute class {0,1}
+
+@data
+52,0,73,0,0.33,6,4,14,1,1,1,0
+0.5,1,62.529,1,0.07,20,5.2,24,2,0.857,1,1
+0.75,1,85,1,0.18,19,5.46,13.83,1.38,0.71,1,1
+48,?,64,0,0.19,5.9,3.48,10,1.11,0.64,2,0
+29,?,54,0,0.3,7,3.85,10,1.667,0.43,2,0
+3,?,?,0,?,12,?,6,3,0.14,2,1
+23,?,62,0,0.25,6,4.48,11,1,0.786,2,0
+33,?,46,0,0.272,16.5,5.36,12.67,1.06,0.857,2,0
+?,1,61,0,0.2,9.4,4.02,15.67,1.42,0.786,2,1
+13,?,66,0,0.24,13.6,4.38,22,2.2,0.714,?,0
+12,?,61,1,0.19,13.2,5.04,19,1.73,0.786,?,0
+17,?,?,0,0.09,6.8,4.96,13,1.08,0.857,?,0
+7.5,?,64,0,0.24,12.9,4.72,12,1,0.857,?,1

@@ -1,0 +1,54 @@
+
+CR 0: cp <= 3.5 and age <= 56.5 and thalach <= 148 and oldpeak <= 0.7 and chol <= 236 => class: 0, samples: 4, class_counts: {'0': 1, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 1: cp <= 3.5 and age <= 56.5 and thalach <= 148 and oldpeak <= 0.7 and chol > 236 => class: 0, samples: 3, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 2: cp <= 3.5 and age <= 56.5 and thalach <= 148 and oldpeak > 0.7 and age <= 50 => class: 1, samples: 4, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 3: cp <= 3.5 and age <= 56.5 and thalach <= 148 and oldpeak > 0.7 and age > 50 => class: 0, samples: 3, class_counts: {'0': 1, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 4: cp <= 3.5 and age <= 56.5 and thalach > 148 and oldpeak <= 2.2 and thal <= 6.5 => class: 0, samples: 62, class_counts: {'0': 1, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 5: cp <= 3.5 and age <= 56.5 and thalach > 148 and oldpeak <= 2.2 and thal > 6.5 => class: 0, samples: 10, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 6: cp <= 3.5 and age <= 56.5 and thalach > 148 and oldpeak > 2.2 => class: 0, samples: 3, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 7: cp <= 3.5 and age > 56.5 and sex <= 0.5 and age <= 59 => class: 0, samples: 4, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 8: cp <= 3.5 and age > 56.5 and sex <= 0.5 and age > 59 => class: 0, samples: 16, class_counts: {'0': 1, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 9: cp <= 3.5 and age > 56.5 and sex > 0.5 and chol <= 281.5 and ca <= 0.5 => class: 0, samples: 18, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 10: cp <= 3.5 and age > 56.5 and sex > 0.5 and chol <= 281.5 and ca > 0.5 => class: 0, samples: 14, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 11: cp <= 3.5 and age > 56.5 and sex > 0.5 and chol > 281.5 => class: 1, samples: 5, class_counts: {'0': 0, '1': 1, '2': 0, '3': 0, '4': 0}
+
+CR 12: cp > 3.5 and thal <= 4.5 and ca <= 0.5 and age <= 58.5 and chol <= 217 => class: 0, samples: 3, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 13: cp > 3.5 and thal <= 4.5 and ca <= 0.5 and age <= 58.5 and chol > 217 => class: 0, samples: 14, class_counts: {'0': 1, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 14: cp > 3.5 and thal <= 4.5 and ca <= 0.5 and age > 58.5 and age <= 63.5 => class: 1, samples: 8, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 15: cp > 3.5 and thal <= 4.5 and ca <= 0.5 and age > 58.5 and age > 63.5 => class: 0, samples: 4, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 16: cp > 3.5 and thal <= 4.5 and ca > 0.5 and oldpeak <= 2.1 and thalach <= 159.5 => class: 0, samples: 9, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 17: cp > 3.5 and thal <= 4.5 and ca > 0.5 and oldpeak <= 2.1 and thalach > 159.5 => class: 1, samples: 4, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 18: cp > 3.5 and thal <= 4.5 and ca > 0.5 and oldpeak > 2.1 => class: 3, samples: 4, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 19: cp > 3.5 and thal > 4.5 and thalach <= 134 and trestbps <= 144.5 and chol <= 274.5 => class: 1, samples: 19, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 20: cp > 3.5 and thal > 4.5 and thalach <= 134 and trestbps <= 144.5 and chol > 274.5 => class: 3, samples: 7, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 21: cp > 3.5 and thal > 4.5 and thalach <= 134 and trestbps > 144.5 and thalach <= 113 => class: 1, samples: 5, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 22: cp > 3.5 and thal > 4.5 and thalach <= 134 and trestbps > 144.5 and thalach > 113 => class: 4, samples: 5, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 1}
+
+CR 23: cp > 3.5 and thal > 4.5 and thalach > 134 and oldpeak <= 1.1 and age <= 44 => class: 1, samples: 4, class_counts: {'0': 0, '1': 1, '2': 0, '3': 0, '4': 0}
+
+CR 24: cp > 3.5 and thal > 4.5 and thalach > 134 and oldpeak <= 1.1 and age > 44 => class: 3, samples: 15, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 25: cp > 3.5 and thal > 4.5 and thalach > 134 and oldpeak > 1.1 and ca <= 2.5 => class: 2, samples: 23, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}
+
+CR 26: cp > 3.5 and thal > 4.5 and thalach > 134 and oldpeak > 1.1 and ca > 2.5 => class: 4, samples: 3, class_counts: {'0': 0, '1': 0, '2': 0, '3': 0, '4': 0}

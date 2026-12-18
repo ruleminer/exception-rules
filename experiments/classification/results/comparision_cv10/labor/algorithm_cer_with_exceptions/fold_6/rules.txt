@@ -1,0 +1,10 @@
+
+CR 0: IF wage-increase-first-year >= 4.50 THEN class = good (p=20, n=1, P=33, N=18)
+
+CR 1: IF wage-increase-first-year >= 3.25 AND bereavement-assistance = {yes} THEN class = good (p=14, n=0, P=33, N=18)
+
+CR 2: IF wage-increase-first-year >= 2.90 AND working-hours <= 39.00 THEN class = good (p=16, n=0, P=33, N=18)
+
+CR 3: IF pension = {none} THEN class = bad (p=10, n=0, P=18, N=33)
+
+CR 4: IF wage-increase-first-year <= 2.65 THEN class = bad (p=13, n=1, P=18, N=33)

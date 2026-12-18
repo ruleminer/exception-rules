@@ -1,0 +1,40 @@
+
+CR 0: IF thalach >= 177.50 THEN class = <50 (p=22, n=2, P=148, N=124)
+
+CR 1: IF thalach >= 169.50 THEN class = <50 (p=48, n=8, P=148, N=124)
+
+CR 2: IF thal = {normal} AND ca <= 0.00 THEN class = <50 (p=93, n=12, P=148, N=124)
+
+CR 3: IF thal = {normal} AND age <= 54.00 THEN class = <50 (p=74, n=9, P=148, N=124)
+
+CR 4: IF thal = {normal} AND thalach >= 147.50 THEN class = <50 (p=94, n=16, P=148, N=124)
+
+CR 5: IF thal = {normal} AND thalach >= 119.50 THEN class = <50 (p=114, n=26, P=148, N=124)
+
+CR 6: IF cp = {non_anginal} THEN class = <50 (p=62, n=15, P=148, N=124)
+
+CR 7: IF ca <= 0.00 AND exang = {no} THEN class = <50 (p=101, n=18, P=148, N=124)
+
+CR 8: IF oldpeak <= 0.60 AND trestbps <= 147.00 AND chol <= 273.50 AND age <= 64.50 THEN class = <50 (p=72, n=16, P=148, N=124)
+
+CR 9: IF oldpeak >= 2.35 THEN class = >50_1 (p=34, n=5, P=124, N=148)
+
+CR 10: IF oldpeak >= 2.00 THEN class = >50_1 (p=45, n=9, P=124, N=148)
+
+CR 11: IF exang = {yes} AND oldpeak >= 1.55 THEN class = >50_1 (p=39, n=2, P=124, N=148)
+
+CR 12: IF exang = {yes} AND thal = {reversable_defect} THEN class = >50_1 (p=46, n=4, P=124, N=148)
+
+CR 13: IF exang = {yes} AND cp = {asympt} THEN class = >50_1 (p=64, n=10, P=124, N=148)
+
+CR 14: IF thal = {reversable_defect} AND cp = {asympt} THEN class = >50_1 (p=62, n=7, P=124, N=148)
+
+CR 15: IF thal = {reversable_defect} AND oldpeak >= 0.70 THEN class = >50_1 (p=59, n=8, P=124, N=148)
+
+CR 16: IF ca >= 2.00 THEN class = >50_1 (p=43, n=10, P=124, N=148)
+
+CR 17: IF cp = {asympt} AND thalach <= 177.50 AND trestbps >= 110.00 AND chol <= 353.50 AND chol >= 156.50 THEN class = >50_1 (p=89, n=22, P=124, N=148)
+
+CR 18: IF ca >= 0.50 AND age <= 66.00 AND age >= 43.50 THEN class = >50_1 (p=74, n=18, P=124, N=148)
+
+CR 19: IF thalach <= 159.00 AND sex = {male} AND chol >= 236.00 THEN class = >50_1 (p=49, n=10, P=124, N=148)

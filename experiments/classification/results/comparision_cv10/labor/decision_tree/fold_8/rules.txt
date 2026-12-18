@@ -1,0 +1,12 @@
+
+CR 0: pension != empl_contr and education-allowance != yes => class: bad, samples: 9, class_counts: {'bad': 1, 'good': 0}
+
+CR 1: pension != empl_contr and education-allowance = yes => class: bad, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 2: pension = empl_contr and statutory-holidays <= 10.5 and wage-increase-first-year <= 4 => class: bad, samples: 4, class_counts: {'bad': 1, 'good': 0}
+
+CR 3: pension = empl_contr and statutory-holidays <= 10.5 and wage-increase-first-year > 4 => class: good, samples: 4, class_counts: {'bad': 0, 'good': 0}
+
+CR 4: pension = empl_contr and statutory-holidays > 10.5 and wage-increase-first-year <= 2.65 => class: bad, samples: 4, class_counts: {'bad': 0, 'good': 0}
+
+CR 5: pension = empl_contr and statutory-holidays > 10.5 and wage-increase-first-year > 2.65 => class: good, samples: 28, class_counts: {'bad': 0, 'good': 1}

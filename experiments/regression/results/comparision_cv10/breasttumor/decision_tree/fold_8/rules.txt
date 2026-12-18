@@ -1,0 +1,38 @@
+
+CR 0: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and deg-malig <= 2.5 and breast-quad != right-upper
+
+CR 1: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and deg-malig <= 2.5 and breast-quad = right-upper
+
+CR 2: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and deg-malig > 2.5 and breast-quad != left-lower
+
+CR 3: inv-nodes <= 0.5 and breast-quad != central and breast-quad != right-lower and deg-malig > 2.5 and breast-quad = left-lower
+
+CR 4: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age <= 42
+
+CR 5: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age > 42 and age <= 44.5
+
+CR 6: inv-nodes <= 0.5 and breast-quad != central and breast-quad = right-lower and age > 42 and age > 44.5
+
+CR 7: inv-nodes <= 0.5 and breast-quad = central and age <= 57 and deg-malig <= 1.5
+
+CR 8: inv-nodes <= 0.5 and breast-quad = central and age <= 57 and deg-malig > 1.5 and breast != right
+
+CR 9: inv-nodes <= 0.5 and breast-quad = central and age <= 57 and deg-malig > 1.5 and breast = right
+
+CR 10: inv-nodes <= 0.5 and breast-quad = central and age > 57
+
+CR 11: inv-nodes > 0.5 and menopause != <40 and breast-quad != right-upper and node-caps != no and age <= 44.5
+
+CR 12: inv-nodes > 0.5 and menopause != <40 and breast-quad != right-upper and node-caps != no and age > 44.5
+
+CR 13: inv-nodes > 0.5 and menopause != <40 and breast-quad != right-upper and node-caps = no and recurrence != r
+
+CR 14: inv-nodes > 0.5 and menopause != <40 and breast-quad != right-upper and node-caps = no and recurrence = r
+
+CR 15: inv-nodes > 0.5 and menopause != <40 and breast-quad = right-upper and inv-nodes <= 1.5
+
+CR 16: inv-nodes > 0.5 and menopause != <40 and breast-quad = right-upper and inv-nodes > 1.5 and recurrence != r
+
+CR 17: inv-nodes > 0.5 and menopause != <40 and breast-quad = right-upper and inv-nodes > 1.5 and recurrence = r
+
+CR 18: inv-nodes > 0.5 and menopause = <40

@@ -1,0 +1,226 @@
+
+CR 0: IF Min_temperature < -0.25 THEN class = {11.73} [7.86, 15.61] (p=5, n=1, P=7, N=1441)
+
+CR 1: IF Max_temperature >= 92.15 THEN class = {77.86} [76.38, 79.33] (p=22, n=8, P=29, N=1419)
+
+CR 2: IF Max_temperature >= 90.85 AND Max_wind_speed < 20.10 AND Wind_speed < 8.46 AND Standard_pressure >= 26.56 THEN class = {76.94} [74.53, 79.34] (p=29, n=5, P=48, N=1400)
+
+CR 3: IF Max_temperature >= 90.50 AND Visibility >= 8.15 THEN class = {76.99} [74.67, 79.30] (p=36, n=8, P=47, N=1401)
+
+CR 4: IF Max_temperature >= 89.80 AND Standard_pressure < 26.84 AND Min_temperature >= 50.20 AND Max_wind_speed < 20.10 THEN class = {76.88} [74.67, 79.09] (p=34, n=11, P=44, N=1404)
+
+CR 5: IF Max_temperature < 41.80 AND Dewpoint < 19.45 AND Min_temperature < 24.45 THEN class = {23.43} [18.59, 28.27] (p=74, n=16, P=101, N=1347)
+
+CR 6: IF Max_temperature < 41.80 AND Dewpoint < 19.55 AND Max_wind_speed < 20.10 THEN class = {23.37} [18.52, 28.21] (p=73, n=15, P=101, N=1347)
+
+CR 7: IF Dewpoint < 20.65 AND Max_temperature < 38.40 AND Min_temperature < 22.80 AND Sea_level_pressure >= 29.80 THEN class = {22.93} [18.32, 27.54] (p=69, n=13, P=86, N=1362)
+
+CR 8: IF Dewpoint < 20.65 AND Max_temperature < 39.00 AND Wind_speed < 14.40 THEN class = {23.66} [18.90, 28.43] (p=78, n=16, P=104, N=1344)
+
+CR 9: IF Max_temperature < 41.80 AND Min_temperature < 30.00 AND Dewpoint < 27.15 AND Sea_level_pressure < 30.48 THEN class = {27.74} [23.28, 32.19] (p=145, n=44, P=180, N=1268)
+
+CR 10: IF Max_temperature < 41.80 AND Min_temperature < 30.00 AND Sea_level_pressure < 30.59 AND Standard_pressure < 27.17 AND Dewpoint < 30.05 THEN class = {27.65} [22.78, 32.52] (p=162, n=54, P=194, N=1254)
+
+CR 11: IF Max_temperature < 41.80 AND Min_temperature < 30.00 AND Standard_pressure < 27.17 THEN class = {27.87} [22.81, 32.94] (p=170, n=56, P=204, N=1244)
+
+CR 12: IF Max_temperature < 41.80 AND Dewpoint < 30.70 AND Min_temperature < 30.75 AND Standard_pressure < 27.17 THEN class = {27.90} [22.86, 32.94] (p=171, n=57, P=204, N=1244)
+
+CR 13: IF Max_temperature < 41.80 AND Standard_pressure < 27.17 AND Dewpoint < 30.05 THEN class = {27.95} [22.90, 33.00] (p=172, n=58, P=205, N=1243)
+
+CR 14: IF Max_temperature < 41.80 AND Min_temperature < 31.55 AND Standard_pressure < 27.16 THEN class = {28.36} [23.29, 33.43] (p=180, n=61, P=217, N=1231)
+
+CR 15: IF Max_temperature < 41.80 AND Dewpoint < 32.00 AND Min_temperature < 32.65 AND Standard_pressure < 27.17 THEN class = {28.36} [23.18, 33.54] (p=183, n=61, P=222, N=1226)
+
+CR 16: IF Max_temperature < 41.80 AND Visibility >= 2.95 AND Standard_pressure < 27.17 AND Visibility < 9.55 THEN class = {28.53} [23.22, 33.84] (p=177, n=57, P=232, N=1216)
+
+CR 17: IF Max_temperature < 42.60 AND Standard_pressure < 27.17 AND Dewpoint < 25.85 AND Min_temperature < 22.10 THEN class = {24.92} [20.08, 29.76] (p=95, n=29, P=122, N=1326)
+
+CR 18: IF Max_temperature < 42.60 AND Dewpoint < 29.95 AND Min_temperature < 30.75 AND Standard_pressure < 27.17 AND Wind_speed < 14.20 THEN class = {27.89} [22.86, 32.92] (p=172, n=56, P=204, N=1244)
+
+CR 19: IF Max_temperature < 42.60 AND Visibility >= 2.95 AND Precipitation < 0.35 AND Dewpoint < 35.50 THEN class = {28.65} [23.37, 33.93] (p=185, n=60, P=236, N=1212)
+
+CR 20: IF Max_temperature >= 78.90 AND Visibility < 10.75 AND Dewpoint >= 29.80 AND Precipitation < 1.90 AND Min_temperature < 64.60 THEN class = {70.00} [65.67, 74.34] (p=219, n=94, P=236, N=1212)
+
+CR 21: IF Max_temperature >= 73.70 AND Max_temperature < 85.00 AND Min_temperature >= 33.25 AND Max_wind_speed < 39.60 AND Min_temperature < 62.05 THEN class = {65.39} [61.98, 68.81] (p=212, n=79, P=240, N=1208)
+
+CR 22: IF Max_temperature >= 73.70 AND Max_temperature < 85.00 AND Min_temperature < 61.35 AND Visibility < 9.35 AND Visibility >= 6.95 THEN class = {65.14} [61.57, 68.70] (p=213, n=83, P=243, N=1205)
+
+CR 23: IF Max_temperature >= 72.85 AND Min_temperature < 61.00 AND Sea_level_pressure >= 29.55 AND Min_temperature >= 30.30 AND Dewpoint < 56.75 THEN class = {67.13} [62.05, 72.21] (p=318, n=129, P=329, N=1119)
+
+CR 24: IF Dewpoint < 18.25 AND Max_temperature < 49.20 AND Sea_level_pressure < 30.59 AND Wind_speed < 14.35 THEN class = {23.49} [18.48, 28.51] (p=68, n=15, P=107, N=1341)
+
+CR 25: IF Dewpoint < 18.25 AND Min_temperature < 21.75 AND Min_temperature >= -6.45 AND Visibility < 9.00 AND Standard_pressure < 27.17 THEN class = {23.95} [18.50, 29.40] (p=68, n=14, P=124, N=1324)
+
+CR 26: IF Max_temperature < 43.00 AND Dewpoint < 30.50 AND Standard_pressure < 27.17 THEN class = {28.39} [23.27, 33.51] (p=190, n=61, P=222, N=1226)
+
+CR 27: IF Max_temperature < 43.00 AND Min_temperature < 32.35 AND Precipitation < 0.60 AND Standard_pressure < 27.17 THEN class = {29.05} [23.69, 34.42] (p=203, n=72, P=249, N=1199)
+
+CR 28: IF Max_temperature >= 72.60 AND Min_temperature >= 31.80 AND Max_temperature < 94.10 AND Sea_level_pressure >= 29.49 AND Max_wind_speed < 49.95 THEN class = {67.21} [62.10, 72.31] (p=324, n=131, P=331, N=1117)
+
+CR 29: IF Max_temperature >= 72.40 AND Max_temperature < 94.10 AND Sea_level_pressure < 30.16 AND Standard_pressure >= 26.49 AND Wind_speed >= 1.32 THEN class = {67.05} [61.87, 72.23] (p=324, n=137, P=333, N=1115)
+
+CR 30: IF Max_temperature < 43.40 AND Dewpoint < 31.65 AND Precipitation < 0.35 AND Visibility < 9.55 THEN class = {28.57} [23.34, 33.80] (p=194, n=63, P=231, N=1217)
+
+CR 31: IF Precipitation < 0.25 AND Visibility >= 2.70 AND Max_temperature < 43.25 AND Standard_pressure < 27.17 THEN class = {29.25} [23.68, 34.81] (p=193, n=65, P=261, N=1187)
+
+CR 32: IF Max_temperature < 43.80 AND Dewpoint < 30.95 AND Min_temperature < 31.10 AND Visibility < 9.55 THEN class = {28.39} [23.26, 33.52] (p=193, n=62, P=222, N=1226)
+
+CR 33: IF Max_temperature < 44.00 AND Dewpoint < 35.50 AND Precipitation < 0.35 AND Sea_level_pressure < 30.59 AND Visibility < 9.95 THEN class = {29.45} [24.01, 34.88] (p=212, n=78, P=257, N=1191)
+
+CR 34: IF Max_temperature >= 72.15 AND Min_temperature >= 33.25 AND Max_temperature < 94.10 AND Standard_pressure >= 26.49 AND Standard_pressure < 26.98 THEN class = {67.10} [61.98, 72.22] (p=327, n=134, P=332, N=1116)
+
+CR 35: IF Max_temperature >= 71.80 AND Min_temperature >= 36.30 AND Min_temperature < 62.30 AND Sea_level_pressure < 30.13 AND Dewpoint < 56.75 THEN class = {67.14} [61.98, 72.30] (p=330, n=138, P=334, N=1114)
+
+CR 36: IF Min_temperature >= 44.80 AND Min_temperature < 60.00 AND Standard_pressure >= 26.52 AND Dewpoint < 55.80 AND Max_wind_speed < 43.10 THEN class = {66.57} [60.90, 72.23] (p=311, n=117, P=354, N=1094)
+
+CR 37: IF Min_temperature >= 44.80 AND Min_temperature < 60.00 AND Standard_pressure < 26.97 AND Visibility >= 7.55 AND Sea_level_pressure >= 29.55 THEN class = {66.50} [60.69, 72.32] (p=312, n=115, P=361, N=1087)
+
+CR 38: IF Max_temperature < 44.40 AND Dewpoint < 35.25 AND Sea_level_pressure >= 29.75 AND Min_temperature < 34.70 AND Sea_level_pressure < 30.59 THEN class = {29.49} [24.06, 34.92] (p=214, n=80, P=261, N=1187)
+
+CR 39: IF Dewpoint < 20.35 AND Max_temperature < 56.40 AND Min_temperature < 23.45 AND Wind_speed >= 0.64 THEN class = {25.34} [20.10, 30.58] (p=89, n=22, P=143, N=1305)
+
+CR 40: IF Max_temperature < 45.20 AND Dewpoint < 29.95 AND Min_temperature < 30.40 THEN class = {28.30} [23.27, 33.33] (p=195, n=61, P=214, N=1234)
+
+CR 41: IF Dewpoint < 32.95 AND Max_temperature < 45.20 AND Max_wind_speed < 31.60 AND Standard_pressure < 27.17 THEN class = {29.44} [24.07, 34.81] (p=220, n=79, P=257, N=1191)
+
+CR 42: IF Max_temperature < 45.60 AND Min_temperature < 33.20 AND Standard_pressure < 27.17 AND Dewpoint < 32.05 THEN class = {29.22} [23.94, 34.51] (p=213, n=78, P=245, N=1203)
+
+CR 43: IF Max_temperature < 49.75 AND Dewpoint < 26.95 THEN class = {28.26} [23.21, 33.32] (p=194, n=61, P=214, N=1234)
+
+CR 44: IF Dewpoint < 27.35 AND Max_temperature < 50.55 AND Max_wind_speed < 45.95 THEN class = {28.59} [23.37, 33.80] (p=205, n=62, P=231, N=1217)
+
+CR 45: IF Max_temperature < 52.00 AND Dewpoint < 27.05 THEN class = {28.65} [23.40, 33.91] (p=207, n=61, P=236, N=1212)
+
+CR 46: IF Dewpoint < 27.35 AND Max_temperature < 53.00 AND Min_temperature < 28.75 THEN class = {28.64} [23.40, 33.88] (p=203, n=65, P=231, N=1217)
+
+CR 47: IF Dewpoint < 28.25 AND Max_temperature < 49.20 AND Min_temperature < 29.30 THEN class = {28.45} [23.37, 33.52] (p=204, n=61, P=221, N=1227)
+
+CR 48: IF Dewpoint < 28.25 AND Max_temperature < 50.60 AND Max_wind_speed < 45.95 THEN class = {29.10} [23.78, 34.42] (p=219, n=72, P=246, N=1202)
+
+CR 49: IF Max_temperature < 53.40 AND Dewpoint < 28.45 AND Min_temperature < 28.75 AND Precipitation < 0.35 THEN class = {29.11} [23.77, 34.46] (p=217, n=71, P=246, N=1202)
+
+CR 50: IF Dewpoint < 28.85 AND Max_temperature < 51.25 AND Min_temperature < 28.75 THEN class = {28.90} [23.66, 34.15] (p=214, n=69, P=238, N=1210)
+
+CR 51: IF Dewpoint < 29.20 AND Max_temperature < 52.70 AND Min_temperature < 31.55 THEN class = {29.72} [24.26, 35.18] (p=237, n=85, P=264, N=1184)
+
+CR 52: IF Dewpoint < 30.05 AND Max_temperature < 49.20 AND Min_temperature < 30.40 THEN class = {29.27} [24.00, 34.54] (p=228, n=76, P=245, N=1203)
+
+CR 53: IF Dewpoint < 32.95 AND Min_temperature < 26.30 AND Max_temperature < 52.00 AND Visibility >= 2.70 THEN class = {28.60} [23.18, 34.02] (p=186, n=56, P=238, N=1210)
+
+CR 54: IF Dewpoint < 30.55 AND Max_temperature < 49.55 AND Precipitation < 0.40 THEN class = {29.65} [24.28, 35.03] (p=236, n=83, P=261, N=1187)
+
+CR 55: IF Dewpoint < 32.95 AND Min_temperature < 31.80 AND Max_temperature < 48.00 AND Precipitation < 0.35 THEN class = {29.69} [24.35, 35.03] (p=237, n=84, P=259, N=1189)
+
+CR 56: IF Dewpoint < 32.95 AND Max_temperature < 49.55 AND Min_temperature < 29.75 THEN class = {29.46} [24.09, 34.83] (p=231, n=79, P=257, N=1191)
+
+CR 57: IF Max_temperature < 53.40 AND Min_temperature < 31.80 AND Dewpoint < 31.55 AND Precipitation < 0.75 THEN class = {30.55} [24.98, 36.12] (p=267, n=104, P=290, N=1158)
+
+CR 58: IF Dewpoint < 32.95 AND Max_temperature < 53.40 AND Min_temperature < 31.80 AND Standard_pressure < 27.06 AND Precipitation < 0.75 THEN class = {31.23} [25.74, 36.73] (p=275, n=103, P=306, N=1142)
+
+CR 59: IF Max_temperature < 53.40 AND Dewpoint < 31.95 AND Wind_speed < 13.25 AND Min_temperature < 37.35 THEN class = {31.00} [25.29, 36.71] (p=283, n=106, P=312, N=1136)
+
+CR 60: IF Dewpoint < 32.95 AND Max_temperature < 53.40 AND Min_temperature < 36.25 THEN class = {31.59} [25.78, 37.41] (p=310, n=123, P=330, N=1118)
+
+CR 61: IF Dewpoint < 32.95 AND Max_temperature < 53.80 AND Min_temperature < 31.00 AND Precipitation < 0.45 AND Standard_pressure < 27.17 THEN class = {31.01} [25.30, 36.71] (p=282, n=106, P=312, N=1136)
+
+CR 62: IF Max_temperature < 54.65 AND Dewpoint < 32.65 AND Standard_pressure < 27.17 AND Sea_level_pressure >= 29.62 THEN class = {31.60} [25.77, 37.43] (p=307, n=120, P=330, N=1118)
+
+CR 63: IF Dewpoint < 32.95 AND Dewpoint >= 20.05 AND Visibility < 9.50 AND Min_temperature >= 14.00 THEN class = {36.71} [30.50, 42.92] (p=329, n=95, P=430, N=1018)
+
+CR 64: IF Dewpoint < 33.25 AND Dewpoint >= 19.95 AND Visibility < 9.80 AND Min_temperature >= 13.00 THEN class = {36.87} [30.49, 43.24] (p=339, n=98, P=440, N=1008)
+
+CR 65: IF Max_temperature < 45.05 AND Dewpoint < 35.05 AND Precipitation < 0.25 AND Standard_pressure < 27.17 AND Visibility < 9.95 THEN class = {29.58} [24.05, 35.11] (p=215, n=79, P=266, N=1182)
+
+CR 66: IF Max_temperature < 45.05 AND Min_temperature < 37.85 AND Precipitation < 0.45 THEN class = {30.15} [24.38, 35.92] (p=230, n=93, P=286, N=1162)
+
+CR 67: IF Dewpoint < 34.35 AND Max_temperature < 54.65 AND Sea_level_pressure >= 29.62 THEN class = {32.25} [26.19, 38.30] (p=341, n=129, P=364, N=1084)
+
+CR 68: IF Dewpoint < 34.35 AND Max_temperature < 59.20 AND Standard_pressure < 27.14 THEN class = {33.20} [26.90, 39.50] (p=374, n=149, P=394, N=1054)
+
+CR 69: IF Dewpoint < 34.35 AND Dewpoint >= 19.55 AND Wind_speed < 14.50 AND Visibility < 9.35 THEN class = {37.34} [30.49, 44.20] (p=368, n=110, P=464, N=984)
+
+CR 70: IF Dewpoint < 34.65 AND Max_temperature < 61.80 AND Max_temperature >= 34.60 AND Sea_level_pressure < 30.46 AND Min_temperature < 39.40 THEN class = {35.49} [30.48, 40.51] (p=330, n=127, P=360, N=1088)
+
+CR 71: IF Dewpoint < 34.65 AND Dewpoint >= 19.45 AND Wind_speed < 17.20 AND Min_temperature >= 13.90 AND Visibility < 10.45 THEN class = {37.48} [30.50, 44.46] (p=384, n=121, P=469, N=979)
+
+CR 72: IF Min_temperature >= 44.50 AND Max_temperature < 85.00 AND Standard_pressure >= 26.52 AND Max_wind_speed < 43.10 THEN class = {64.01} [59.30, 68.72] (p=244, n=93, P=298, N=1150)
+
+CR 73: IF Min_temperature >= 42.50 AND Max_temperature < 85.00 AND Standard_pressure >= 26.55 AND Visibility >= 7.65 AND Sea_level_pressure < 30.18 THEN class = {63.47} [58.22, 68.73] (p=261, n=92, P=327, N=1121)
+
+CR 74: IF Min_temperature >= 42.50 AND Max_temperature < 85.00 AND Standard_pressure >= 26.55 AND Sea_level_pressure < 30.19 AND Min_temperature < 62.05 THEN class = {63.17} [57.72, 68.62] (p=273, n=101, P=330, N=1118)
+
+CR 75: IF Min_temperature >= 42.00 AND Sea_level_pressure < 30.19 AND Min_temperature < 62.30 AND Standard_pressure >= 26.48 THEN class = {65.25} [58.29, 72.21] (p=389, n=151, P=422, N=1026)
+
+CR 76: IF Max_temperature >= 71.15 AND Min_temperature >= 31.00 AND Standard_pressure < 26.98 AND Min_temperature < 62.50 AND Dewpoint >= 30.40 THEN class = {66.81} [61.40, 72.22] (p=340, n=151, P=344, N=1104)
+
+CR 77: IF Dewpoint < 35.05 AND Max_temperature < 62.15 AND Standard_pressure < 27.12 AND Max_temperature >= 31.00 AND Sea_level_pressure >= 29.62 THEN class = {34.67} [28.77, 40.56] (p=377, n=149, P=395, N=1053)
+
+CR 78: IF Min_temperature >= 41.10 AND Visibility >= 7.05 AND Standard_pressure >= 26.45 AND Max_temperature < 85.80 THEN class = {63.01} [57.21, 68.81] (p=302, n=123, P=343, N=1105)
+
+CR 79: IF Max_temperature < 47.00 AND Sea_level_pressure >= 29.73 AND Min_temperature < 38.85 AND Standard_pressure < 27.17 AND Max_wind_speed < 29.90 THEN class = {30.84} [24.97, 36.71] (p=258, n=102, P=315, N=1133)
+
+CR 80: IF Visibility < 9.95 AND Max_temperature < 47.65 AND Max_wind_speed < 32.70 THEN class = {31.30} [25.27, 37.33] (p=276, n=116, P=334, N=1114)
+
+CR 81: IF Dewpoint < 35.15 AND Dewpoint >= 18.95 AND Visibility >= 0.55 AND Visibility < 9.80 AND Min_temperature >= 13.00 THEN class = {37.82} [30.49, 45.16] (p=398, n=129, P=484, N=964)
+
+CR 82: IF Max_temperature < 48.80 AND Sea_level_pressure >= 29.95 AND Standard_pressure >= 26.62 AND Precipitation < 0.35 AND Standard_pressure < 27.17 THEN class = {30.66} [24.59, 36.72] (p=234, n=82, P=321, N=1127)
+
+CR 83: IF Max_temperature < 48.80 AND Sea_level_pressure >= 29.62 AND Dewpoint < 41.75 AND Standard_pressure < 27.17 THEN class = {31.98} [25.75, 38.22] (p=303, n=124, P=366, N=1082)
+
+CR 84: IF Min_temperature >= 40.90 AND Max_temperature >= 53.80 AND Dewpoint < 55.80 AND Sea_level_pressure >= 29.56 AND Standard_pressure >= 26.46 THEN class = {65.26} [58.29, 72.23] (p=399, n=165, P=422, N=1026)
+
+CR 85: IF Max_temperature < 49.10 AND Min_temperature < 35.80 AND Standard_pressure < 27.17 THEN class = {31.65} [25.69, 37.62] (p=293, n=127, P=339, N=1109)
+
+CR 86: IF Max_temperature >= 70.00 AND Max_temperature < 81.85 AND Dewpoint >= 35.60 AND Visibility >= 6.90 AND Min_temperature >= 29.30 THEN class = {62.66} [59.00, 66.33] (p=200, n=88, P=230, N=1218)
+
+CR 87: IF Min_temperature >= 40.55 AND Max_temperature < 84.65 AND Sea_level_pressure >= 29.62 AND Min_temperature < 62.05 AND Dewpoint >= 32.95 THEN class = {61.81} [55.49, 68.12] (p=305, n=124, P=360, N=1088)
+
+CR 88: IF Dewpoint < 35.35 AND Max_temperature < 62.80 AND Min_temperature < 35.95 AND Standard_pressure < 27.12 AND Max_temperature >= 31.00 THEN class = {34.70} [28.76, 40.65] (p=380, n=150, P=395, N=1053)
+
+CR 89: IF Dewpoint < 36.05 AND Max_temperature < 59.45 AND Sea_level_pressure >= 29.59 AND Max_temperature >= 31.00 THEN class = {34.67} [28.80, 40.55] (p=382, n=159, P=395, N=1053)
+
+CR 90: IF Dewpoint < 36.05 AND Min_temperature < 35.50 AND Max_temperature >= 34.60 AND Sea_level_pressure < 30.54 AND Visibility >= 0.70 THEN class = {36.76} [30.50, 43.03] (p=390, n=141, P=434, N=1014)
+
+CR 91: IF Max_temperature < 50.80 AND Min_temperature < 33.70 AND Standard_pressure < 27.17 AND Visibility >= 0.35 THEN class = {31.64} [25.77, 37.50] (p=299, n=126, P=335, N=1113)
+
+CR 92: IF Max_temperature < 50.80 AND Sea_level_pressure >= 29.73 AND Max_wind_speed < 32.70 AND Precipitation < 2.55 AND Standard_pressure < 27.17 THEN class = {32.65} [26.19, 39.11] (p=330, n=135, P=391, N=1057)
+
+CR 93: IF Max_temperature < 51.20 AND Standard_pressure >= 26.46 AND Min_temperature < 39.75 AND Standard_pressure < 27.17 THEN class = {32.80} [26.39, 39.21] (p=334, n=144, P=388, N=1060)
+
+CR 94: IF Max_temperature >= 66.65 AND Max_temperature < 78.20 AND Dewpoint < 53.70 AND Visibility >= 6.10 THEN class = {59.19} [55.08, 63.31] (p=175, n=75, P=211, N=1237)
+
+CR 95: IF Max_temperature < 52.60 AND Min_temperature < 33.35 AND Precipitation < 0.75 THEN class = {32.05} [25.90, 38.21] (p=328, n=121, P=365, N=1083)
+
+CR 96: IF Max_temperature >= 66.00 AND Max_temperature < 78.20 AND Min_temperature < 56.65 AND Standard_pressure >= 26.55 AND Standard_pressure < 27.02 THEN class = {58.77} [54.50, 63.04] (p=179, n=75, P=212, N=1236)
+
+CR 97: IF Min_temperature < 33.35 AND Max_temperature < 54.85 AND Precipitation < 0.75 AND Standard_pressure < 27.17 THEN class = {32.48} [26.16, 38.81] (p=346, n=127, P=378, N=1070)
+
+CR 98: IF Max_temperature < 56.00 AND Min_temperature < 37.20 AND Sea_level_pressure >= 29.62 AND Max_temperature >= 34.60 AND Sea_level_pressure < 30.46 THEN class = {35.53} [30.50, 40.55] (p=323, n=132, P=360, N=1088)
+
+CR 99: IF Dewpoint < 36.30 AND Max_temperature >= 34.60 AND Min_temperature >= 8.95 AND Visibility >= 0.55 AND Visibility < 10.45 THEN class = {38.49} [30.50, 46.49] (p=449, n=151, P=517, N=931)
+
+CR 100: IF Min_temperature < 30.30 AND Precipitation < 0.75 AND Max_temperature < 61.60 AND Standard_pressure < 27.16 THEN class = {32.80} [26.20, 39.41] (p=345, n=133, P=402, N=1046)
+
+CR 101: IF Min_temperature < 32.20 AND Max_temperature < 62.00 AND Dewpoint < 42.45 AND Standard_pressure < 27.18 AND Sea_level_pressure >= 29.62 THEN class = {33.74} [26.98, 40.50] (p=395, n=154, P=429, N=1019)
+
+CR 102: IF Max_temperature < 56.75 AND Min_temperature < 40.45 AND Standard_pressure >= 26.34 AND Sea_level_pressure < 30.49 AND Max_temperature >= 31.00 THEN class = {35.34} [29.39, 41.28] (p=379, n=173, P=403, N=1045)
+
+CR 103: IF Min_temperature < 32.45 AND Max_temperature >= 33.20 AND Dewpoint >= 16.90 AND Visibility < 9.80 AND Max_temperature < 78.55 THEN class = {37.54} [30.49, 44.59] (p=381, n=136, P=473, N=975)
+
+CR 104: IF Dewpoint < 36.55 AND Max_temperature >= 42.60 AND Min_temperature >= 23.10 AND Max_wind_speed >= 5.29 AND Wind_speed < 16.70 THEN class = {43.60} [36.45, 50.75] (p=272, n=69, P=435, N=1013)
+
+CR 105: IF Max_temperature < 58.20 AND Min_temperature < 37.50 AND Max_temperature >= 41.80 AND Max_wind_speed < 24.70 AND Min_temperature >= 11.75 THEN class = {38.75} [34.29, 43.22] (p=247, n=93, P=313, N=1135)
+
+CR 106: IF Max_temperature >= 64.60 AND Max_temperature < 78.60 AND Standard_pressure < 26.99 THEN class = {58.60} [53.90, 63.30] (p=209, n=86, P=240, N=1208)
+
+CR 107: IF Min_temperature >= 38.40 AND Max_temperature >= 62.40 AND Max_temperature < 82.95 THEN class = {62.07} [57.37, 66.77] (p=257, n=125, P=276, N=1172)
+
+CR 108: IF Min_temperature >= 38.40 AND Dewpoint >= 37.30 AND Standard_pressure >= 26.56 AND Max_temperature < 85.20 THEN class = {61.73} [55.34, 68.12] (p=312, n=133, P=364, N=1084)
+
+CR 109: IF Min_temperature < 34.60 AND Max_temperature < 64.60 AND Max_temperature >= 31.40 AND Dewpoint < 47.25 AND Standard_pressure >= 26.32 THEN class = {36.00} [29.39, 42.61] (p=421, n=176, P=448, N=1000)
+
+CR 110: IF Max_temperature < 60.60 AND Min_temperature < 37.50 AND Max_temperature >= 39.00 AND Min_temperature >= 16.40 AND Max_wind_speed < 26.90 THEN class = {38.31} [33.36, 43.26] (p=313, n=135, P=343, N=1105)
+
+CR 111: IF Max_temperature < 82.95 AND Max_temperature >= 63.20 AND Dewpoint < 54.70 THEN class = {59.91} [53.68, 66.13] (p=327, n=144, P=340, N=1108)
+
+CR 112: IF Dewpoint < 39.65 AND Wind_speed >= 0.98 AND Min_temperature >= 19.95 AND Max_temperature >= 42.60 THEN class = {45.03} [36.65, 53.41] (p=391, n=117, P=475, N=973)

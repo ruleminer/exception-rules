@@ -1,0 +1,125 @@
+% mgus {survival}
+%
+% The first six rows:
+%
+%   id age    sex dxyr pcdx pctime futime death alb creat  hgb mspike
+% 1  1  79 female   68          NA    760     1 2.8   1.2 11.5    2.0
+% 2  2  76 female   69   LP   2160   5441     1 3.1   1.0 13.3    1.8
+% 3  3  87   male   68          NA    277     1 2.2   1.1 11.2    1.3
+% 4  4  80   male   69          NA   1815     1 2.8   1.3 15.3    1.8
+% 5  5  74 female   68          NA   2587     1 3.0   0.8  9.8    1.4
+% 6  6  81   male   68          NA    547     1 2.9   0.9 11.5    1.8
+%
+% Description:
+% 
+%      Natural history of 241 subjects with monoclonal gammapothy of
+%      undetermined significance (MGUS).
+% 
+% Usage:
+% 
+%      mgus
+%      mgus1
+%      mgus2
+%      
+% Format:
+% 
+%      mgus: A data frame with 241 observations on the following 12
+%      variables.
+% 
+%        id (deleted):      subject id                                                         
+%        age:     age in years                                                       
+%        sex:     male or female                                         
+%        dxyr:    year of diagnosis                                                  
+%        pcdx:    for subjects who progress to a plasma cell malignancy              
+%                 the subtype of malignancy: multiple myeloma (MM) is the            
+%                 most common, followed by amyloidosis (AM), macroglobulinemia (MA), 
+%                 and other lymphprolifative (LP)                                    
+%        pctime:  days from MGUS until diagnosis of a plasma cell malignancy         
+%        survival_time (futime):  days from diagnosis to last follow-up                              
+%        survival_status (death):   1= follow-up is until death                                        
+%        alb:     albumin level at MGUS diagnosis                                    
+%        creat:   creatinine at MGUS diagnosis                                       
+%        hgb:     hemoglobin at MGUS diagnosis                                       
+%        mspike:  size of the monoclonal protien spike at diagnosis                  
+%       
+%      mgus1: The same data set in start,stop format. Contains the id,
+%      age, sex, and laboratory variable described above along with
+% 
+%        start, stop:  sequential intervals of time for each 
+%                      subject 
+%        status:       =1 if the interval ends in an event   
+%        event:        the event type                        
+%       
+%      mgus2: The mgus data, but formatted in the competing risks style.
+%      Each subject has three observations, one for time to death, one
+%      for time to MM, and one for time to a PC malignancy other than MM.
+%      Contains the id, age, sex, and laboratory variable described above
+%      along with
+% 
+%        time:    time to event or censoring          
+%        status:  1 if the event occured, 0 otherwise 
+%        event:   death, myeloma, or other            
+%       
+% Details:
+% 
+%      Plasma cells are responsible for manufacturing immunoglobulins, an
+%      important part of the immune defense. At any given time there are
+%      estimated to be about 10^6 different immunoglobulins in the
+%      circulation at any one time.  When a patient has a plasma cell
+%      malignancy the distribuion will become dominated by a single
+%      isotype, the product of the malignant clone, visible as a spike on
+%      a serum protein electrophoresis. Monoclonal gammapothy of
+%      undertermined significance (MGUS) is the presence of such a spike,
+%      but in a patient with no evidence of overt malignancy.  This data
+%      set of 241 sequential subjects at Mayo Clinic was the
+%      groundbreaking study defining the natural history of such
+%      subjects.
+% 
+% Source:
+% 
+%      Mayo Clinic data courtesy of Dr. Robert Kyle.
+% 
+% References:
+% 
+%      R Kyle, Benign monoclonal gammopathy - after 20 to 35 years of
+%      follow-up, Mayo Clinic Proc 1993; 68:26-36.
+% 
+@relation mgus
+
+@attribute age numeric
+@attribute sex {male,female}
+@attribute dxyr numeric
+@attribute pcdx {AM,LP,MA,MM}
+@attribute pctime numeric
+@attribute survival_time numeric
+@attribute survival_status numeric
+@attribute alb numeric
+@attribute creat numeric
+@attribute hgb numeric
+@attribute mspike numeric
+
+@data
+79,female,69,?,?,2010,1,3.1,0.8,15.5,1.4
+83,male,64,?,?,60,1,2.7,?,12.8,1.8
+74,female,70,?,?,5796,1,4,0.9,13.6,1.8
+73,male,64,?,?,5088,1,3,1,14.6,1.5
+62,female,63,MM,9510,9603,1,3.8,0.8,12.5,1.9
+68,female,63,MM,2588,2983,1,3.6,1,11.8,1.8
+70,male,69,?,?,3932,1,2.6,1.1,10.7,1.7
+48,male,70,?,?,7417,0,3.7,0.7,15.7,1.8
+60,female,65,MM,3346,4996,1,2.8,0.7,12.6,1.7
+63,male,70,?,?,2833,1,3.4,1,13.4,1.7
+65,female,68,?,?,8165,0,3,?,11.8,1.8
+55,male,64,?,?,809,1,3,3.5,9.8,2.2
+90,male,68,?,?,153,1,2.7,?,11.9,2.3
+52,female,65,?,?,5068,1,2.5,0.6,12.6,2.1
+41,female,67,?,?,8389,0,3.5,?,14.5,2.1
+51,male,67,MA,2861,8487,0,3.1,1.1,13.6,2.3
+74,male,68,?,?,1392,1,3.3,1.1,14.1,1.6
+64,male,67,?,?,1767,1,?,?,13.2,1.8
+48,male,69,?,?,7954,0,3.2,1,16.2,1.5
+50,male,68,MM,4321,5151,1,5.1,1.3,14.5,1.4
+61,male,69,?,?,5354,1,3.2,0.9,13.8,2
+59,male,69,?,?,6479,1,3.5,1.1,14.9,1.2
+72,male,70,?,?,5181,1,3.9,1,15.4,1.3
+62,male,71,MM,1218,1554,1,3.9,0.9,15.1,1.7

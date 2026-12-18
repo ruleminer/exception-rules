@@ -1,0 +1,24 @@
+
+CR 0: ASCITES != no and ALBUMIN <= 2.85 => class: DIE, samples: 9, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 1: ASCITES != no and ALBUMIN > 2.85 and PROTIME <= 44.5 => class: DIE, samples: 4, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 2: ASCITES != no and ALBUMIN > 2.85 and PROTIME > 44.5 => class: LIVE, samples: 4, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 3: ASCITES = no and PROTIME <= 40.5 and HISTOLOGY != yes => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 4: ASCITES = no and PROTIME <= 40.5 and HISTOLOGY = yes => class: DIE, samples: 4, class_counts: {'DIE': 1, 'LIVE': 0}
+
+CR 5: ASCITES = no and PROTIME > 40.5 and BILIRUBIN <= 1.9 and AGE <= 60.5 and ALK_PHOSPHATE <= 236.5 => class: LIVE, samples: 87, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 6: ASCITES = no and PROTIME > 40.5 and BILIRUBIN <= 1.9 and AGE <= 60.5 and ALK_PHOSPHATE > 236.5 => class: LIVE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 7: ASCITES = no and PROTIME > 40.5 and BILIRUBIN <= 1.9 and AGE > 60.5 and SGOT <= 55.5 => class: LIVE, samples: 6, class_counts: {'DIE': 0, 'LIVE': 1}
+
+CR 8: ASCITES = no and PROTIME > 40.5 and BILIRUBIN <= 1.9 and AGE > 60.5 and SGOT > 55.5 => class: DIE, samples: 3, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 9: ASCITES = no and PROTIME > 40.5 and BILIRUBIN > 1.9 and ALBUMIN <= 3.45 => class: DIE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 10: ASCITES = no and PROTIME > 40.5 and BILIRUBIN > 1.9 and ALBUMIN > 3.45 and BILIRUBIN <= 2.9 => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 0}
+
+CR 11: ASCITES = no and PROTIME > 40.5 and BILIRUBIN > 1.9 and ALBUMIN > 3.45 and BILIRUBIN > 2.9 => class: LIVE, samples: 5, class_counts: {'DIE': 0, 'LIVE': 1}

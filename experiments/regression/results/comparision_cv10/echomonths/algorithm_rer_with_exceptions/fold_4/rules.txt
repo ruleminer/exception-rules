@@ -1,0 +1,44 @@
+
+CR 0: IF alive_at_1 = {1.0} AND wall_score >= 8.50 AND still_alive = {1} AND wall_score >= 10.34 AND age >= 59.00 THEN class = {1.06} [-1.37, 3.50] (p=15, n=1, P=22, N=95)
+
+CR 1: IF alive_at_1 = {1.0} AND still_alive = {1} AND age <= 85.50 AND age <= 81.50 AND fractional <= 0.29 THEN class = {2.12} [-0.77, 5.02] (p=14, n=2, P=24, N=93)
+
+CR 2: IF still_alive = {1} AND wall_score >= 13.66 AND fractional >= 0.04 AND age <= 85.50 AND age <= 81.50 THEN class = {4.06} [-3.59, 11.71] (p=15, n=2, P=31, N=86)
+
+CR 3: IF still_alive = {1} AND wall_score >= 11.34 AND age >= 57.50 AND age <= 85.50 AND age >= 58.50 THEN class = {5.57} [-4.78, 15.91] (p=20, n=3, P=39, N=78)
+
+CR 4: IF wall_index >= 1.59 AND lvdd <= 5.91 AND age <= 67.00 AND fractional <= 0.45 AND lvdd <= 5.83 THEN class = {13.00} [-3.10, 29.10] (p=10, n=1, P=75, N=42)
+
+CR 5: IF wall_index >= 1.59 AND lvdd <= 5.91 AND lvdd <= 5.83 AND age >= 56.00 AND still_alive = {0} THEN class = {22.22} [10.01, 34.43] (p=8, n=1, P=59, N=58)
+
+CR 6: IF wall_index >= 1.50 AND age <= 69.50 AND epss <= 30.50 AND wall_score <= 33.50 AND wall_score <= 27.50 THEN class = {14.96} [-0.84, 30.76] (p=19, n=4, P=75, N=42)
+
+CR 7: IF wall_score >= 16.59 AND wall_index <= 2.27 AND epss <= 25.50 AND still_alive = {0} AND wall_index <= 2.10 THEN class = {24.38} [9.54, 39.21] (p=6, n=2, P=72, N=45)
+
+CR 8: IF age <= 57.50 AND wall_score <= 12.84 AND epss <= 12.50 AND pericardial = {0} AND epss >= -1,073,741,824.00 THEN class = {28.44} [18.69, 38.20] (p=8, n=1, P=55, N=62)
+
+CR 9: IF age <= 57.50 AND wall_score <= 12.84 AND pericardial = {0} AND still_alive = {0} AND wall_score >= 5.50 THEN class = {32.75} [26.24, 39.26] (p=9, n=3, P=31, N=86)
+
+CR 10: IF age <= 57.50 AND lvdd <= 4.33 THEN class = {30.27} [22.31, 38.24] (p=9, n=2, P=43, N=74)
+RR 10: IF epss <= 2.00 THEN class = {22.47} [8.83, 36.11] (p=10, n=9, P=69, N=48)
+ER 10: IF age <= 57.50 AND lvdd <= 4.33 AND epss <= 2.00 THEN class = {42.00} [38.00, 46.00] (p=2, n=0, P=10, N=107)
+
+CR 11: IF wall_score <= 12.84 AND fractional >= 0.12 AND age <= 63.50 AND fractional <= 0.32 AND fractional <= 0.28 THEN class = {30.06} [21.32, 38.81] (p=14, n=2, P=47, N=70)
+
+CR 12: IF wall_score <= 12.84 AND fractional >= 0.12 AND lvdd <= 5.42 AND fractional >= 0.17 AND age <= 72.00 THEN class = {30.45} [21.13, 39.77] (p=17, n=3, P=47, N=70)
+
+CR 13: IF wall_score <= 12.84 AND still_alive = {0} AND lvdd >= 4.05 THEN class = {30.08} [21.74, 38.42] (p=20, n=5, P=47, N=70)
+RR 13: IF age <= 51.50 THEN class = {24.90} [10.30, 39.50] (p=7, n=3, P=69, N=48)
+ER 13: IF wall_score <= 12.84 AND still_alive = {0} AND lvdd >= 4.05 AND age <= 51.50 THEN class = {39.67} [32.87, 46.47] (p=2, n=1, P=26, N=91)
+
+CR 14: IF wall_score <= 13.25 AND still_alive = {0} AND pericardial = {0} AND fractional <= 0.35 AND fractional <= 0.35 THEN class = {33.31} [24.83, 41.79] (p=22, n=7, P=44, N=73)
+
+CR 15: IF wall_score >= 15.25 AND epss <= 30.50 AND epss <= 29.00 AND lvdd >= 3.47 AND epss >= -1,073,741,824.00 THEN class = {17.89} [-0.15, 35.94] (p=24, n=4, P=91, N=26)
+
+CR 16: IF wall_score <= 13.75 AND fractional <= 0.37 AND wall_index <= 1.75 AND fractional >= 0.05 AND epss <= 24.00 THEN class = {28.95} [16.61, 41.29] (p=30, n=11, P=62, N=55)
+
+CR 17: IF lvdd <= 4.56 AND lvdd >= 3.59 AND wall_score <= 15.25 AND age <= 69.00 THEN class = {28.54} [18.75, 38.33] (p=21, n=5, P=55, N=62)
+RR 17: IF wall_score <= 10.25 THEN class = {26.31} [12.44, 40.19] (p=11, n=5, P=66, N=51)
+ER 17: IF lvdd <= 4.56 AND lvdd >= 3.59 AND wall_score <= 15.25 AND age <= 69.00 AND wall_score <= 10.25 THEN class = {42.00} [34.21, 49.79] (p=2, n=1, P=21, N=96)
+
+CR 18: IF wall_index <= 1.38 AND still_alive = {0} AND lvdd >= 3.62 AND wall_score <= 15.50 AND fractional >= 0.17 THEN class = {31.26} [21.08, 41.45] (p=27, n=7, P=52, N=65)

@@ -1,0 +1,26 @@
+
+CR 0: IF surgery = {no} AND outcome = {lived} THEN class = no (p=88, n=12, P=122, N=209)
+
+CR 1: IF surgery = {no} AND rectal_temperature <= 38.95 THEN class = no (p=87, n=21, P=122, N=209)
+
+CR 2: IF pain = {alert no pain} AND rectal_temperature >= 37.65 THEN class = no (p=32, n=3, P=122, N=209)
+
+CR 3: IF pulse <= 56.00 AND rectal_temperature >= 37.15 AND total_protein <= 75.00 AND respiratory_rate <= 20.00 AND pulse <= 44.00 THEN class = no (p=18, n=4, P=122, N=209)
+RR 3: IF pain = {alert no pain} AND abdominal_distension = {slight} THEN class = no (p=11, n=1, P=122, N=209)
+ER 3: IF pulse <= 56.00 AND rectal_temperature >= 37.15 AND total_protein <= 75.00 AND respiratory_rate <= 20.00 AND pulse <= 44.00 AND pain = {alert no pain} AND abdominal_distension = {slight} THEN class = yes (p=1, n=0, P=209, N=122)
+
+CR 4: IF respiratory_rate <= 35.00 AND rectal_temperature >= 37.15 AND total_protein >= 5.60 AND pulse >= 35.00 AND rectal_temperature <= 39.60 THEN class = no (p=73, n=59, P=122, N=209)
+
+CR 5: IF total_protein >= 56.00 AND pulse >= 35.00 AND total_protein <= 85.50 AND Age = {adult} AND packed_cell_volume >= 28.50 THEN class = no (p=34, n=32, P=122, N=209)
+
+CR 6: IF surgery = {yes} THEN class = yes (p=166, n=21, P=209, N=122)
+
+CR 7: IF abdomen = {distended small intestine} THEN class = yes (p=46, n=4, P=209, N=122)
+
+CR 8: IF outcome = {died} THEN class = yes (p=73, n=9, P=209, N=122)
+
+CR 9: IF abdominal_distension = {moderate} THEN class = yes (p=64, n=10, P=209, N=122)
+
+CR 10: IF pulse >= 64.00 THEN class = yes (p=117, n=35, P=209, N=122)
+
+CR 11: IF packed_cell_volume >= 39.00 AND packed_cell_volume <= 71.50 AND pulse >= 48.00 AND pulse <= 106.00 AND Age = {adult} THEN class = yes (p=102, n=43, P=209, N=122)

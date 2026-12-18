@@ -1,0 +1,54 @@
+
+CR 0: checking != status_no checking and duration <= 22.5 and credit != history_all paid and duration <= 8.5 and credit_amount <= 3015.5 => class: good, samples: 37, class_counts: {'bad': 0, 'good': 0}
+
+CR 1: checking != status_no checking and duration <= 22.5 and credit != history_all paid and duration <= 8.5 and credit_amount > 3015.5 => class: bad, samples: 6, class_counts: {'bad': 0, 'good': 0}
+
+CR 2: checking != status_no checking and duration <= 22.5 and credit != history_all paid and duration > 8.5 and credit_amount <= 979.5 => class: bad, samples: 36, class_counts: {'bad': 0, 'good': 0}
+
+CR 3: checking != status_no checking and duration <= 22.5 and credit != history_all paid and duration > 8.5 and credit_amount > 979.5 => class: good, samples: 211, class_counts: {'bad': 0, 'good': 0}
+
+CR 4: checking != status_no checking and duration <= 22.5 and credit = history_all paid and purpose != radio/tv and credit_amount <= 770 => class: bad, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 5: checking != status_no checking and duration <= 22.5 and credit = history_all paid and purpose != radio/tv and credit_amount > 770 => class: bad, samples: 8, class_counts: {'bad': 1, 'good': 0}
+
+CR 6: checking != status_no checking and duration <= 22.5 and credit = history_all paid and purpose = radio/tv => class: good, samples: 5, class_counts: {'bad': 0, 'good': 0}
+
+CR 7: checking != status_no checking and duration > 22.5 and savings != status_<100 and credit != history_existing paid and job != unskilled resident => class: good, samples: 34, class_counts: {'bad': 0, 'good': 0}
+
+CR 8: checking != status_no checking and duration > 22.5 and savings != status_<100 and credit != history_existing paid and job = unskilled resident => class: bad, samples: 7, class_counts: {'bad': 0, 'good': 0}
+
+CR 9: checking != status_no checking and duration > 22.5 and savings != status_<100 and credit = history_existing paid and credit_amount <= 5488 => class: good, samples: 29, class_counts: {'bad': 0, 'good': 0}
+
+CR 10: checking != status_no checking and duration > 22.5 and savings != status_<100 and credit = history_existing paid and credit_amount > 5488 => class: bad, samples: 11, class_counts: {'bad': 0, 'good': 0}
+
+CR 11: checking != status_no checking and duration > 22.5 and savings = status_<100 and duration <= 43.5 and purpose != new car => class: good, samples: 102, class_counts: {'bad': 0, 'good': 0}
+
+CR 12: checking != status_no checking and duration > 22.5 and savings = status_<100 and duration <= 43.5 and purpose = new car => class: bad, samples: 23, class_counts: {'bad': 0, 'good': 0}
+
+CR 13: checking != status_no checking and duration > 22.5 and savings = status_<100 and duration > 43.5 and residence_since <= 1.5 => class: good, samples: 3, class_counts: {'bad': 0, 'good': 0}
+
+CR 14: checking != status_no checking and duration > 22.5 and savings = status_<100 and duration > 43.5 and residence_since > 1.5 => class: bad, samples: 27, class_counts: {'bad': 0, 'good': 0}
+
+CR 15: checking = status_no checking and other != payment_plans_none and age <= 44.5 and purpose != business and purpose != new car => class: good, samples: 29, class_counts: {'bad': 0, 'good': 0}
+
+CR 16: checking = status_no checking and other != payment_plans_none and age <= 44.5 and purpose != business and purpose = new car => class: bad, samples: 10, class_counts: {'bad': 0, 'good': 0}
+
+CR 17: checking = status_no checking and other != payment_plans_none and age <= 44.5 and purpose = business and credit_amount <= 3761.5 => class: good, samples: 5, class_counts: {'bad': 0, 'good': 0}
+
+CR 18: checking = status_no checking and other != payment_plans_none and age <= 44.5 and purpose = business and credit_amount > 3761.5 => class: bad, samples: 4, class_counts: {'bad': 1, 'good': 0}
+
+CR 19: checking = status_no checking and other != payment_plans_none and age > 44.5 => class: good, samples: 9, class_counts: {'bad': 0, 'good': 1}
+
+CR 20: checking = status_no checking and other = payment_plans_none and age <= 23.5 and savings != status_<100 => class: good, samples: 11, class_counts: {'bad': 0, 'good': 1}
+
+CR 21: checking = status_no checking and other = payment_plans_none and age <= 23.5 and savings = status_<100 and installment_commitment <= 1.5 => class: good, samples: 4, class_counts: {'bad': 0, 'good': 1}
+
+CR 22: checking = status_no checking and other = payment_plans_none and age <= 23.5 and savings = status_<100 and installment_commitment > 1.5 => class: bad, samples: 10, class_counts: {'bad': 0, 'good': 0}
+
+CR 23: checking = status_no checking and other = payment_plans_none and age > 23.5 and credit_amount <= 9504 and credit != history_delayed previously => class: good, samples: 244, class_counts: {'bad': 0, 'good': 0}
+
+CR 24: checking = status_no checking and other = payment_plans_none and age > 23.5 and credit_amount <= 9504 and credit = history_delayed previously => class: good, samples: 25, class_counts: {'bad': 0, 'good': 0}
+
+CR 25: checking = status_no checking and other = payment_plans_none and age > 23.5 and credit_amount > 9504 and age <= 33.5 => class: bad, samples: 4, class_counts: {'bad': 0, 'good': 0}
+
+CR 26: checking = status_no checking and other = payment_plans_none and age > 23.5 and credit_amount > 9504 and age > 33.5 => class: good, samples: 3, class_counts: {'bad': 0, 'good': 1}

@@ -1,0 +1,32 @@
+
+CR 0: IF Water <= 169.25 THEN class = {44.40} [37.62, 51.19] (p=9, n=1, P=36, N=57)
+RR 0: IF Cement >= 178.55 THEN class = {39.29} [31.64, 46.94] (p=33, n=19, P=58, N=35)
+ER 0: IF Water <= 169.25 AND Cement >= 178.55 THEN class = {52.01} [48.23, 55.79] (p=3, n=1, P=8, N=85)
+
+CR 1: IF Fly ash <= 102.50 THEN class = {29.29} [24.22, 34.37] (p=17, n=4, P=39, N=54)
+RR 1: IF Cement <= 165.50 THEN class = {32.02} [25.97, 38.07] (p=30, n=8, P=53, N=40)
+ER 1: IF Fly ash <= 102.50 AND Cement <= 165.50 THEN class = {17.99} [17.41, 18.57] (p=2, n=1, P=2, N=91)
+
+CR 2: IF SLUMP(cm) <= 2.25 THEN class = {42.93} [34.16, 51.71] (p=12, n=2, P=49, N=44)
+RR 2: IF Slag <= 88.50 THEN class = {39.34} [31.78, 46.90] (p=28, n=11, P=57, N=36)
+ER 2: IF SLUMP(cm) <= 2.25 AND Slag <= 88.50 THEN class = {54.52} [50.50, 58.53] (p=2, n=0, P=4, N=89)
+
+CR 3: IF Fly ash >= 239.95 AND Fly ash <= 255.00 AND Fly ash <= 248.00 THEN class = {35.79} [34.24, 37.34] (p=3, n=2, P=11, N=82)
+
+CR 4: IF Cement <= 159.50 THEN class = {31.17} [25.94, 36.40] (p=24, n=7, P=47, N=46)
+RR 4: IF Fly ash <= 155.00 THEN class = {33.16} [26.29, 40.04] (p=32, n=11, P=59, N=34)
+ER 4: IF Cement <= 159.50 AND Fly ash <= 155.00 THEN class = {25.90} [20.73, 31.07] (p=5, n=3, P=21, N=72)
+
+CR 5: IF Fly ash <= 128.50 THEN class = {31.53} [25.35, 37.71] (p=22, n=6, P=52, N=41)
+RR 5: IF Cement <= 255.40 THEN class = {33.88} [26.87, 40.90] (p=31, n=16, P=57, N=36)
+ER 5: IF Fly ash <= 128.50 AND Cement <= 255.40 THEN class = {21.77} [15.20, 28.34] (p=3, n=1, P=14, N=79)
+
+CR 6: IF FLOW(cm) >= 69.50 AND Cement >= 244.65 THEN class = {43.76} [40.68, 46.85] (p=3, n=2, P=19, N=74)
+
+CR 7: IF Slag <= 35.70 AND Water >= 206.00 AND Cement >= 152.60 AND Water <= 236.30 AND Cement >= 177.25 THEN class = {40.39} [36.08, 44.71] (p=7, n=2, P=33, N=60)
+
+CR 8: IF Slag <= 35.70 AND Coarse Aggr. <= 932.50 THEN class = {42.73} [36.02, 49.43] (p=16, n=5, P=40, N=53)
+RR 8: IF Water <= 178.00 THEN class = {41.87} [34.48, 49.26] (p=10, n=9, P=44, N=49)
+ER 8: IF Slag <= 35.70 AND Coarse Aggr. <= 932.50 AND Water <= 178.00 THEN class = {50.10} [43.36, 56.84] (p=2, n=2, P=16, N=77)
+
+CR 9: IF Slag >= 35.70 AND SLUMP(cm) >= 11.25 AND FLOW(cm) <= 69.50 AND Water >= 169.30 AND Fly ash <= 239.95 THEN class = {31.68} [25.79, 37.56] (p=32, n=7, P=51, N=42)

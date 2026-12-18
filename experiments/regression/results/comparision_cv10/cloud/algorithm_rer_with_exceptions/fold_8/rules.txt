@@ -1,0 +1,24 @@
+
+CR 0: IF NC <= 0.20 AND NC >= 0.01 AND season = {SUMMER} AND NWC <= 0.61 THEN class = {0.26} [0.15, 0.36] (p=4, n=1, P=7, N=90)
+
+CR 1: IF NC <= 0.20 AND NC >= 0.01 AND SC <= 0.29 AND period >= 71.00 THEN class = {0.10} [0.04, 0.17] (p=4, n=2, P=4, N=93)
+
+CR 2: IF NC <= 0.20 AND period >= 45.50 AND period >= 50.50 AND period <= 186.00 AND NC <= 0.14 THEN class = {0.30} [-0.01, 0.60] (p=9, n=1, P=30, N=67)
+
+CR 3: IF NWC <= 1.58 AND period <= 193.50 AND NWC <= 1.21 AND period <= 186.00 AND NC <= 1.48 THEN class = {0.58} [-0.25, 1.41] (p=31, n=1, P=67, N=30)
+
+CR 4: IF NWC <= 1.58 AND period <= 193.50 AND period >= 10.00 AND period >= 12.50 AND NC <= 1.88 THEN class = {0.61} [-0.16, 1.38] (p=38, n=1, P=67, N=30)
+
+CR 5: IF NWC <= 2.17 AND SC >= 0.11 AND NC <= 1.48 AND period <= 192.50 AND period <= 190.00 THEN class = {0.68} [-0.05, 1.42] (p=42, n=2, P=68, N=29)
+
+CR 6: IF NWC <= 2.17 AND SC >= 0.11 AND SC >= 0.14 AND period >= 2.50 AND SC >= 0.18 THEN class = {0.75} [0.03, 1.47] (p=45, n=3, P=67, N=30)
+
+CR 7: IF SC >= 1.38 AND NC <= 4.29 AND period >= 7.50 AND period >= 57.00 AND NC >= 2.40 THEN class = {2.24} [1.77, 2.70] (p=7, n=1, P=11, N=86)
+
+CR 8: IF SC >= 1.38 AND NC <= 4.29 AND period >= 7.50 AND period >= 57.00 AND period >= 64.00 THEN class = {1.87} [1.03, 2.71] (p=22, n=2, P=36, N=61)
+
+CR 9: IF SC >= 1.38 AND NC <= 4.29 AND period <= 191.50 AND SC >= 1.40 AND NC <= 4.20 THEN class = {1.90} [1.05, 2.76] (p=25, n=3, P=36, N=61)
+
+CR 10: IF NWC <= 2.36 AND NWC >= 0.29 AND NC <= 2.19 AND period <= 192.50 AND SC >= 0.14 THEN class = {0.78} [0.08, 1.47] (p=49, n=3, P=65, N=32)
+
+CR 11: IF NWC >= 2.07 AND SC <= 3.79 AND period >= 12.50 AND period >= 33.00 AND period >= 52.00 THEN class = {1.79} [0.73, 2.84] (p=32, n=3, P=55, N=42)

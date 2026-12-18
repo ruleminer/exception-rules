@@ -1,0 +1,90 @@
+
+CR 0: IF leaf-malf = {present} AND leafspot-size = {dna} THEN class = 2-4-d-injury (p=15, n=4, P=15, N=600)
+
+CR 1: IF stem = {norm} AND date = {october} AND leaf-mild = {absent} THEN class = alternarialeaf-spot (p=27, n=1, P=81, N=534)
+
+CR 2: IF stem = {norm} AND date = {september} AND temp = {gt-norm} AND leafspot-size = {gt-1/8} THEN class = alternarialeaf-spot (p=25, n=0, P=81, N=534)
+
+CR 3: IF stem = {norm} AND date = {september} AND leafspot-size = {gt-1/8} AND leaf-mild = {absent} THEN class = alternarialeaf-spot (p=36, n=4, P=81, N=534)
+
+CR 4: IF stem = {norm} AND leafspot-size = {gt-1/8} AND severity = {minor} AND precip = {gt-norm} AND leaf-mild = {absent} THEN class = alternarialeaf-spot (p=43, n=8, P=81, N=534)
+
+CR 5: IF stem = {norm} AND leafspot-size = {gt-1/8} AND precip = {gt-norm} AND leaf-mild = {absent} AND leaf-shread = {absent} THEN class = alternarialeaf-spot (p=63, n=33, P=81, N=534)
+
+CR 6: IF stem = {norm} AND leafspot-size = {gt-1/8} AND precip = {gt-norm} AND leaf-mild = {absent} AND plant-growth = {norm} THEN class = alternarialeaf-spot (p=74, n=55, P=81, N=534)
+
+CR 7: IF fruit-spots = {brown-w/blk-specks} AND leafspots-halo = {absent} THEN class = anthracnose (p=36, n=0, P=40, N=575)
+
+CR 8: IF leafspot-size = {dna} AND precip = {gt-norm} AND stem = {abnorm} AND fruit-spots = {absent} AND leaves = {abnorm} THEN class = anthracnose (p=4, n=0, P=40, N=575)
+
+CR 9: IF leafspot-size = {lt-1/8} AND seed = {norm} AND roots = {norm} AND leafspots-marg = {w-s-marg} THEN class = bacterial-blight (p=18, n=0, P=18, N=597)
+
+CR 10: IF leafspots-marg = {no-w-s-marg} AND leafspot-size = {lt-1/8} THEN class = bacterial-pustule (p=16, n=0, P=18, N=597)
+
+CR 11: IF leafspot-size = {lt-1/8} AND roots = {rotted} THEN class = bacterial-pustule (p=9, n=0, P=18, N=597)
+
+CR 12: IF leaf-shread = {present} AND stem = {abnorm} THEN class = brown-spot (p=12, n=0, P=83, N=532)
+
+CR 13: IF leaf-shread = {present} AND seed-tmt = {other} THEN class = brown-spot (p=6, n=0, P=83, N=532)
+
+CR 14: IF leaf-shread = {present} AND date = {may} AND precip = {gt-norm} THEN class = brown-spot (p=14, n=0, P=83, N=532)
+
+CR 15: IF leaf-shread = {present} AND severity = {pot-severe} AND leafspot-size = {gt-1/8} AND temp = {norm} THEN class = brown-spot (p=39, n=1, P=83, N=532)
+
+CR 16: IF canker-lesion = {brown} AND external-decay = {absent} AND lodging = {yes} THEN class = brown-spot (p=31, n=0, P=83, N=532)
+
+CR 17: IF seed-tmt = {other} AND crop-hist = {same-lst-two-yrs} AND seed = {norm} AND leafspots-halo = {no-yellow-halos} AND lodging = {yes} THEN class = brown-spot (p=7, n=0, P=83, N=532)
+
+CR 18: IF date = {may} AND precip = {gt-norm} AND leafspots-halo = {no-yellow-halos} THEN class = brown-spot (p=21, n=0, P=83, N=532)
+
+CR 19: IF leafspot-size = {gt-1/8} AND date = {june} AND temp = {norm} AND leaf-mild = {absent} AND severity = {pot-severe} THEN class = brown-spot (p=23, n=1, P=83, N=532)
+
+CR 20: IF leafspot-size = {gt-1/8} AND temp = {norm} AND fruit-spots = {absent} AND seed = {norm} AND hail = {yes} THEN class = brown-spot (p=69, n=50, P=83, N=532)
+
+CR 21: IF leafspot-size = {gt-1/8} AND fruit-spots = {absent} AND seed = {norm} AND leaf-malf = {absent} AND lodging = {yes} THEN class = brown-spot (p=79, n=104, P=83, N=532)
+
+CR 22: IF int-discolor = {brown} THEN class = brown-stem-rot (p=39, n=0, P=39, N=576)
+
+CR 23: IF int-discolor = {black} THEN class = charcoal-rot (p=18, n=0, P=18, N=597)
+
+CR 24: IF fruit-pods = {few-present} THEN class = cyst-nematode (p=12, n=0, P=12, N=603)
+
+CR 25: IF shriveling = {present} AND stem-cankers = {absent} THEN class = diaporthe-pod-&-stem-blight (p=14, n=0, P=14, N=601)
+
+CR 26: IF fruit-spots = {dna} AND stem-cankers = {above-sec-nde} THEN class = diaporthe-stem-canker (p=18, n=0, P=18, N=597)
+
+CR 27: IF leaf-mild = {lower-surf} THEN class = downy-mildew (p=18, n=0, P=18, N=597)
+
+CR 28: IF fruit-spots = {colored} AND external-decay = {firm-and-dry} THEN class = frog-eye-leaf-spot (p=54, n=0, P=82, N=533)
+
+CR 29: IF stem-cankers = {above-sec-nde} AND leaf-shread = {absent} AND leafspots-marg = {w-s-marg} THEN class = frog-eye-leaf-spot (p=58, n=19, P=82, N=533)
+
+CR 30: IF leafspot-size = {gt-1/8} AND date = {august} AND plant-stand = {normal} AND fruiting-bodies = {absent} AND seed = {norm} THEN class = frog-eye-leaf-spot (p=24, n=5, P=82, N=533)
+
+CR 31: IF leafspot-size = {gt-1/8} AND leaf-shread = {absent} AND seed = {norm} AND fruiting-bodies = {absent} AND precip = {gt-norm} THEN class = frog-eye-leaf-spot (p=73, n=73, P=82, N=533)
+
+CR 32: IF leafspot-size = {gt-1/8} AND leaf-shread = {absent} AND seed = {norm} AND fruiting-bodies = {absent} AND int-discolor = {none} THEN class = frog-eye-leaf-spot (p=79, n=93, P=82, N=533)
+
+CR 33: IF leaf-malf = {present} AND stem = {abnorm} THEN class = herbicide-injury (p=7, n=0, P=7, N=608)
+
+CR 34: IF leaf-malf = {present} AND seed = {norm} AND leafspot-size = {gt-1/8} THEN class = phyllosticta-leaf-spot (p=9, n=0, P=18, N=597)
+
+CR 35: IF precip = {lt-norm} AND leafspots-halo = {no-yellow-halos} AND stem = {norm} THEN class = phyllosticta-leaf-spot (p=9, n=0, P=18, N=597)
+
+CR 36: IF precip = {norm} AND leafspot-size = {gt-1/8} AND plant-stand = {lt-normal} AND hail = {yes} AND seed = {norm} THEN class = phyllosticta-leaf-spot (p=9, n=1, P=18, N=597)
+
+CR 37: IF roots = {rotted} AND canker-lesion = {dk-brown-blk} THEN class = phytophthora-rot (p=63, n=0, P=80, N=535)
+
+CR 38: IF stem-cankers = {above-soil} AND area-damaged = {low-areas} THEN class = phytophthora-rot (p=28, n=0, P=80, N=535)
+
+CR 39: IF canker-lesion = {dk-brown-blk} AND plant-growth = {abnorm} AND area-damaged = {low-areas} THEN class = phytophthora-rot (p=79, n=2, P=80, N=535)
+
+CR 40: IF stem-cankers = {above-soil} AND canker-lesion = {dk-brown-blk} AND plant-stand = {lt-normal} THEN class = phytophthora-rot (p=29, n=0, P=80, N=535)
+
+CR 41: IF leaf-mild = {upper-surf} THEN class = powdery-mildew (p=18, n=0, P=18, N=597)
+
+CR 42: IF seed-discolor = {present} AND canker-lesion = {tan} THEN class = purple-seed-stain (p=18, n=0, P=18, N=597)
+
+CR 43: IF mycelium = {present} THEN class = rhizoctonia-root-rot (p=5, n=0, P=18, N=597)
+
+CR 44: IF stem-cankers = {below-soil} AND leaves = {norm} THEN class = rhizoctonia-root-rot (p=18, n=0, P=18, N=597)
