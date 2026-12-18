@@ -18,5 +18,6 @@ exception rules, and reference rules.
 
    quick_start
    tutorials
+   testing
    supplementary_materials
    api
