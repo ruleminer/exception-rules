@@ -188,11 +188,19 @@ Exception search increases the median fitting CPU time from 25.779 to
 114.448 seconds. The ratio of the unrounded medians is approximately 4.44.
 The median within-dataset IQR is 3.763 seconds without exception search and
 26.667 seconds with it, indicating greater variability across folds for
-the exception-enabled learner. The largest exception-enabled CPU time is
-3168.669 seconds (approximately 52.8 CPU minutes), recorded on fold 10
-of \nolinkurl{TRACE}, compared with 646.337 CPU seconds without
-exception search on the same fold. The survival tree and RuleKit have
-lower aggregate median fitting CPU times than the two rule learners.
+the exception-enabled learner. The survival tree and RuleKit have lower
+aggregate median fitting CPU times than the two rule learners.
+
+Exception rule induction can be computationally demanding on individual
+datasets. The longest survival fit occurred on fold 10 of \nolinkurl{TRACE}.
+It required 3168.669 CPU seconds (52.8 CPU minutes) with exception search
+and 646.337 CPU seconds (10.8 CPU minutes) without it. On this fold,
+enabling exception search added approximately 42 CPU minutes to a single
+fit. The maximum fitting times with exception search also reached
+26.5 CPU minutes for classification and 13.0 CPU minutes for regression.
+The additional cost of searching for and evaluating candidate exceptions
+can limit the feasibility of repeated fitting, particularly during
+cross-validation or hyperparameter tuning.
 
 Across the three tasks, differences between means and medians reflect
 substantial variability in computational costs across datasets and folds.
